@@ -1,0 +1,98 @@
+{
+  "BC": {
+    "domestic": {
+      "source_violation_odmt": 3.451859811320901e-07,
+      "demand_violation_odmt": 2.552696969360113e-07,
+      "bound_violation_odmt": 2.36614141613245e-07,
+      "reference_violation_odmt": 6.46570697426796e-07,
+      "same_throughput_difference_odmt": 6.270129233598709e-07,
+      "gams_highs_difference_cad": 0.000217340886592865,
+      "export_recalculation_difference_cad": 6.773322820663452e-05,
+      "cost_order": true,
+      "entropy_iterations": 359,
+      "entropy_balance_residual_odmt": 1.955777406692505e-08,
+      "support_rounds": 7,
+      "solver_status": {
+        "model": 1.0,
+        "solver": 1.0,
+        "iterations": 23.0,
+        "equations": 43.0,
+        "variables": 65.0,
+        "solver_seconds": 0.0
+      },
+      "max_odmt_shift_on_probed_equal_cost_face": 8.77553247846663e-07,
+      "maximum_feasible_reference_cost_cad": 115724886.6160399
+    },
+    "extended": {
+      "source_violation_odmt": 3.451859811320901e-07,
+      "demand_violation_odmt": 2.552696969360113e-07,
+      "bound_violation_odmt": 2.36614141613245e-07,
+      "reference_violation_odmt": 6.461050361394882e-07,
+      "same_throughput_difference_odmt": 6.274785846471786e-07,
+      "gams_highs_difference_cad": 0.0002174079418182373,
+      "export_recalculation_difference_cad": 6.778538227081299e-05,
+      "cost_order": true,
+      "entropy_iterations": 366,
+      "entropy_balance_residual_odmt": 1.8742866814136505e-08,
+      "support_rounds": 7,
+      "solver_status": {
+        "model": 1.0,
+        "solver": 1.0,
+        "iterations": 28.0,
+        "equations": 44.0,
+        "variables": 66.0,
+        "solver_seconds": 0.0
+      },
+      "max_odmt_shift_on_probed_equal_cost_face": 8.779607014730573e-07,
+      "maximum_feasible_reference_cost_cad": 118174316.82040875
+    }
+  },
+  "ON": {
+    "domestic": {
+      "source_violation_odmt": 4.223693395033479e-08,
+      "demand_violation_odmt": 2.9787770472466946e-08,
+      "bound_violation_odmt": 4.223693395033479e-08,
+      "reference_violation_odmt": 4.062894731760025e-08,
+      "same_throughput_difference_odmt": 4.068715497851372e-08,
+      "gams_highs_difference_cad": 4.880130290985107e-07,
+      "export_recalculation_difference_cad": 2.376735210418701e-06,
+      "cost_order": true,
+      "entropy_iterations": 104,
+      "entropy_balance_residual_odmt": 1.613807398825884e-08,
+      "support_rounds": 6,
+      "solver_status": {
+        "model": 1.0,
+        "solver": 1.0,
+        "iterations": 8.0,
+        "equations": 34.0,
+        "variables": 34.0,
+        "solver_seconds": 0.0
+      },
+      "max_odmt_shift_on_probed_equal_cost_face": 4.5683918870054185e-08,
+      "maximum_feasible_reference_cost_cad": 32737807.192350596
+    },
+    "extended": {
+      "source_violation_odmt": 4.223693395033479e-08,
+      "demand_violation_odmt": 2.9787770472466946e-08,
+      "bound_violation_odmt": 1.2005330063402653e-08,
+      "reference_violation_odmt": 4.062894731760025e-08,
+      "same_throughput_difference_odmt": 4.068715497851372e-08,
+      "gams_highs_difference_cad": 4.917383193969727e-07,
+      "export_recalculation_difference_cad": 1.8542632460594177e-05,
+      "cost_order": true,
+      "entropy_iterations": 151,
+      "entropy_balance_residual_odmt": 1.960142981261015e-08,
+      "support_rounds": 6,
+      "solver_status": {
+        "model": 1.0,
+        "solver": 1.0,
+        "iterations": 19.0,
+        "equations": 35.0,
+        "variables": 37.0,
+        "solver_seconds": 0.0
+      },
+      "max_odmt_shift_on_probed_equal_cost_face": 4.570756573230028e-08,
+      "maximum_feasible_reference_cost_cad": 35053376.37077107
+    }
+  }
+}

@@ -1,0 +1,576 @@
+<!doctype html>
+<html lang="en-CA">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A reproducible GAMS and GIS study of annual sawmill residue allocation in selected British Columbia and Ontario manufacturing catchments.">
+  <title>Forest Fibre Flow Optimization</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2024%2024'%3E%3Cpath%20fill='%23285a43'%20d='M12%201l9%2013h-5l5%206h-7v4h-4v-4H3l5-6H3z'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="2026-12-02-gams-optimization-fiber-flow/vendor/katex/katex.min.css">
+  <link rel="stylesheet" href="2026-12-02-gams-optimization-fiber-flow/css/styles.css">
+  <script defer src="2026-12-02-gams-optimization-fiber-flow/vendor/katex/katex.min.js"></script>
+  <script defer src="2026-12-02-gams-optimization-fiber-flow/vendor/katex/auto-render.min.js"></script>
+  <script type="module" src="2026-12-02-gams-optimization-fiber-flow/js/study.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to the study</a>
+  <aside class="sidebar">
+    <details id="contents" open>
+      <summary>Contents</summary>
+      <nav id="toc" aria-label="Table of contents">
+        <a href="#introduction">1. Introduction</a><a href="#cascade">2. The fibre economy</a>
+        <a href="#data">3. Data and methods</a><a href="#mathematics">4. Mathematical foundations</a>
+        <a href="#british-columbia">5. British Columbia</a><a href="#ontario">6. Ontario</a>
+        <a href="#comparison">7. Provincial comparison</a><a href="#extensions">8. Model extensions</a>
+        <a href="#reproducibility">9. Reproducibility</a><a href="#conclusions">10. Conclusions</a>
+        <a href="#references">References</a>
+      </nav>
+    </details>
+  </aside>
+  <main id="main">
+    <header class="hero">
+      <dl class="research-info" aria-label="Research metadata">
+        <div><dt><span aria-hidden="true">📅</span> Created:</dt><dd><time datetime="2026-12-02">December 02, 2026</time></dd></div>
+        <div><dt><span aria-hidden="true">💻</span> Harness:</dt><dd>Codex on Windows</dd></div>
+        <div><dt><span aria-hidden="true">🧩</span> Model:</dt><dd>GPT-6.2 Sol</dd></div>
+        <div><dt><span aria-hidden="true">🧠</span> Reasoning:</dt><dd>High</dd></div>
+      </dl>
+      <h1>Forest Fibre Flow Optimization</h1>
+      <p class="subtitle">A spatial and mathematical investigation of industrial fibre allocation, transportation networks, and downstream manufacturing interdependencies in British Columbia and Ontario using <em>GAMS (General Algebraic Modelling System)</em>.</p>
+      <p class="lede">Sawmills produce chips, sawdust, shavings and bark alongside lumber. The commercial value of these co-products depends on fibre grade, processing technology and freight to the receiving mill. This study estimates the freight savings that coordinated reallocation could yield across selected industrial catchments in 2025.</p>
+      <figure class="panel materials" aria-labelledby="materials-caption">
+        <figcaption id="materials-caption">Five material streams from a sawmill</figcaption>
+        <p>Particle size, moisture and bulk density influence both processing suitability and truck payload.</p>
+        <ul class="material-grid">
+          <li>
+            <svg viewBox="0 0 160 96" aria-hidden="true"><use href="2026-12-02-gams-optimization-fiber-flow/figures/industrial.svg#lumber"/></svg>
+            <strong>Lumber</strong>
+            <p>Sawn boards are the principal product. The model traces the residues generated alongside them.</p>
+          </li>
+          <li>
+            <svg viewBox="0 0 160 96" aria-hidden="true"><use href="2026-12-02-gams-optimization-fiber-flow/figures/industrial.svg#chips"/></svg>
+            <strong>Wood chips</strong>
+            <p>Coarse, angular chips can enter a pulping line if species, dimensions and cleanliness meet mill specifications.</p>
+          </li>
+          <li>
+            <svg viewBox="0 0 160 96" aria-hidden="true"><use href="2026-12-02-gams-optimization-fiber-flow/figures/industrial.svg#sawdust"/></svg>
+            <strong>Sawdust</strong>
+            <p>Fine particles from sawing can supply compatible pellet, composite and energy plants.</p>
+          </li>
+          <li>
+            <svg viewBox="0 0 160 96" aria-hidden="true"><use href="2026-12-02-gams-optimization-fiber-flow/figures/industrial.svg#shavings"/></svg>
+            <strong>Shavings</strong>
+            <p>Curled planer shavings pack loosely, so a trailer can fill before reaching its weight limit.</p>
+          </li>
+          <li>
+            <svg viewBox="0 0 160 96" aria-hidden="true"><use href="2026-12-02-gams-optimization-fiber-flow/figures/industrial.svg#bark"/></svg>
+            <strong>Bark</strong>
+            <p>Bark can fuel compatible boilers. Ash and contaminants restrict higher-grade uses.</p>
+          </li>
+        </ul>
+        <p class="figure-note">The four residual streams can become co-products. The available data support a joint calibration of sawdust and shavings as fines. Bark and hog fuel form a second category, and softwood chips form the third.</p>
+      </figure>
+      <figure class="cascade-figure" aria-labelledby="opening-caption">
+        <figcaption id="opening-caption">Forest Fibre Cascade</figcaption>
+        <div class="panel opening">
+          <div id="cascade-controls" class="segmented" role="group" aria-label="Fibre grade"></div>
+          <p class="figure-note">Select a fibre grade to trace its route from the sawmill to compatible processors.</p>
+          <div id="cascade-drawing"></div>
+        </div>
+        <div class="panel cascade-explanation" id="cascade-note" aria-live="polite" aria-atomic="true"></div>
+      </figure>
+      <div id="hero-results" class="hero-results"></div>
+      <noscript><p>Interactive figures require JavaScript. The complete provincial allocations are available as <a href="2026-12-02-gams-optimization-fiber-flow/results/bc-domestic-allocation.csv">British Columbia CSV</a> and <a href="2026-12-02-gams-optimization-fiber-flow/results/on-domestic-allocation.csv">Ontario CSV</a>.</p></noscript>
+    </header>
+
+    <section id="introduction" data-nav="Introduction">
+      <h2>1. Introduction and Research Motivation</h2>
+      <ul class="introduction-list">
+        <li id="industrial-economics"><strong>Economics of residual fibre.</strong> Demand for clean chips influences the value a sawmill recovers from each log. A nearby buyer generates revenue and frees storage capacity. Its closure can raise freight costs and depress residue prices, constraining lumber production even when demand for sawn wood persists.</li>
+        <li id="secondary-utilization"><strong>Primary and secondary manufacturing.</strong> A sawmill may sell chips to a pulp mill and retain bark for its own boiler. Such decisions connect lumber production to markets for pulp, paper, fibreboard, pellets, process heat and electricity.</li>
+        <li id="geography-cost"><strong>Industrial geography and freight.</strong> Mountain corridors, borders, waterways and truck restrictions govern which receivers a sawmill can reach. On an admissible link, the empty return and usable dry payload help determine freight per tonne.</li>
+        <li id="research-questions"><strong>Optimization and comparison.</strong> The study establishes maximum feasible throughput and minimizes annual freight expenditure at that volume. With supply, demand, freight rates and eligible routes held constant, it compares expenditure, haul distance, direct emissions and the regional distribution of deliveries.</li>
+        <li id="evidence"><strong>Evidence and scope.</strong> The analysis covers selected catchments with identifiable facilities and reproducible truck routes. Public disclosures identify some procurement relationships, but annual volumes between individual mills remain unobserved. The freight savings therefore depend on the reconstructed reference and on the assumptions that delimit the feasible network.</li>
+      </ul>
+      <p>Fibre quantities use <a href="#odmt"><strong>ODMT (oven-dry metric tonnes)</strong></a>. ODMT/year expresses annual dry mass.</p>
+      <div class="evidence-grid">
+        <div><strong>Reported</strong><p>Public mill records, disclosures and statistical aggregates, including published capacity estimates.</p></div>
+        <div><strong>Derived</strong><p>Routed distances, dry-mass conversions and spatially reconstructed reference shipments.</p></div>
+        <div><strong>Assumed</strong><p>Undisclosed utilisation, output mixes, shares open to procurement, engineering inputs and carrier costs.</p></div>
+        <div><strong>Optimized</strong><p>Annual shipments, conditional freight savings, capacity marginals and scenario outcomes.</p></div>
+      </div>
+    </section>
+
+    <section id="cascade" data-nav="The fibre economy">
+      <h2>2. Anatomy of the forest fibre economy</h2>
+      <p id="log-recovery">Debarking separates a coarse fuel fraction before primary breakdown produces sawn lumber. Slabs and edgings can be processed into chips, while sawing and planing generate sawdust and shavings. The mass balance converts nominal board-foot volume to dry lumber mass and infers roundwood input from the assumed recovery fraction. The example applies this calculation to a sawmill with an annual capacity of 200 MMfbm (million board feet).</p>
+      <figure class="panel teal">
+        <div class="figure-head"><div><figcaption>Dry-mass balance at one sawmill</figcaption><p>Adjust recovery and utilisation to explore the assumed material balance.</p></div></div>
+        <div id="balance"></div>
+      </figure>
+      <p id="residue-grades">Processing separates residues with distinct commercial specifications. Pulp-grade chips must meet limits on bark contamination, and the coastal supply screen excludes cedar-dominated output where species data permit. Moisture, particle shape and bulk density affect the payloads attainable with sawdust and shavings. The model assigns one representative payload to the combined fines category. Mill-gate measurements could refine that assumption.</p>
+      <p id="downstream">Bleached kraft mills can blend sawmill residues with chips from whole logs. Mechanical pulping generally retains more of the incoming dry wood than kraft processing. At integrated paper mills, the share pulped on site governs potential demand for virgin wood. Recycled furnish (the fibre mixture used to make paper), purchased pulp and paper converting fall outside the direct chip market.</p>
+      <p id="symbiosis">WestPine’s medium-density fibreboard (MDF) operation, pellet plants and Hornepayne Power provide outlets for compatible residues. The public record identifies the adjacent sawmill as the principal biomass supplier to Hornepayne’s generator. The model reserves that internal transfer before estimating the intake available to third-party suppliers. Studies of Canada’s fibre cascade and Prairie freight inform the grade-specific balances. This analysis compares allocations at fixed throughput on a cached truck network. <a data-cite="on-power">Ontario order in council</a> · <a data-cite="cascade">Lochhead et al.</a> · <a data-cite="prairie">Prairie transportation study</a></p>
+      <p id="compatibility"><strong>Feedstock compatibility.</strong> Processing technology determines eligible uses. Mill-level acceptance also depends on species, moisture, ash, coatings, availability and contract terms.</p>
+      <div class="table-wrap"><table class="compact"><thead><tr><th scope="col">Modelled use</th><th scope="col">Softwood chips</th><th scope="col">Fines</th><th scope="col">Bark</th></tr></thead><tbody>
+        <tr><th scope="row">Kraft and integrated virgin pulp</th><td class="yes">Eligible</td><td>Excluded</td><td>Excluded</td></tr>
+        <tr><th scope="row">MDF pilot</th><td>Excluded</td><td class="yes">Eligible</td><td>Excluded</td></tr>
+        <tr><th scope="row">Pellet formulation</th><td>Excluded</td><td class="yes">Eligible</td><td>Plant-specific heat only</td></tr>
+        <tr><th scope="row">Bioenergy</th><td>Reserved for higher-grade uses</td><td class="yes">Eligible</td><td class="yes">Eligible</td></tr>
+      </tbody></table></div>
+      <p class="figure-note">The table specifies feedstock eligibility in the study’s linear program (LP).</p>
+    </section>
+
+    <section id="data" data-nav="Data and methods">
+      <h2>3. Data and methods</h2>
+      <h3 id="public-sources">3.1 Public data and chronology</h3>
+      <div class="panel blue chronology">
+        <dl><dt>Calendar 2025</dt><dd>Production reference year and price year in Canadian dollars (CAD). B.C. Interior chip and lumber series have 12 months. The Ontario softwood monthly series is incomplete. GreenFirst’s full-year group report supplies a company-level production anchor.</dd>
+        <dt>Provincial inventory</dt><dd>B.C. warehouse snapshot includes a June 2026 layer update. Ontario’s GeoHub combines legacy point geometry with varying status dates. Ontario’s 2023–24 licence file and B.C.’s 2024 survey invitation provide supplementary evidence.</dd>
+        <dt>December 02, 2026</dt><dd>Study creation and status review. Routes use a December 2026 network snapshot. Travel at any specific time in 2025 may have differed. The route cache and result manifest preserve execution timestamps.</dd></dl>
+      </div>
+      <p>Records for both 2024 and 2025 inform the study. Company disclosures, current inventories and complete Interior production and diesel series make 2025 the stronger common reference year. The annual anchor file retains flags for suppressed chip and lumber data. Ontario’s fiscal 2024–25 programme tonnage provides context outside the calendar-year constraints. <a data-cite="bc-survey">B.C. survey</a> · <a data-cite="on-license">Ontario licence records</a> · <a data-cite="chips">Chip series</a> · <a data-cite="lumber">Lumber series</a></p>
+      <h3 id="facility-identity">3.2 Facility identity and operating evidence</h3>
+      <p>Source records can describe individual product lines or entire establishments. The model reconciles co-located lumber and chip records in the B.C. warehouse to one sawmill per site. WestPine and Quesnel Sawmill share a registry code, but their coordinates and industrial functions warrant separate entries. In Ontario, licence codes link the older workbook to the current inventory, and both sets of published coordinates remain traceable. For Dryden Fibre, the GeoHub point chosen for routing lies closer to the federal emissions registry location. The inventory retains Domtar’s corporate designation alongside the provincial licence entity for its Ontario sawmills. <a data-cite="dryden-loc">Dryden federal facility report</a></p>
+      <aside class="panel odmt-panel" id="odmt" aria-labelledby="odmt-title">
+        <h4 id="odmt-title">Oven-dry metric tonnes (ODMT): A common measurement basis</h4>
+        <p>An oven-dry metric tonne represents 1,000 kilograms of material after water is excluded. Dry mass lets manufacturers compare the fibre available for conversion across materials with different moisture contents. A truck can carry more green tonnes yet deliver less dry fibre. A common measurement basis reconciles residue recovery and feedstock balances for chips, sawdust, shavings and bark, whose uses still depend on species, bulk density and processing requirements. The study reports annual supply and demand in ODMT, freight in Canadian dollars per ODMT and loaded transportation intensity in oven-dry metric tonne-kilometres. <a href="#freight-cost">Moisture conversion and truck payload</a></p>
+      </aside>
+      <h3 id="supply-estimation">3.3 Estimation of residual fibre supply and downstream demand</h3>
+      <p>The supply margin represents residual fibre available for external sale. The demand margin represents the compatible intake open to suppliers in the study. Both estimates reserve internal transfers and express the remaining material as dry mass.</p>
+      <h4>Residual fibre supply</h4>
+      <p>The lumber recovery factor relates nominal lumber output, after conversion to dry mass, to the implied dry roundwood input. Regional residue coefficients and the externally available fraction determine each grade’s supply margin.</p>
+      <div class="formula">\[
+        \begin{aligned}
+          V_i &= 2{,}359.737216\,K_i u_i,\qquad L_i = 0.43 V_i,\\
+          M_i &= L_i/r_i,\qquad S_{ik} = g_i\alpha_{rk}V_i,\\
+          M_i &= L_i + \sum_k \alpha_{rk}V_i + O_i,\quad O_i \ge 0.
+        \end{aligned}
+      \]</div>
+      <dl class="notation" aria-label="Residual supply notation">
+        <dt>\(i\)</dt><dd>Supplying sawmill.</dd>
+        <dt>\(k\)</dt><dd>Residual fibre grade.</dd>
+        <dt>\(r\)</dt><dd>Region associated with sawmill \(i\).</dd>
+        <dt>\(K_i\)</dt><dd>Lumber capacity in MMfbm per year.</dd>
+        <dt>\(u_i\)</dt><dd>Fraction of lumber capacity utilised.</dd>
+        <dt>\(V_i\)</dt><dd>Annual lumber output in nominal cubic metres.</dd>
+        <dt>\(L_i\)</dt><dd>Dry mass of lumber in ODMT/year.</dd>
+        <dt>\(r_i\)</dt><dd>Dry lumber recovery as a fraction of dry roundwood input.</dd>
+        <dt>\(M_i\)</dt><dd>Implied dry roundwood input in ODMT/year.</dd>
+        <dt>\(\alpha_{rk}\)</dt><dd>Grade \(k\) generated per nominal cubic metre of lumber in region \(r\), in ODMT per cubic metre.</dd>
+        <dt>\(g_i\)</dt><dd>Fraction available to the external market.</dd>
+        <dt>\(S_{ik}\)</dt><dd>Externally allocable supply of grade \(k\), in ODMT/year.</dd>
+        <dt>\(O_i\)</dt><dd>Other dry material that closes the mass balance, in ODMT/year.</dd>
+      </dl>
+      <p>Reported site production replaces \(K_i u_i\) where available. The ratio of 2025 Interior softwood chip production to softwood lumber volume calibrates the B.C. Interior coefficient. The coastal specification applies 90% of that coefficient, and Ontario adopts an engineering assumption of 0.23 ODMT per nominal cubic metre. GreenFirst’s reported production constrains aggregate output across its four mills. Common dry-mass conversion coefficients apply to fines and bark. <a data-cite="wfp">Western Forest Products disclosure</a> · <a data-cite="greenfirst-mdna">GreenFirst MD&amp;A</a></p>
+      <h4 id="demand-estimation">Downstream industrial demand</h4>
+      <p>Estimated output is converted into grade-specific feedstock requirements, then scaled by the share of intake open to the included external suppliers.</p>
+      <div class="formula formula-peach">\[D_{jk}=\beta_{jk}P_j f_j.\]</div>
+      <dl class="notation" aria-label="Industrial demand notation">
+        <dt>\(j\)</dt><dd>Receiving facility.</dd>
+        <dt>\(k\)</dt><dd>Residual fibre grade.</dd>
+        <dt>\(D_{jk}\)</dt><dd>Compatible external receiving margin in ODMT/year.</dd>
+        <dt>\(\beta_{jk}\)</dt><dd>Dry requirement for grade \(k\) per unit of facility output.</dd>
+        <dt>\(P_j\)</dt><dd>Estimated annual output in the facility’s product unit.</dd>
+        <dt>\(f_j\)</dt><dd>Fraction of input open to included external suppliers.</dd>
+      </dl>
+      <p>The kraft conversion assumes a pulp dry-matter fraction of 0.90 and a pulping yield of 0.47. For Kapuskasing, the estimate combines a 0.86 mechanical yield, a 0.74 virgin-furnish fraction and part-year utilisation. The preparation script specifies separate coefficients for pellet, MDF and fuel uses. After accounting for whole-log chipping, recycled feedstock and internal transfers, the residual intake represents eligible external demand.</p>
+      <h3 id="spatial-prep">3.4 Geospatial data preparation</h3>
+      <p>GeoPandas standardizes source geometries in EPSG:4326 and assigns facility points using metre-based buffers around Natural Earth provincial boundaries. The atlas projects British Columbia in B.C. Albers (EPSG:3005) and Ontario in Statistics Canada Lambert (EPSG:3347). WGS84 geodesic distances screen candidate pairs and serve as lower-bound checks on routed distances.</p>
+      <h3 id="routing-method">3.5 Road-network construction and routing</h3>
+      <p>Valhalla recommends paths on a directed OpenStreetMap truck network subject to vehicle dimensions, gross weight and axle-load limits. Loaded and empty legs are routed independently. Geodesic cutoffs of 365 km in B.C. and 405 km in Ontario limit the initial queries. Domestic eligibility caps the mean of the two leg distances at 660 km, with a 750 km limit in the Alberta scenario. The screen excludes ferries, inadmissible boundary crossings, large displacements between facilities and routed endpoints, and failed routes. Cached lengths reflect tagged restrictions and the router’s path selection. Seasonal weight limits, private access and operating permits require local verification. <a data-cite="osm">FOSSGIS routing service</a></p>
+      <h3 id="freight-cost">3.6 Transportation cost estimation</h3>
+      <p>Trip expenditure includes the loaded haul, empty return, handling and applicable scenario charges. Normalizing by dry payload yields the freight coefficient in Canadian dollars per ODMT.</p>
+      <div class="formula formula-green">\[
+        \begin{aligned}
+          c_{ijk} &= \frac{a_L d^L_{ij}+a_E d^E_{ij}+F_{ijk}}{p_{ijk}},\\
+          p_{ijk} &= (1-m_k)\min\{W_{ij},V_{\mathrm{box}}\,\rho^{\mathrm{wet}}_k\}.
+        \end{aligned}
+      \]</div>
+      <dl class="notation" aria-label="Freight and payload notation">
+        <dt>\(c_{ijk}\)</dt><dd>Freight cost in C$/ODMT for grade \(k\) on the link from \(i\) to \(j\).</dd>
+        <dt>\(a_L\)</dt><dd>Loaded cost per vehicle-kilometre, including fuel at the applicable rate.</dd>
+        <dt>\(a_E\)</dt><dd>Empty return cost per vehicle-kilometre, including fuel at the applicable rate.</dd>
+        <dt>\(d^L_{ij}\)</dt><dd>Routed loaded distance in kilometres.</dd>
+        <dt>\(d^E_{ij}\)</dt><dd>Routed empty return distance in kilometres.</dd>
+        <dt>\(F_{ijk}\)</dt><dd>Fixed trip charges in Canadian dollars.</dd>
+        <dt>\(p_{ijk}\)</dt><dd>Effective dry payload in ODMT per trip.</dd>
+        <dt>\(m_k\)</dt><dd>Wet-basis moisture, or water mass divided by wet mass.</dd>
+        <dt>\(W_{ij}\)</dt><dd>Route-specific limit on wet payload in tonnes.</dd>
+        <dt>\(V_{\mathrm{box}}\)</dt><dd>Usable trailer volume in cubic metres.</dd>
+        <dt>\(\rho^{\mathrm{wet}}_k\)</dt><dd>Wet bulk density in tonnes per cubic metre.</dd>
+      </dl>
+      <p>The smaller of the vehicle’s weight allowance and the mass accommodated by trailer volume determines the wet payload. Conversion to oven-dry payload depends on the reporting basis for moisture content.</p>
+      <div class="formula formula-peach">\[
+        \begin{aligned}
+          M_{\mathrm{dry}}&=M_{\mathrm{wet}}(1-m_k) &&\text{(wet basis)},\\
+          M_{\mathrm{dry}}&=\frac{M_{\mathrm{wet}}}{1+m_{\mathrm{db}}} &&\text{(dry basis)}.
+        \end{aligned}
+      \]</div>
+      <dl class="notation" aria-label="Moisture conversion notation">
+        <dt>\(M_{\mathrm{dry}}\)</dt><dd>Fibre mass excluding water.</dd>
+        <dt>\(M_{\mathrm{wet}}\)</dt><dd>Gross material mass including water.</dd>
+        <dt>\(m_{\mathrm{db}}\)</dt><dd>Dry-basis moisture, or water mass divided by dry mass.</dd>
+      </dl>
+      <p>The freight calculation includes the full empty return. It applies 2025 Vancouver or Toronto retail diesel prices, nonfuel rates of C$1.42 per loaded kilometre and C$1.28 per empty kilometre, and C$125 in handling per trip. A 16% fuel-consumption increment applies to specified mountain origins in southern B.C. These engineering assumptions and retail price proxies estimate freight expenditure. Purchase prices, mill-specific discounts and freight allowances fall outside that calculation. <a data-cite="diesel">Retail diesel prices</a></p>
+      <h3 id="reconstruction">3.7 The empirically reconstructed reference allocation</h3>
+      <p>Sourcing disclosures identify selected origins at regional or national scale. Published bilateral quantities would supersede imputation where available. Programme and production aggregates inform calibration or provide context. The reconstruction reconciles a distance-decaying prior, weighted by supply and receiving margins, with feasible allocations at maximum throughput. Evaluating both allocations at common throughput and freight coefficients isolates the modelled cost effect of reallocation.</p>
+    </section>
+
+    <section id="mathematics" data-nav="Mathematical foundations">
+      <h2>4. Mathematical foundations of fibre flow optimization</h2>
+      <h3 id="intro-model">4.1 An intuitive transportation problem</h3>
+      <p>Sawmills A and B can supply 40 and 60 ODMT, respectively, while pulp mills A and B require 55 and 45 ODMT. The minimum-cost schedule allocates 40 ODMT from A to A, 15 from B to A and 45 from B to B, for C$415. In a sparse network, filling the cheapest link first may exhaust capacity another origin needs to meet the delivery target.</p>
+      <h3 id="bipartite">4.2 Bipartite graphs and weighted industrial networks</h3>
+      <p>The industrial network is a directed bipartite graph that connects supplying sawmills to receivers. One facility pair can carry several arcs, each distinguished by grade, payload, upper bound and freight coefficient. The road graph establishes access and distance. The resulting industrial graph retains only the connections eligible for optimization.</p>
+      <figure class="panel teal"><figcaption>From an industrial link to a matrix column</figcaption><div id="matrix-demo"></div></figure>
+      <h3 id="linear-program">4.3 Linear programming formulation</h3>
+      <p>The model ranks its objectives lexicographically. It first maximizes annual deliveries, then minimizes freight expenditure conditional on the volume established in the first stage.</p>
+      <div class="formula">\[
+        \begin{aligned}
+          T^* &= \max_{\mathbf x\in\mathcal F}\sum_{a\in\mathcal A} x_a,\\[3pt]
+          C^* &= \min_{\substack{\mathbf x\in\mathcal F\\\sum_{a\in\mathcal A} x_a=T^*}}\ \sum_{a\in\mathcal A} c_a x_a.
+        \end{aligned}
+      \]</div>
+      <dl class="notation" aria-label="Two-stage optimization notation">
+        <dt>\(a\)</dt><dd>One eligible origin–destination–grade arc.</dd>
+        <dt>\(\mathcal A\)</dt><dd>Set of eligible grade-specific arcs.</dd>
+        <dt>\(x_a\)</dt><dd>Annual quantity allocated on arc \(a\), in ODMT/year.</dd>
+        <dt>\(\mathbf x\)</dt><dd>Vector of all eligible annual shipments.</dd>
+        <dt>\(\mathcal F\)</dt><dd>Allocations satisfying the supply, demand and arc bounds.</dd>
+        <dt>\(c_a\)</dt><dd>Freight cost on arc \(a\) in C$/ODMT.</dd>
+        <dt>\(T^*\)</dt><dd>Maximum feasible annual throughput in ODMT/year.</dd>
+        <dt>\(C^*\)</dt><dd>Minimum annual freight expenditure in CAD/year at that throughput.</dd>
+      </dl>
+      <p>With positive freight rates and only upper bounds, shipping nothing minimizes expenditure. Whenever the first-stage maximum is positive, the throughput equality rules out that degenerate solution. The reference and optimum agree in aggregate, with facility- and grade-level fulfilment free to vary within their bounds.</p>
+      <h3 id="commodities">4.4 Multi-commodity fibre allocation</h3>
+      <p>The formulation imposes separate balances for each grade on eligible origin–receiver arcs. A blending extension could express inputs in process-equivalent units and constrain feedstock quality explicitly.</p>
+      <div class="formula formula-peach">\[\sum_i\sum_k\eta_{jk}x_{ijk}\]</div>
+      <dl class="notation" aria-label="Illustrative blending notation">
+        <dt>\(i\)</dt><dd>Supplying sawmill.</dd>
+        <dt>\(j\)</dt><dd>Receiving facility.</dd>
+        <dt>\(k\)</dt><dd>Residual fibre grade.</dd>
+        <dt>\(x_{ijk}\)</dt><dd>Annual quantity of grade \(k\) allocated from sawmill \(i\) to receiver \(j\), in ODMT/year.</dd>
+        <dt>\(\eta_{jk}\)</dt><dd>Process-equivalent dry input per ODMT of grade \(k\) at receiver \(j\).</dd>
+      </dl>
+      <p>ODMT provides a common mass basis. Whether one grade can substitute for another depends on fibre chemistry and processing requirements. A shared limit on trucks or terminal capacity could couple grade balances in an extended formulation.</p>
+      <h3 id="constraints">4.5 Supply, demand and compatibility constraints</h3>
+      <p>Grade-specific constraints limit shipments from each sawmill and receipts at each downstream facility. Nonnegative slack variables express the same limits as balances with unused supply and unmet demand.</p>
+      <div class="formula formula-green">\[
+        \begin{aligned}
+          \sum_j x_{ijk}+u_{ik}&=S_{ik},\quad u_{ik}\ge0,\\
+          \sum_i x_{ijk}+v_{jk}&=D_{jk},\quad v_{jk}\ge0,\\
+          L_{ijk}\le x_{ijk}&\le U_{ijk}\qquad ((i,j,k)\in\mathcal A).
+        \end{aligned}
+      \]</div>
+      <dl class="notation" aria-label="Supply, demand and compatibility notation">
+        <dt>\(i\)</dt><dd>Supplying sawmill.</dd>
+        <dt>\(j\)</dt><dd>Receiving facility.</dd>
+        <dt>\(k\)</dt><dd>Residual fibre grade.</dd>
+        <dt>\(x_{ijk}\)</dt><dd>Dry shipment on the specified arc in ODMT/year.</dd>
+        <dt>\(u_{ik}\)</dt><dd>Available grade \(k\) left unused at sawmill \(i\), in ODMT/year.</dd>
+        <dt>\(v_{jk}\)</dt><dd>Eligible grade \(k\) demand left unmet at facility \(j\), in ODMT/year.</dd>
+        <dt>\(S_{ik}\)</dt><dd>External supply limit at the sawmill, in ODMT/year.</dd>
+        <dt>\(D_{jk}\)</dt><dd>Compatible external demand limit at the receiver, in ODMT/year.</dd>
+        <dt>\(L_{ijk}\)</dt><dd>Minimum shipment permitted on the arc, in ODMT/year.</dd>
+        <dt>\(U_{ijk}\)</dt><dd>Maximum shipment permitted on the arc, in ODMT/year.</dd>
+        <dt>\(\mathcal A\)</dt><dd>Eligible origin–destination–grade combinations.</dd>
+      </dl>
+      <p>GAMS imposes upper-bound rows and obtains unused supply and unmet demand from their slack. The smaller endpoint margin determines each arc cap. Lower bounds are zero in the central case and may be positive under contractual retention. The variable set comprises only compatible connections.</p>
+      <h3 id="matrix-representation">4.6 Matrix representation</h3>
+      <p>The sparse incidence matrix stacks origin–grade and receiver–grade constraints. It defines the second-stage feasible polyhedron together with the arc bounds and the throughput equality.</p>
+      <div class="formula">\[
+        \begin{aligned}
+          B\mathbf x &\leq \mathbf b,\\
+          \mathbf L &\leq \mathbf x \leq \mathbf U,\\
+          \mathbf 1^\top\mathbf x &= T^*.
+        \end{aligned}
+      \]</div>
+      <dl class="notation" aria-label="Constraint matrix notation">
+        <dt>\(m\)</dt><dd>Number of active supply and demand rows.</dd>
+        <dt>\(n\)</dt><dd>Number of eligible shipment variables.</dd>
+        <dt>\(B\in\mathbb R^{m\times n}\)</dt><dd>Stacked incidence matrix.</dd>
+        <dt>\(\mathbf x\in\mathbb R^n\)</dt><dd>Annual shipment vector in ODMT/year.</dd>
+        <dt>\(\mathbf b\in\mathbb R^m\)</dt><dd>Stacked supply and demand limits in ODMT/year.</dd>
+        <dt>\(\mathbf L\)</dt><dd>Arc lower bounds in ODMT/year.</dd>
+        <dt>\(\mathbf U\)</dt><dd>Arc upper bounds in ODMT/year.</dd>
+        <dt>\(\mathbf 1\)</dt><dd>Length-\(n\) vector of ones that sums the shipments.</dd>
+        <dt>\(T^*\)</dt><dd>Fixed aggregate throughput in ODMT/year.</dd>
+      </dl>
+      <p>Each column contains exactly two unit entries, as in the <a href="#matrix-demo">interactive example</a>. These entries charge a shipment against its source and receiver margins. Its coefficients are zero in every other balance row.</p>
+      <h3 id="duality">4.7 Duality and shadow prices</h3>
+      <p>In the central formulation, where arc lower bounds are zero, the dual assigns multipliers to supply, demand, arc capacity and the aggregate throughput equality.</p>
+      <div class="formula formula-peach">\[
+      \begin{aligned}
+        \max_{\mathbf y,\boldsymbol\rho,\lambda}\;&
+           \mathbf b^\top\mathbf y+\mathbf U^\top\boldsymbol\rho+\lambda T^*\\
+        \text{subject to}\;&B^\top\mathbf y+\boldsymbol\rho+\lambda\mathbf1\le\mathbf c,\\
+        &\mathbf y\le0,\quad\boldsymbol\rho\le0,\quad \lambda\in\mathbb R.
+      \end{aligned}
+      \]</div>
+      <dl class="notation" aria-label="Dual and shadow-price notation">
+        <dt>\(\mathbf y\)</dt><dd>Multipliers for supply and demand limits in C$/ODMT.</dd>
+        <dt>\(\boldsymbol\rho\)</dt><dd>Multipliers for arc upper bounds in C$/ODMT.</dd>
+        <dt>\(\lambda\)</dt><dd>Multiplier for the fixed-throughput equality in C$/ODMT.</dd>
+        <dt>\(\mathbf b\)</dt><dd>Supply and demand limits in ODMT/year.</dd>
+        <dt>\(\mathbf U\)</dt><dd>Arc capacities in ODMT/year.</dd>
+        <dt>\(B^\top\)</dt><dd>Transpose of the stacked constraint matrix.</dd>
+        <dt>\(\mathbf 1\)</dt><dd>Vector of ones, one per arc.</dd>
+        <dt>\(\mathbf c\)</dt><dd>Arc freight coefficients in C$/ODMT.</dd>
+        <dt>\(T^*\)</dt><dd>Throughput fixed at the maximum feasible annual volume.</dd>
+      </dl>
+      <p>At fixed throughput, relaxing a capacity ceiling enlarges the feasible set and can only lower or leave unchanged the minimum freight cost. The associated multipliers are therefore nonpositive. The throughput multiplier is unrestricted because the equality can be perturbed in either direction, subject to feasibility. A capacity marginal measures the local change in minimized freight, holding other bounds and throughput fixed within the prevailing sensitivity regime. Redundant bounds and interchangeable routes can make marginals basis-dependent. Procurement prices, capital costs and changes in maximum throughput lie outside this valuation.</p>
+      <details class="panel teal"><summary>Selected GAMS capacity marginals</summary><div id="shadow-prices"></div></details>
+      <h3 id="entropy">4.8 Information-theoretic reference reconstruction</h3>
+      <p>The gravity prior downweights distant admissible connections. The reconstruction minimizes generalized relative entropy relative to that prior, subject to the augmented supply and demand balances.</p>
+      <div class="formula formula-green">\[
+        \begin{aligned}
+          q_{ijk} &\propto S_{ik}D_{jk}\exp(-d^L_{ij}/h),\\
+          \mathbf x^0 &=
+           \underset{\mathbf x\in\mathcal F'}{\arg\min}\ 
+           \sum_{a\in\mathcal A'}
+             \bigl[x_a\log(x_a/q_a)-x_a+q_a\bigr].
+        \end{aligned}
+      \]</div>
+      <dl class="notation" aria-label="Reference reconstruction notation">
+        <dt>\(q_{ijk}\)</dt><dd>Prior weight for the real arc from \(i\) to \(j\) carrying grade \(k\).</dd>
+        <dt>\(S_{ik}\)</dt><dd>External supply limit in ODMT/year.</dd>
+        <dt>\(D_{jk}\)</dt><dd>Compatible external demand limit in ODMT/year.</dd>
+        <dt>\(d^L_{ij}\)</dt><dd>Loaded routed distance in kilometres.</dd>
+        <dt>\(h\)</dt><dd>Decay distance in kilometres. Adding \(h\) kilometres multiplies the distance factor by \(e^{-1}\).</dd>
+        <dt>\(x_a\)</dt><dd>Allocated dry tonnes per year on a supported real or dummy arc.</dd>
+        <dt>\(q_a\)</dt><dd>Positive prior weight on that cell after common scaling.</dd>
+        <dt>\(\mathcal A'\)</dt><dd>Supported cells of the augmented graph, including dummy arcs.</dd>
+        <dt>\(\mathcal F\)</dt><dd>Feasible allocations on the original shipment network before throughput is fixed.</dd>
+        <dt>\(\mathcal F'\)</dt><dd>Augmented allocations satisfying the row and column margins. Their real-arc allocations belong to \(\mathcal F\) and sum to \(T^*\).</dd>
+        <dt>\(T^*\)</dt><dd>Maximum feasible annual throughput in ODMT/year.</dd>
+        <dt>\(\mathbf x^0\)</dt><dd>Fitted augmented allocation. Its real-arc entries form the reconstructed reference.</dd>
+      </dl>
+      <p>The proportionality sign describes the prior before scaling. An unused-supply column and an unmet-demand row absorb slack. Their totals determine real throughput because the augmented matrix contains no link between them. Auxiliary linear programs remove cells that must be zero in every feasible allocation. After rescaling the remaining weights to the augmented supply total, iterative proportional fitting reconciles the prior with the row and column margins. As flow tends to zero, \(x_a\log(x_a/q_a)\) vanishes and the cell contributes \(q_a\).</p>
+      <p>Central decay distances are 150 km in B.C. and 200 km in Ontario. Larger values of \(h\) attenuate the distance penalty and increase the relative prior weight of longer routes. Each province tests a shorter and a longer decay distance to evaluate how fitted volumes depend on this assumption.</p>
+      <h3 id="gams-solution">4.9 Computational solution using GAMS</h3>
+      <p>The sparse GAMS model solves both stages with CPLEX and exports arc shipments, the objective and row marginals. HiGHS solves an independently assembled matrix representation. SciPy supports entropy fitting and scenario analysis. GAMS also runs the disruption cases, selected retention scenarios and whole-truck models. <a href="#code">Executable source and inputs</a></p>
+    </section>
+
+    <section id="british-columbia" data-nav="British Columbia">
+      <h2>5. British Columbia</h2>
+      <p class="section-deck">Vancouver Island, the Cariboo and Northern Interior, Thompson–Okanagan and the Kootenays.</p>
+      <h3 id="bc-structure">5.1 Provincial forest sector structure</h3>
+      <p>Interior sawmills generate chip-grade fibre at the scale required by major pulp buyers. The provincial economic report situates sawmilling alongside pulp, panel and engineered wood manufacturing. The 2025 sample covers catchments with documented receiving capacity, with facilities outside the sample identifiable in the public inventory. <a data-cite="bc-economy">B.C. sector report</a> · <a data-cite="bc-inventory">GeoBC inventory</a></p>
+      <h3 id="bc-coast">5.2 Coastal and Interior industrial distinctions</h3>
+      <p>Vancouver Island combines a distinct coastal species mix with a separate truck network. Western’s production disclosures differentiate Saltair and Duke Point from cedar-heavy Cowichan Bay. Harmac blends sawmill residues with logs unsuitable for lumber. Crofton operated as a pulp receiver in the model year before its December 2025 closure announcement. The truck network excludes marine and ferry procurement. <a data-cite="wfp">Western Forest Products AIF</a> · <a data-cite="harmac">Harmac Pacific</a> · <a data-cite="crofton">Crofton closure announcement</a></p>
+      <h3 id="bc-geography">5.3 Industrial geography and map atlas</h3>
+      <div class="atlas" data-atlas="BC"></div>
+      <h3 id="bc-supply">5.4 Fibre availability, industrial demand and spatial allocation</h3>
+      <div class="provincial-narrative">
+        <p id="bc-anchor"></p>
+        <p>The Interior ratio calibrates chip recovery from estimated lumber output. Commercially allocable tonnage also depends on realised production and the share available for external sale. The distinction matters in the Cariboo, where installed capacity can overstate annual log intake during curtailments. Reported production takes precedence where available. Disclosed curtailments or assumed utilisation inform other estimates, and abrupt shift changes may escape annual aggregation. The downloadable inventory retains the Lower Mainland, North Coast and Peace records outside the central optimization catchments. <a data-cite="westfraser">West Fraser annual report</a> · <a data-cite="sinclar">Sinclar operating updates</a></p>
+        <p id="bc-demand">The market for these residues depends on downstream capacity and feedstock specifications. Northwood’s estimated receiving margin reflects the curtailment of one pulp line. In Quesnel, West Fraser’s Cariboo Pulp operation sits alongside the company’s separate sawmill and panel assets, while Celgar and Skookumchuck broaden the southeastern chip market. Panel and pellet plants can absorb modelled fines, and Williams Lake’s assumed process-heat margin can accommodate bark. Installed capacity alone is therefore a poor proxy for demand by grade. <a data-cite="northwood-line">Northwood single-line announcement</a> · <a data-cite="mercer">Mercer 2025 10-K</a> · <a data-cite="drax">Pellet catchment study</a></p>
+        <p id="bc-routes">Technical compatibility translates into an admissible procurement link only where an eligible truck route connects the mills. Interior routes follow river valleys and mountain highways, subject to provincial and distance screens. A narrow strip along the 49th parallel reconciles discrepancies in the generalized boundary for the southeastern Interior. Vancouver Island forms a separate component of the screened network. At Harmac, the public approach ends near Wave Place, about 700 metres from the published plant location. The cached route excludes the remaining private segment. <a data-cite="boundary">International Boundary Commission maps</a> · <a data-cite="harmac-road">Regional transportation plan</a></p>
+        <p id="bc-reference">The gravity-based reconstruction combines external supply, receiving margins and admissible routes. The prior attenuates the weight of distant destinations using a central decay distance of 150 km and sensitivity values of 80 and 260 km. These specifications represent assumptions about procurement reach under incomplete shipment evidence. Company names and published sourcing regions document that evidence, while supply, demand and distance determine the prior weights.</p>
+      </div>
+      <h3 id="bc-gams">5.5 Provincial GAMS implementation</h3>
+      <p><code>british_columbia.gms</code> loads grade-specific margins and freight coefficients from the generated B.C. include. The first solve establishes feasible throughput, which the second holds fixed while minimizing freight across the Cariboo, Island and southern catchments in a single annual problem. <a href="#code">GAMS files and input includes</a></p>
+      <h3 id="bc-allocation">5.6 Optimized industrial fibre allocation</h3>
+      <p>The largest modelled adjustment increases chip deliveries from Quesnel Sawmill to Cariboo Pulp. Dunkley shifts some chips to Northwood, releasing receiving capacity at Cariboo Pulp that its shipments occupied in the reconstruction. The opportunity cost of assigning that capacity to one sawmill thus depends on the procurement alternatives available to others.</p>
+      <div id="bc-flow-analysis"></div>
+      <h3 id="bc-expenditure">5.7 Transportation expenditures and potential savings</h3>
+      <p>Loaded transportation intensity is measured in oven-dry metric tonne-kilometres (ODMT-km). Carrying one dry tonne over one kilometre contributes one ODMT-km. Ontario follows the same convention.</p>
+      <div id="bc-results"></div>
+      <h3 id="bc-external">5.8 U.S. and interprovincial fibre movements</h3>
+      <p>Mercer identifies Canadian suppliers and, for Celgar, U.S. sources. The disclosure establishes the countries of origin but leaves bilateral quantities and shipping modes undetermined. The extended model evaluates a bounded Radium-to-Hinton opportunity in Alberta, with a reduced truck payload and added handling. Washington, Idaho and Montana remain relevant to southeastern procurement. The model excludes domestic routes through those states and admits no import supply. <a data-cite="mercer">Mercer 10-K</a> · <a data-cite="hinton">Mondi Hinton</a></p>
+      <div id="bc-external-results"></div>
+      <h3 id="bc-sensitivity">5.9 Disruption and industrial implications</h3>
+      <div id="bc-closure"></div>
+      <p>Removing Crofton concentrates the Island sample’s chip demand at Harmac, whose eligible capacity under the central margins can absorb all modelled Island chip supply. Higher volumes, grade segregation or private gate limits could alter that result. Marine and barge markets require separate costs and capacity constraints. Northwood’s July 2026 closure announcement further limits the use of the historical allocation for current procurement. <a data-cite="northwood">B.C. Ministry of Forests statement</a></p>
+    </section>
+
+    <section id="ontario" data-nav="Ontario">
+      <h2>6. Ontario</h2>
+      <p class="section-deck">Boreal manufacturing catchments from Dryden and Thunder Bay to Hornepayne, Kapuskasing and Timmins.</p>
+      <h3 id="on-economy">6.1 Manufacturing infrastructure and industrial restructuring</h3>
+      <p>Ontario’s mill licence dataset covers primary and secondary manufacturers. Curtailment of pulp and paper capacity can leave sawmills with wet chips that are costly to store and transport. Across 15 recipients in fiscal 2024–25, the provincial chip support programme recorded transfers of more than 810,000 green metric tonnes to alternative or more distant outlets. The fiscal aggregate documents the search for markets while leaving calendar-year dry shipments unobserved. <a data-cite="on-license">Licence records</a> · <a data-cite="on-biomass">Biomass interim report</a></p>
+      <h3 id="on-regions">6.2 Northwestern, Northeastern and Southern Ontario</h3>
+      <p>Northwestern Ontario connects lumber operations in Atikokan, Ignace and Thunder Bay with kraft and pellet producers. Hornepayne and White River lie between the major catchments. Farther east, several GreenFirst mills sit along the Highway 11 procurement corridor. Southern and eastern facilities participate in feedstock and freight markets outside this boreal sample.</p>
+      <h3 id="on-geography">6.3 Industrial geography and map atlas</h3>
+      <div class="atlas" data-atlas="ON"></div>
+      <h3 id="on-margins">6.4 Fibre generation, transportation accessibility and reference allocation</h3>
+      <div class="provincial-narrative">
+        <p id="on-anchor"></p>
+        <p>Domtar discloses 514 million board feet of aggregate capacity in Northwestern Ontario. The model apportions capacity across three sites using assumed shares and estimates residue generation from operating utilisation. At Dryden, the reported annual scale of 327,000 air-dried tonnes of pulp is converted to dry product and adjusted for pulping yield and the assumed residue-chip share to estimate external intake. Ontario’s environmental registry supports the operating classification of the Atikokan pellet plant. Annual third-party intake at that plant is scenario-dependent. <a data-cite="domtar">Domtar Northwestern sites</a> · <a data-cite="dryden">Dryden facility brochure</a> · <a data-cite="biopower">Atikokan operating evidence</a></p>
+        <p id="on-corridors">Highways 11 and 17 connect the dispersed Great Lakes and interior catchments. Straight-line separation can misstate a sawmill’s relative road access to Thunder Bay and Kapuskasing. At Hornepayne, proximity changes the scope of the freight market itself. The adjacent sawmill supplies the power facility through an internal transfer, leaving only the small external fuel margin open to other suppliers in the model.</p>
+        <p id="on-reference">The Ontario reconstruction adopts a central decay distance of 200 km and sensitivity values of 115 and 340 km. The longer central specification places more relative weight on remote receivers than the B.C. prior and represents an assumption about procurement reach across Northern Ontario’s dispersed catchments. The provincial chip assistance programme documents the use of alternative and more distant outlets. Its fiscal-year green-tonne totals contextualize that assumption while leaving the decay coefficient and model-year mill-to-mill shipments unidentified. <a data-cite="on-biomass">Biomass interim report</a></p>
+      </div>
+      <h3 id="on-gams">6.5 Provincial GAMS implementation</h3>
+      <p><code>ontario.gms</code> applies the two-stage formulation to Ontario’s route, price, operating and grade inputs. The domestic include exposes Kapuskasing’s receiving margin and route bounds for inspection and scenario testing. <a href="#code">Ontario run files</a></p>
+      <h3 id="on-allocation">6.6 Optimized fibre redistribution</h3>
+      <p>Optimization increases deliveries from the Thunder Bay sawmill to its nearby pulp site and strengthens the local connection in Kapuskasing. At Dryden, Atikokan replaces some Thunder Bay shipments. This concentration reduces freight in the central case and makes continued access to individual receivers more consequential for their suppliers.</p>
+      <div id="on-flow-analysis"></div>
+      <h3 id="on-expenditure">6.7 Transportation expenditure and operational efficiency</h3>
+      <div id="on-results"></div>
+      <h3 id="on-external">6.8 Cross-border industrial relationships</h3>
+      <p>Packaging Corporation of America identifies Ontario and Manitoba among the historical wood sources for International Falls. Minnesota records document the processing of softwood, including residue chips. The cross-border scenario admits up to 20,000 ODMT of external chip demand and incorporates a border fee, an assumed exchange rate and reduced payload. Potential markets in Quebec, Manitoba and the Great Lakes states require further verification. HS 4401.21 covers coniferous chips or particles and HS 4401.22 covers non-coniferous material. Canada’s export classification specifies oven-dry weight for both. Trade aggregates leave source mills and transportation modes undetermined. <a data-cite="pca">PCA historical sourcing</a> · <a data-cite="hs">2025 export classification</a> · <a data-cite="trade">Merchandise trade database</a></p>
+      <div id="on-external-results"></div>
+      <h3 id="on-sensitivity">6.9 Sensitivity to the loss of Kapuskasing demand</h3>
+      <div id="on-closure"></div>
+      <p>Ontario announced the paper mill’s idling in September 2025. The central case retains part-year intake. Setting that margin to zero for the full model year exposes the Northeast sawmills with few accessible outlets for their chips.</p>
+      <h3 id="on-diversification">6.10 Industrial diversification and regional development</h3>
+      <p>The benefits of industrial diversification depend on feedstock compatibility. A panel line may expand the market for fines with little effect on coarse chip volumes. Utility contracts under the Biomass Action Plan can stabilize local demand, and CRIBE’s Economic Fibre Supply Model can help identify prospective markets. Routed connections provide an initial test of which catchments could supply a new facility. <a data-cite="on-plan">Forest Biomass Action Plan</a> · <a data-cite="on-roadmap">Ontario’s forest sector roadmap</a></p>
+    </section>
+
+    <section id="comparison" data-nav="Provincial comparison">
+      <h2>7. Comparative analysis</h2>
+      <h3 id="comparison-dashboard">7.1 Network topology and comparative dashboard</h3>
+      <div id="dashboard" class="dashboard"></div>
+      <h3 id="spatial-intensity">7.2 Spatial concentration and transportation intensity</h3>
+      <p>Common dry-mass and freight definitions make the two calibrated networks comparable. Island separation and mountain corridors shape the B.C. route set, while boreal east–west corridors organize Ontario’s. Estimated transportation intensity also reflects network size, the composition of receiving industries and the scope for long-haul reallocation.</p>
+      <div class="formula">\[
+        \begin{aligned}
+          K(\mathbf x)&=\sum_{a\in\mathcal A}d_a^Lx_a,\\
+          \overline d(\mathbf x)&=\frac{K(\mathbf x)}{\sum_{a\in\mathcal A}x_a}
+                    \quad\bigl(\sum_a x_a>0\bigr),\\
+          N(\mathbf x)&=\sum_{a\in\mathcal A}\frac{x_a}{p_a}.
+        \end{aligned}
+      \]</div>
+      <dl class="notation" aria-label="Transportation metrics notation">
+        <dt>\(d_a^L\)</dt><dd>Loaded routed distance on arc \(a\) in kilometres.</dd>
+        <dt>\(p_a\)</dt><dd>Usable dry payload on arc \(a\) in ODMT per trip.</dd>
+        <dt>\(K(\mathbf x)\)</dt><dd>Loaded transport volume in ODMT-km per year.</dd>
+        <dt>\(\overline d(\mathbf x)\)</dt><dd>Shipment-weighted loaded haul in kilometres.</dd>
+        <dt>\(N(\mathbf x)\)</dt><dd>Estimated annual truck equivalents. This measure allows fractional trips.</dd>
+      </dl>
+      <p>Loaded ODMT-km aggregates route distances weighted by dry shipment mass. Normalizing by total deliveries yields the shipment-weighted mean haul. Truck equivalents are estimated by dividing each grade-specific shipment by its dry payload before summation.</p>
+      <figure class="panel"><figcaption>Distance and expenditure along the shipment distribution</figcaption><div id="distribution"></div></figure>
+      <h3 id="network-allocation">7.3 Differences in industrial allocation</h3>
+      <p>Substitution occurs among technologically compatible outlets. Shifting procurement between pulp mills reallocates chips, while additional pellet or MDF capacity primarily affects fines. A reduction in one receiver’s expenditure can reflect reassignment of freight to another buyer.</p>
+      <h3 id="comparison-savings">7.4 Conditional savings and reconstruction uncertainty</h3>
+      <p>Conditional savings are the difference between reconstructed and optimized freight expenditure at common unit rates and aggregate throughput.</p>
+      <div class="formula formula-green">\[
+        C(\mathbf x)=\sum_{a\in\mathcal A}c_a x_a,\qquad
+        \Delta C=C(\mathbf x^0_{\mathcal A})-C^* .
+      \]</div>
+      <dl class="notation" aria-label="Freight savings notation">
+        <dt>\(C(\mathbf x)\)</dt><dd>Annual freight expenditure on the real shipment arcs in CAD/year.</dd>
+        <dt>\(\mathbf x^0_{\mathcal A}\)</dt><dd>Reconstructed reference restricted to real arcs.</dd>
+        <dt>\(C^*\)</dt><dd>Optimized freight expenditure at common throughput.</dd>
+        <dt>\(\Delta C\)</dt><dd>Conditional annual savings in CAD. The percentage divides by reconstructed freight when that cost is positive.</dd>
+      </dl>
+      <div id="uncertainty-table"></div>
+      <p>Three deterministic reconstructions quantify how savings vary with the assumed distance decay. Joint scenarios perturb availability, demand, payload and fuel. Both ranges describe outcomes under specified assumptions and carry no statistical coverage interpretation. At fixed margins and throughput, the minimum and maximum feasible costs bound the unknown reference expenditure. Those bounds partially identify the scope for savings.</p>
+      <h3 id="resilience">7.5 Industrial resilience and processing capacity</h3>
+      <p>Resilience to a closure depends on access to grade-compatible receiving capacity. Even a sawmill operating near capacity can lose much of its market when a strategically located receiver ceases intake. Delivered tonnage and the number of eligible links together indicate dependence on individual buyers.</p>
+      <h3 id="policy">7.6 Provincial policy implications</h3>
+      <p>An audited inventory of routes and margins can help either province delineate a proposed facility’s procurement catchment. Where disruption exposes dependence on one outlet, alternative truck access and verified grade acceptance can matter as much as additional installed capacity.</p>
+    </section>
+
+    <section id="extensions" data-nav="Model extensions">
+      <h2>8. Extensions to the optimization framework</h2>
+      <h3 id="contract">8.1 Contractual rigidities and reallocation costs</h3>
+      <p>The contractual scenario sets a common minimum retention share for each reconstructed shipment. A separate formulation could cap the aggregate absolute deviation from the reference across all arcs.</p>
+      <div class="formula formula-peach">\[
+        \begin{aligned}
+          x_a &\ge f x_a^0,\qquad 0\le f\le 1,\\
+          z_a &\ge x_a-x_a^0,\\
+          z_a &\ge x_a^0-x_a,\qquad \sum_a z_a\le R .
+        \end{aligned}
+      \]</div>
+      <dl class="notation" aria-label="Contract restriction notation">
+        <dt>\(x_a^0\)</dt><dd>Reconstructed annual shipment on real arc \(a\).</dd>
+        <dt>\(f\)</dt><dd>Fraction of that shipment retained as a lower bound.</dd>
+        <dt>\(z_a\)</dt><dd>Auxiliary bound on the absolute annual change in shipment, in ODMT/year.</dd>
+        <dt>\(R\)</dt><dd>Maximum total annual reallocation in ODMT/year under the theoretical option.</dd>
+      </dl>
+      <p>The frontier varies the retention floors at fixed throughput. Higher floors can narrow the set of reallocations available to reduce freight.</p>
+      <figure class="panel peach"><figcaption>Savings available at different retention floors</figcaption><div id="contracts"></div></figure>
+      <h3 id="integer-trucking">8.2 Mixed-integer transportation</h3>
+      <p>The whole-truck model incurs the full cost of every dispatched trip, including a final trip with a partial load.</p>
+      <div class="formula">\[
+        x_a\le p_a n_a,\qquad
+        n_a\in\mathbb Z_{\ge0},\quad n_a\le\lceil U_a/p_a\rceil.
+      \]</div>
+      <dl class="notation" aria-label="Whole-truck notation">
+        <dt>\(n_a\)</dt><dd>Whole annual trips on arc \(a\).</dd>
+        <dt>\(p_a\)</dt><dd>Dry payload in ODMT per trip.</dd>
+        <dt>\(U_a\)</dt><dd>Arc capacity in ODMT/year.</dd>
+      </dl>
+      <p>A fixed charge for initiating a procurement relationship could enter through a binary indicator \(y_a\) and the bound \(x_a\le U_a y_a\). The resulting annual trip counts would still leave dispatch timing unspecified.</p>
+      <div id="mip-results"></div>
+      <h3 id="carbon">8.3 Carbon emissions and environmental externalities</h3>
+      <p>For each arc, multiplying estimated diesel use on both legs by 2.681 kg CO₂ per litre and dividing by dry payload yields the direct emissions coefficient. The frontier varies the value assigned to those emissions at fixed annual throughput. <a data-cite="co2">Environment and Climate Change Canada factor</a></p>
+      <div class="formula formula-green">\[
+        \begin{aligned}
+          E(\mathbf x)&=\sum_{a\in\mathcal A}e_a x_a,\\
+          C_\tau(\mathbf x)&=C(\mathbf x)+\tau E(\mathbf x).
+        \end{aligned}
+      \]</div>
+      <dl class="notation" aria-label="Emissions and carbon valuation notation">
+        <dt>\(e_a\)</dt><dd>Direct tailpipe emissions in tonnes of CO₂ per ODMT shipped.</dd>
+        <dt>\(E(\mathbf x)\)</dt><dd>Annual tailpipe emissions in tonnes of CO₂.</dd>
+        <dt>\(\tau\)</dt><dd>Value in Canadian dollars per tonne of CO₂.</dd>
+        <dt>\(C_\tau(\mathbf x)\)</dt><dd>Annual objective after adding the carbon value to physical freight.</dd>
+      </dl>
+      <p>The cost series reports freight expenditure before monetizing emissions. A single allocation can remain optimal over a range of carbon values before the solution shifts to another. The accounting boundary covers tailpipe combustion and excludes upstream fuel, wood carbon, forest management and plant operations.</p>
+      <figure class="panel teal"><figcaption>Cost and tailpipe CO₂ under alternative carbon values</figcaption><div id="carbon-chart"></div></figure>
+      <h3 id="disruption">8.4 Plant disruptions, fuel and supply shocks</h3>
+      <p>The fuel scenario varies diesel costs on both legs while holding nonfuel rates constant. A separate sensitivity test scales all original supply margins by a common factor.</p>
+      <div class="formula formula-peach">\[S'_{ik}=(1+\delta_s)S_{ik}.\]</div>
+      <dl class="notation" aria-label="Supply sensitivity notation">
+        <dt>\(S'_{ik}\)</dt><dd>Scenario supply in ODMT/year.</dd>
+        <dt>\(\delta_s\)</dt><dd>Proportional supply change. A value of \(-0.10\) reduces supply by 10%.</dd>
+      </dl>
+      <p>Scaling all route costs by a common positive factor preserves the fixed-throughput optimum. A supply shock can alter both feasible throughput and the preferred allocation, so the results report expenditure alongside deliveries.</p>
+      <figure class="panel blue"><figcaption>Fuel and supply stress tests</figcaption><div id="sensitivity-chart"></div></figure>
+      <div id="scenario-table"></div>
+      <h3 id="robust">8.5 Stochastic and robust optimization</h3>
+      <p>The implemented scenarios use deterministic margins. In a two-stage stochastic extension, purchasers could commit to contract quantities before a disruption and adjust dispatches once it occurs. The objective would minimize the cost of initial commitments plus expected dispatch expenditure.</p>
+      <div class="formula">\[\mathbf c^\top\mathbf x+\mathbb E_{\omega}\bigl[Q(\mathbf x,\omega)\bigr]\]</div>
+      <dl class="notation" aria-label="Stochastic extension notation">
+        <dt>\(\mathbf x\)</dt><dd>First-stage contractual quantities.</dd>
+        <dt>\(\omega\)</dt><dd>Realized disruption scenario.</dd>
+        <dt>\(Q(\mathbf x,\omega)\)</dt><dd>Cost of dispatch adjustments given contracts and the realized disruption.</dd>
+        <dt>\(\mathbb E_{\omega}\)</dt><dd>Expectation under scenario probabilities.</dd>
+      </dl>
+      <p>A robust extension could reserve backup receiving capacity against a bounded set of disruptions. The stochastic and robust alternatives require evidence for scenario probabilities and uncertainty bounds, respectively.</p>
+      <h3 id="multiperiod">8.6 Multiperiod fibre allocation</h3>
+      <p>A seasonal formulation could link successive periods through inventories of residual fibre.</p>
+      <div class="formula formula-green">\[I_t=I_{t-1}+S_t-x_t-\ell_t.\]</div>
+      <dl class="notation" aria-label="Seasonal inventory notation">
+        <dt>\(I_t\)</dt><dd>Dry inventory at the end of period \(t\), in ODMT.</dd>
+        <dt>\(S_t\)</dt><dd>New dry supply during the period.</dd>
+        <dt>\(x_t\)</dt><dd>Dry shipments dispatched during the period.</dd>
+        <dt>\(\ell_t\)</dt><dd>Dry material lost to degradation.</dd>
+      </dl>
+      <p>Period-specific purchase minima, truck availability and road restrictions could expose bottlenecks concealed by annual aggregation.</p>
+    </section>
+
+    <section id="reproducibility" data-nav="Reproducibility">
+      <h2>9. Reproducibility and computation</h2>
+      <h3 id="code">9.1 Complete GAMS source code</h3>
+      <div id="gams-code" class="code-grid"></div>
+      <h3 id="python">9.2 Python and GeoPandas implementation</h3>
+      <div id="python-code" class="code-grid"></div>
+      <h3 id="pipeline">9.3 Data transformation pipeline</h3>
+      <p>The pipeline retrieves public records, matches facility identifiers and reconciles operating evidence at each site. It converts quantities to dry mass, screens both truck legs and prices eligible arcs before solving the linear program, fitting the reference and auditing the objectives. The page renders saved results and derived geometries directly.</p>
+      <h3 id="downloads">9.4 Downloadable datasets and results</h3>
+      <div id="download-list" class="download-grid"></div>
+      <h3 id="validation">9.5 Computational validation</h3>
+      <p>The primal feasibility audit checks positive supply and demand violations \([Bx-b]_+\), nonnegativity, arc bounds and the throughput equality. It independently recomputes \(\sum c_ax_a\). Residual supply and unmet demand quantify the unused margins. Independent solvers may return different allocations with objectives that agree within numerical tolerance. The equal-cost-face probe tests for an alternative optimum along one deterministic direction.</p>
+      <div id="validation-table"></div>
+    </section>
+
+    <section id="conclusions" data-nav="Conclusions">
+      <h2>10. Conclusions and limitations</h2>
+      <div id="conclusion-results" class="panel green"></div>
+      <p>Road access, fibre grade and receiving capacity jointly delimit the market for sawmill co-products. Vancouver Island’s separate truck catchment restricts the outlets that remain after a coastal closure. In Northern Ontario, reaching alternatives can require long hauls even where provincial capacity remains available. Assessing a proposed panel, pellet or energy plant requires a grade-specific mass balance and evidence of truck access.</p>
+      <p>The annual optimum quantifies the scope for coordination under specified margins and freight coefficients. Under delivered pricing, the sawmill initially bears freight and may retain more of the benefit. Under mill-gate pricing with buyer pickup, the purchaser initially captures the freight reduction. Contract terms, backhaul availability, procurement prices, disruption risk and bargaining power govern the distribution of these gains. Commercial feasibility and firm-level benefits depend on decentralized decisions and costs.</p>
+      <p>Undisclosed shipments, limited measurements of contestable feedstock, changes in mill operations and incomplete truck restriction data constrain predictive use. Evidence on procurement contracts, seasonality and regional alternatives could alter both the reconstructed reference and the feasible set. The results support catchment-level evaluation of specific industrial changes and freight policies.</p>
+    </section>
+
+    <section id="references" data-nav="References">
+      <h2>References</h2>
+      <p><a href="2026-12-02-gams-optimization-fiber-flow/sources.csv" download>Download the source manifest</a></p>
+      <ol id="reference-list"></ol>
+    </section>
+  </main>
+</body>
+</html>

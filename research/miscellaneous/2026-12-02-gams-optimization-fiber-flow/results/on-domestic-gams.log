@@ -1,0 +1,113 @@
+--- Job ontario.gms Start 12/02/26 02:20:42 54.7.0 8b4e16d1 WEX-WEI x86 64bit/MS Windows
+--- Applying:
+    <GAMS runtime>\gmsprmNT.txt
+--- GAMS Parameters defined
+    Input models\ontario.gms
+    Output results\on-domestic-gams.lst
+    ScrDir 225a\
+    SysDir <GAMS runtime>\
+    LogOption 3
+    AppendLog 1
+    --output results/on-domestic-gams.csv
+    --inputs models/on-domestic.inc
+System information: 4 physical cores and 16 Gb physical memory detected
+GAMS 54.7.0   Copyright (C) 1987-2026 GAMS Development. All rights reserved
+--- Starting compilation
+--- ontario.gms(4) 2 Mb
+--- > fibre_transport_core.gms(5) 2 Mb
+--- >> on-domestic.inc(350) 3 Mb
+--- > fibre_transport_core.gms(45) 3 Mb
+--- ontario.gms(4) 3 Mb
+--- Starting execution: elapsed 0:00:00.028
+--- ontario.gms(375) 4 Mb
+--- Generating LP model fibre
+--- ontario.gms(376) 4 Mb
+---   34 rows  34 columns  130 non-zeroes
+--- Range statistics (absolute non-zero finite values)
+--- RHS       [min, max] : [ 5.950E+03, 9.946E+04] - Zero values observed as well
+--- Bound     [min, max] : [ 5.950E+03, 9.875E+04] - Zero values observed as well
+--- Matrix    [min, max] : [ 1.000E+00, 1.784E+02]
+--- Executing CPLEX (Solvelink=2): elapsed 0:00:00.085
+
+IBM ILOG CPLEX   54.7.0 8b4e16d1 Nov 9, 2026           WEI x86 64bit/MS Window
+
+--- GMO setup time: 0.00s
+--- GMO memory 0.51 Mb (peak 0.51 Mb)
+--- Dictionary memory 0.00 Mb
+--- Cplex 22.2.0.1 link memory 0.00 Mb (peak 0.00 Mb)
+--- Starting Cplex
+
+Version identifier: 22.2.0.1 | 2026-10-22 | 48afc4248
+CPXPARAM_Advance                                 0
+CPXPARAM_MIP_Display                             4
+CPXPARAM_MIP_Pool_Capacity                       0
+CPXPARAM_Preprocessing_QCPDuals                  0
+CPXPARAM_MIP_Tolerances_AbsMIPGap                0
+CPXPARAM_MIP_Tolerances_MIPGap                   0
+Tried aggregator 1 time.
+LP Presolve eliminated 25 rows and 23 columns.
+Reduced LP has 8 rows, 11 columns, and 21 nonzeros.
+Presolve time = 0.00 sec. (0.02 ticks)
+Initializing dual steep norms . . .
+
+Iteration log . . .
+Iteration:     1   Dual objective     =        354743.901608
+
+--- LP status (1): optimal.
+--- Cplex Time: 0.00sec (det. 0.04 ticks)
+
+
+Optimal solution found
+Objective:       270493.354280
+
+--- Reading solution for model fibre
+--- Executing after solve: elapsed 0:00:00.158
+--- ontario.gms(378) 4 Mb
+--- Generating LP model fibre
+--- ontario.gms(379) 4 Mb
+---   34 rows  34 columns  130 non-zeroes
+--- Range statistics (absolute non-zero finite values)
+--- RHS       [min, max] : [ 5.950E+03, 9.946E+04] - Zero values observed as well
+--- Bound     [min, max] : [ 5.950E+03, 2.705E+05] - Zero values observed as well
+--- Matrix    [min, max] : [ 1.000E+00, 1.784E+02]
+--- Executing CPLEX (Solvelink=2): elapsed 0:00:00.160
+
+IBM ILOG CPLEX   54.7.0 8b4e16d1 Nov 9, 2026           WEI x86 64bit/MS Window
+
+--- GMO setup time: 0.00s
+--- GMO memory 0.51 Mb (peak 0.51 Mb)
+--- Dictionary memory 0.00 Mb
+--- Cplex 22.2.0.1 link memory 0.00 Mb (peak 0.00 Mb)
+--- Starting Cplex
+
+Version identifier: 22.2.0.1 | 2026-10-22 | 48afc4248
+CPXPARAM_Advance                                 2
+CPXPARAM_MIP_Display                             4
+CPXPARAM_MIP_Pool_Capacity                       0
+CPXPARAM_Preprocessing_QCPDuals                  0
+CPXPARAM_MIP_Tolerances_AbsMIPGap                0
+CPXPARAM_MIP_Tolerances_MIPGap                   0
+Tried aggregator 1 time.
+LP Presolve eliminated 24 rows and 18 columns.
+Reduced LP has 9 rows, 16 columns, and 39 nonzeros.
+Presolve time = 0.00 sec. (0.03 ticks)
+
+Iteration log . . .
+Iteration:     1    Infeasibility =          5950.000000
+Switched to devex.
+Iteration:     3    Objective     =      14087629.732490
+
+--- LP status (1): optimal.
+--- Cplex Time: 0.00sec (det. 0.07 ticks)
+
+
+Optimal solution found
+Objective:      9764037.071963
+
+--- Reading solution for model fibre
+--- Executing after solve: elapsed 0:00:00.250
+--- ontario.gms(380) 4 Mb
+--- ontario.gms(399) 4 Mb
+--- Putfile export results\on-domestic-gams.csv
+*** Status: Normal completion
+--- Job ontario.gms Stop 12/02/26 02:20:43 elapsed 0:00:00.250

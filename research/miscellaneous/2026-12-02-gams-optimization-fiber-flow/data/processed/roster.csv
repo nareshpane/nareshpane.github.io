@@ -1,0 +1,41 @@
+id,group,facility_name,company_name,kind,region,product,capacity,capacity_unit,actual,utilization,contestable,status,source
+bc442,BC,Saltair,Western Forest Products,sawmill,Vancouver Island,LBR,240,MMfbm,173,,1,Produced lumber in 2025,wfp
+bc546,BC,Duke Point,Western Forest Products,sawmill,Vancouver Island,LBR,160,MMfbm,87,,0.95,Produced lumber in 2025; cedar excluded from contestable material,wfp
+bc320,BC,Cowichan Bay,Western Forest Products,sawmill,Vancouver Island,LBR,140,MMfbm,42,,0.13,Produced lumber in 2025; model only makes hemlock share contestable,wfp
+bc488,BC,Harmac Pacific,Nanaimo Forest Products,pulp,Vancouver Island,PLP,380000,t pulp,,0.82,0.27,Operating site,harmac
+bc483,BC,Crofton pulp,Domtar,pulp,Vancouver Island,PLP,380000,ADMT,,0.76,0.22,Pulp operated in 2025 before December closure announcement,crofton
+bc149,BC,Lakeland Mills,Sinclar Group,sawmill,Northern Interior,LBR,,MMfbm,,0.68,0.90,Operated in 2025; indefinite curtailment announced in October,sinclar
+bc158,BC,Dunkley Hixon,Dunkley Lumber,sawmill,Cariboo,LBR,,MMfbm,,0.75,0.85,Operating site,dunkley
+bc113,BC,Quesnel Sawmill,West Fraser,sawmill,Cariboo,LBR,,MMfbm,,0.72,0.9,Operating site,westfraser
+bc114,BC,Williams Lake Sawmill,West Fraser,sawmill,Cariboo,LBR,,MMfbm,,0.65,0.9,Operating with reduced shifts in 2025,westfraser
+bc95,BC,100 Mile Lumber,West Fraser,sawmill,Cariboo,LBR,,MMfbm,,0.71,0.9,Operating site,westfraser
+bc503,BC,Northwood,Canfor Pulp,pulp,Northern Interior,PLP,480000,ADMT,,0.77,0.28,Operating with one production line curtailed,canfor
+bc497,BC,Cariboo Pulp and Paper,West Fraser,pulp,Cariboo,PLP,,ADMT,,0.80,0.34,Operating site under sole West Fraser ownership,westfraser
+bc948,BC,Williams Lake Pellets,Drax,pellet,Cariboo,PLT,,t pellets,,0.78,0.32,Operating site,drax
+bc113panel,BC,WestPine MDF,West Fraser,panel,Cariboo,PNL,125000,t panels scenario,,0.72,0.39,Operating site; mass throughput is a scenario assumption,westfraser
+bc70,BC,Adams Lake,Interfor,sawmill,Thompson-Okanagan,LBR,,MMfbm,,0.81,0.88,Operating site,interfor
+bc2,BC,Kamloops Pulp,Kruger,pulp,Thompson-Okanagan,PLP,400000,t pulp,,0.80,0.28,Operating site,kruger
+bc68,BC,Armstrong Sawmill,Tolko,sawmill,Thompson-Okanagan,LBR,,MMfbm,,0.70,0.60,Integrated plant; external availability discounted,tolko
+bc929,BC,Armstrong Pellets,Drax,pellet,Thompson-Okanagan,PLT,,t pellets,,0.77,0.36,Operating site,drax
+bc62,BC,Castlegar Sawmill,Interfor,sawmill,Kootenays,LBR,,MMfbm,,0.77,0.87,Operating site,interfor
+bc30,BC,Grand Forks,Interfor,sawmill,Kootenays,LBR,,MMfbm,,0.77,0.87,Operating site,interfor
+bc90,BC,Radium Sawmill,Canfor,sawmill,Kootenays,LBR,,MMfbm,,0.72,0.88,Operating site,canfor
+bc1,BC,Skookumchuck,Domtar,pulp,Kootenays,PLP,,ADMT,,0.80,0.30,Operating site,domtar-bc
+bc501,BC,Celgar,Mercer International,pulp,Kootenays,PLP,520000,ADMT,,0.79,0.35,Operating site; Canadian and US sourcing disclosed,mercer
+on2114,ON,Atikokan Sawmill,Domtar (Resolute FP Canada),sawmill,Northwestern,Saw,140,MMfbm scenario,,0.76,0.88,Operating in 2025; assigned share of 514 MMfbm group capacity,domtar
+on2590,ON,Thunder Bay Sawmill,Domtar (Resolute FP Canada),sawmill,Northwestern,Saw,274,MMfbm scenario,,0.76,0.88,Operating in 2025; assigned share of 514 MMfbm group capacity,domtar
+on1301,ON,Ignace Sawmill,Domtar (Resolute FP Canada),sawmill,Northwestern,Saw,100,MMfbm scenario,,0.70,0.88,Operating in 2025; 2026 idling; assigned share of group capacity,domtar
+on1103,ON,Dryden Fibre,Dryden Fibre Canada,pulp,Northwestern,pulp,327000,ADMT,,0.83,0.19,Operating in 2025,dryden
+on2504,ON,Thunder Bay Pulp and Paper,Thunder Bay Pulp and Paper,pulp,Northwestern,pulp,300000,ADMT scenario,,0.76,0.20,Integrated mill operated in 2025; pulp throughput is a scenario assumption,on-biomass
+on2113,ON,Atikokan BioPower,BioPower Sustainable Energy,pellet,Northwestern,pellet,85000,t pellets scenario,,0.75,0.32,Operating pellet mill; throughput is a scenario assumption,biopower
+on4704,ON,White River Sawmill,White River Forest Products,sawmill,North-Central,Saw,160,MMfbm scenario,,0.70,0.77,Licensed operating site; throughput is a scenario assumption,on-license
+on3401,ON,Hornepayne Sawmill,Hornepayne Lumber,sawmill,North-Central,Saw,125,MMfbm scenario,,0.73,0.68,Operating site; throughput is a scenario assumption,on-biomass
+on3412,ON,Hornepayne Power,Hornepayne Power,bioenergy,North-Central,energy,50000,ODMT fuel scenario,,0.85,0.40,Operating; in-complex fuel reserved before external demand,on-power
+on3406,ON,Hearst Sawmill,GreenFirst Forest Products,sawmill,Northeastern,Saw,110,MMfbm,,0.72,0.89,Owned and operated in 2025,greenfirst
+on3101,ON,Chapleau Sawmill,GreenFirst Forest Products,sawmill,Northeastern,Saw,150,MMfbm,,0.72,0.89,Owned and operated in 2025,greenfirst
+on3521,ON,Kapuskasing Sawmill,GreenFirst Forest Products,sawmill,Northeastern,Saw,105,MMfbm,,0.72,0.89,Owned and operated in 2025,greenfirst
+on3202,ON,Cochrane Sawmill,GreenFirst Forest Products,sawmill,Northeastern,Saw,160,MMfbm,,0.72,0.89,Owned and operated in 2025,greenfirst
+on3506,ON,Kapuskasing Paper,Kap Paper,pulp,Northeastern,pulp,220000,t paper scenario,,0.60,0.48,Part-year operating case following September 2025 idling,kap
+on3803,ON,Timmins Sawmill,Interfor (EACOM),sawmill,Northeastern,Saw,145,MMfbm scenario,,0.70,0.85,Operating in 2025; individual capacity is a scenario assumption,interfor
+abHinton,BC,Hinton Pulp,Mondi,pulp,Alberta,pulp,250000,t pulp,,1,0.04,External market scenario only,hinton
+mnFalls,ON,International Falls Paper,Packaging Corporation of America,pulp,Minnesota,pulp,20000,ODMT chip offer scenario,,1,1,External market scenario only,pca

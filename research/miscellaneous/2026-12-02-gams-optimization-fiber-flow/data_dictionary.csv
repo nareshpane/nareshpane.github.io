@@ -1,0 +1,53 @@
+file,field_or_pattern,definition,unit,observation_status
+facilities.csv,facility_id,Stable physical site ID with suffix to distinguish a second site sharing a registry code,identifier,derived
+facilities.csv,facility_name and company_name,Physical mill and operating or owning organization,text,reported
+facilities.csv,facility_type,Modelled industrial role,category,derived from public operations
+facilities.csv,study_province and province and country,Focal study and physical jurisdiction,postal / ISO code,reported / model classification
+facilities.csv,municipality and region,Published locality and study catchment,text,reported locality / derived region
+facilities.csv,latitude and longitude,Facility point in WGS84,degrees,reported except approximate external site as specified
+facilities.csv,coordinate_source and coordinate_precision,Source manifest ID and access-point accuracy statement,text,reported / derived
+facilities.csv,published_inventory_status and published_inventory_date,Unreconciled layer status and warehouse update or effective date,text and ISO date,reported
+facilities.csv,licence_workbook_company and licence_location_offset_m,Ontario 2023–24 workbook cross-check on physical facility code and geodesic location difference,name and metres,reported name and derived distance
+facilities.csv,operational_status and status_verification_date,Reference-year classification and date reviewed,text and ISO date,reported evidence and qualified inference
+facilities.csv,production_capacity and capacity_unit,Reported or scenario native output capacity,native output unit,mixed see capacity_observation_status
+facilities.csv,actual_production,Public site-specific actual output where obtainable,native output unit,reported
+facilities.csv,estimated_output,Actual output or estimated annual production,native output unit,mixed
+facilities.csv,production_reference_year,Annual modelling period,calendar year,model choice
+facilities.csv,capacity_utilization,Output divided by capacity,fraction,mixed
+facilities.csv,contestable_share,Share available to eligible external supply or demand,fraction,assumed
+facilities.csv,primary_feedstock and accepted_fibre_types,Process feedstock and modelled eligibility,text,derived / assumed
+facilities.csv,estimated_residue_supply and estimated_residue_demand,Total contestable annual quantities,ODMT,derived and assumption-dependent
+facilities.csv,supply_* and demand_*,Grade-specific contestable annual quantities,ODMT,derived and assumption-dependent
+facilities.csv,mass_*,Estimated gross dry mass balance,ODMT,derived and assumption-dependent
+facilities.csv,data_source_id,Facility evidence source in the manifest,identifier,reported
+facilities.csv,observation_status and confidence_classification,Qualitative interpretation of site and margin evidence,text,derived
+annual_anchors.csv,months,Count of nonmissing monthly points,months,derived
+annual_anchors.csv,sum and mean,Annual total or mean from 12 complete months,original statistical unit times scale,derived from survey
+annual_anchors.csv,december_stock,December wood chip stocks without summation over the year,thousand ODMT,reported
+monthly_anchors.csv,value and quality,Original table value and Statistics Canada status flag,original statistical unit times scale,reported
+distance_matrix.csv,route_id,Stable origin-and-destination key,identifier,derived
+distance_matrix.csv,geodesic_km,WGS84 geodesic between facility points,km,derived
+distance_matrix.csv,loaded_km and empty_km,Length of recommended loaded or return route,km,derived
+distance_matrix.csv,loaded_hours and empty_hours,Router travel estimates,hours,derived
+distance_matrix.csv,configuration,Domestic route or bounded external scenario,category,model classification
+distance_matrix.csv,eligible and exclusion_reason,Outcome of each route screening condition,boolean and text,derived
+distance_matrix.csv,retrieved_utc,Route snapshot timestamp,ISO datetime,reported runtime
+route_cache.json.gz,legs,Complete decoded suggested road lines and service metrics,EPSG:4326 and kilometres and seconds,derived from OSM
+*-allocation.csv,arc_id,Stable route and grade identifier,identifier,derived
+*-allocation.csv,fibre,Physical grade key,category,assumed model grade
+*-allocation.csv,cap_odmt,Smaller of the source and receiver capacities,ODMT/year,derived
+*-allocation.csv,payload_odmt,Effective dry trailer load,ODMT/trip,assumed
+*-allocation.csv,cost_cad_odmt,Transportation-only unit cost,2025 CAD/ODMT,engineering estimate
+*-allocation.csv,diesel_l_odmt and co2_t_odmt,Estimated fuel and tailpipe carbon per delivered dry tonne,L/ODMT and t/ODMT,engineering estimate
+*-allocation.csv,reference_odmt and reference_cost_cad,Entropy reconstruction and evaluated freight,ODMT/year and 2025 CAD/year,reconstructed
+*-allocation.csv,optimized_odmt and optimized_cost_cad,Minimum-cost shipments and evaluated physical freight,ODMT/year and 2025 CAD/year,optimized
+*-allocation.csv,difference_odmt and disruption_odmt,Optimized minus reference and flows under receiver closure,ODMT/year,optimized
+*-allocation.csv,reduced_cost,Solver reduced cost for arc at chosen LP basis,2025 CAD/ODMT,optimized
+*-margins.csv,maximum_odmt and unmatched_odmt,Initial estimated limit and remaining optimized slack,ODMT/year,mixed
+*-gams.csv,record id fibre level marginal,GAMS export keys and solution values with units by row type,mixed,optimized
+*-sensitivity.csv,scenario and family,Name of scenario and experiment kind,text,model choice
+*-sensitivity.csv,cost and allocated,Freight and service under scenario assumptions,2025 CAD/year and ODMT/year,optimized
+*-sensitivity.csv,tonne_km and haul,Loaded movement and tonne-weighted loaded distance,ODMT-km/year and km,optimized
+*-sensitivity.csv,truckloads and vehicle_km,Continuous truck equivalents and loaded plus empty travel,trips/year and vehicle-km/year,optimized
+*-sensitivity.csv,emissions,Direct tailpipe carbon dioxide,t CO2/year,engineering estimate and optimization
+*-integer.csv,trips,Annual whole truckloads from the MIP,trips/year,optimized

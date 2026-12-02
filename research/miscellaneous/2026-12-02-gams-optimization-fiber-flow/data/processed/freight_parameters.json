@@ -1,0 +1,29 @@
+{
+  "nonfuel_loaded_cad_km": 1.42,
+  "nonfuel_empty_cad_km": 1.28,
+  "loaded_l_km": 0.42,
+  "empty_l_km": 0.33,
+  "handling_cad_trip": 125.0,
+  "dry_co2_kg_per_l": 2.681,
+  "wet_weight_limit_t": 24.0,
+  "box_m3": 95.0,
+  "specs": {
+    "chips": [
+      0.46,
+      0.34
+    ],
+    "fines": [
+      0.36,
+      0.23
+    ],
+    "bark": [
+      0.52,
+      0.3
+    ]
+  },
+  "us_border_cad_fixed": 65.0,
+  "us_documentation_usd": 100.0,
+  "CAD_per_USD": 1.4,
+  "max_external_wet_payload_t": 23.0,
+  "external_ab_handling_cad": 35.0
+}

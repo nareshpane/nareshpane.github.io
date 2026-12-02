@@ -1,0 +1,209 @@
+GAMS 54.7.0  8b4e16d1 Nov 9, 2026           WEX-WEI x86 64bit/MS Windows - 12/02/26 02:20:39 Page 1
+Two sawmills and two pulp mills
+C o m p i l a t i o n
+
+
+   2  Sets i /sawmillA, sawmillB/, j /pulpA, pulpB/;
+   3  Parameters s(i) /sawmillA 40, sawmillB 60/, d(j) /pulpA 55, pulpB 45/;
+   4  Table c(i,j) CAD per ODMT
+   5             pulpA pulpB
+   6  sawmillA       4     9
+   7  sawmillB       8     3;
+   8  Positive Variable x(i,j);
+   9  Variable z;
+  10  Equations supply(i), demand(j), objective;
+  11  supply(i).. sum(j,x(i,j)) =l= s(i);
+  12  demand(j).. sum(i,x(i,j)) =e= d(j);
+  13  objective.. z =e= sum((i,j), c(i,j)*x(i,j));
+  14  Model example /all/;
+  15  option lp=cplex;
+  16  solve example using lp minimizing z;
+  17  abort$(example.solvestat <> 1 or example.modelstat <> 1) 'Solve failed';
+  18  abort$(abs(z.l-415)>1e-6) 'Unexpected objective';
+  19  display z.l, x.l, supply.m, demand.m;
+
+
+COMPILATION TIME     =        0.000 SECONDS      3 MB  54.7.0 8b4e16d1 WEX-WEI
+GAMS 54.7.0  8b4e16d1 Nov 9, 2026           WEX-WEI x86 64bit/MS Windows - 12/02/26 02:20:39 Page 2
+Two sawmills and two pulp mills
+Equation Listing    SOLVE example Using LP From line 16
+
+
+---- supply  =L=  
+
+supply(sawmillA)..  x(sawmillA,pulpA) + x(sawmillA,pulpB) =L= 40 ; (LHS = 0)
+     
+supply(sawmillB)..  x(sawmillB,pulpA) + x(sawmillB,pulpB) =L= 60 ; (LHS = 0)
+     
+
+---- demand  =E=  
+
+demand(pulpA)..  x(sawmillA,pulpA) + x(sawmillB,pulpA) =E= 55 ; (LHS = 0, INFES = 55 ****)
+     
+demand(pulpB)..  x(sawmillA,pulpB) + x(sawmillB,pulpB) =E= 45 ; (LHS = 0, INFES = 45 ****)
+     
+
+---- objective  =E=  
+
+objective..  - 4*x(sawmillA,pulpA) - 9*x(sawmillA,pulpB) - 8*x(sawmillB,pulpA) - 3*x(sawmillB,pulpB) + z =E= 0 ; (LHS = 0)
+     
+GAMS 54.7.0  8b4e16d1 Nov 9, 2026           WEX-WEI x86 64bit/MS Windows - 12/02/26 02:20:39 Page 3
+Two sawmills and two pulp mills
+Column Listing      SOLVE example Using LP From line 16
+
+
+---- x  
+
+x(sawmillA,pulpA)
+                (.LO, .L, .UP, .M = 0, 0, +INF, 0)
+        1       supply(sawmillA)
+        1       demand(pulpA)
+       -4       objective
+
+x(sawmillA,pulpB)
+                (.LO, .L, .UP, .M = 0, 0, +INF, 0)
+        1       supply(sawmillA)
+        1       demand(pulpB)
+       -9       objective
+
+x(sawmillB,pulpA)
+                (.LO, .L, .UP, .M = 0, 0, +INF, 0)
+        1       supply(sawmillB)
+        1       demand(pulpA)
+       -8       objective
+
+REMAINING ENTRY SKIPPED
+
+---- z  
+
+z
+                (.LO, .L, .UP, .M = -INF, 0, +INF, 0)
+        1       objective
+
+GAMS 54.7.0  8b4e16d1 Nov 9, 2026           WEX-WEI x86 64bit/MS Windows - 12/02/26 02:20:39 Page 4
+Two sawmills and two pulp mills
+Range Statistics    SOLVE example Using LP From line 16
+
+
+RANGE STATISTICS (ABSOLUTE NON-ZERO FINITE VALUES)
+
+RHS       [min, max] : [ 4.000E+01, 6.000E+01] - Zero values observed as well
+Bound     [min, max] : [        NA,        NA] - Zero values observed as well
+Matrix    [min, max] : [ 1.000E+00, 9.000E+00]
+
+GAMS 54.7.0  8b4e16d1 Nov 9, 2026           WEX-WEI x86 64bit/MS Windows - 12/02/26 02:20:39 Page 5
+Two sawmills and two pulp mills
+Model Statistics    SOLVE example Using LP From line 16
+
+
+MODEL STATISTICS
+
+BLOCKS OF EQUATIONS           3     SINGLE EQUATIONS            5
+BLOCKS OF VARIABLES           2     SINGLE VARIABLES            5
+NON ZERO ELEMENTS            13
+
+
+GENERATION TIME      =        0.078 SECONDS      4 MB  54.7.0 8b4e16d1 WEX-WEI
+GAMS 54.7.0  8b4e16d1 Nov 9, 2026           WEX-WEI x86 64bit/MS Windows - 12/02/26 02:20:39 Page 6
+Two sawmills and two pulp mills
+Solution Report     SOLVE example Using LP From line 16
+
+
+               S O L V E      S U M M A R Y
+
+     MODEL   example             OBJECTIVE  z
+     TYPE    LP                  DIRECTION  MINIMIZE
+     SOLVER  CPLEX               FROM LINE  16
+
+**** SOLVER STATUS     1 Normal Completion
+**** MODEL STATUS      1 Optimal
+**** OBJECTIVE VALUE              415.0000
+
+ RESOURCE USAGE, LIMIT          0.000 10000000000.000
+ ITERATION COUNT, LIMIT         0    2147483647
+--- GMO setup time: 0.00s
+--- GMO memory 0.50 Mb (peak 0.50 Mb)
+--- Dictionary memory 0.00 Mb
+--- Cplex 22.2.0.1 link memory 0.00 Mb (peak 0.00 Mb)
+--- Starting Cplex
+
+
+--- LP status (1): optimal.
+--- Cplex Time: 0.00sec (det. 0.00 ticks)
+
+
+Optimal solution found
+Objective:          415.000000
+
+
+---- EQU supply  
+
+                LOWER          LEVEL          UPPER         MARGINAL
+
+sawmillA        -INF           40.0000        40.0000        -4.0000      
+sawmillB        -INF           60.0000        60.0000          .          
+
+---- EQU demand  
+
+             LOWER          LEVEL          UPPER         MARGINAL
+
+pulpA        55.0000        55.0000        55.0000         8.0000      
+pulpB        45.0000        45.0000        45.0000         3.0000      
+
+                           LOWER          LEVEL          UPPER         MARGINAL
+
+---- EQU objective           .              .              .             1.0000      
+
+---- VAR x  
+
+                      LOWER          LEVEL          UPPER         MARGINAL
+
+sawmillA.pulpA          .            40.0000        +INF             .          
+sawmillA.pulpB          .              .            +INF           10.0000      
+sawmillB.pulpA          .            15.0000        +INF             .          
+sawmillB.pulpB          .            45.0000        +INF             .          
+
+                           LOWER          LEVEL          UPPER         MARGINAL
+
+---- VAR z                 -INF          415.0000        +INF             .          
+
+
+**** REPORT SUMMARY :        0     NONOPT
+                             0 INFEASIBLE
+                             0  UNBOUNDED
+GAMS 54.7.0  8b4e16d1 Nov 9, 2026           WEX-WEI x86 64bit/MS Windows - 12/02/26 02:20:39 Page 7
+Two sawmills and two pulp mills
+E x e c u t i o n
+
+
+----     19 VARIABLE z.L                   =      415.000  
+
+----     19 VARIABLE x.L  
+
+               pulpA       pulpB
+
+sawmillA      40.000
+sawmillB      15.000      45.000
+
+
+----     19 EQUATION supply.M  
+
+sawmillA -4.000
+
+
+----     19 EQUATION demand.M  
+
+pulpA 8.000,    pulpB 3.000
+
+
+
+EXECUTION TIME       =        0.141 SECONDS      4 MB  54.7.0 8b4e16d1 WEX-WEI
+
+
+USER: GAMS Demo, for EULA and demo limitations see   G261028+0003Cc-GEN
+
+
+**** FILE SUMMARY
+
+Input      models\introductory_transport.gms
+Output     results\introductory.lst

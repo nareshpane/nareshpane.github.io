@@ -1,0 +1,123 @@
+--- Job mixed_integer_extension.gms Start 12/02/26 02:20:46 54.7.0 8b4e16d1 WEX-WEI x86 64bit/MS Windows
+--- Applying:
+    <GAMS runtime>\gmsprmNT.txt
+--- GAMS Parameters defined
+    Input models\mixed_integer_extension.gms
+    Output results\on-integer.lst
+    ScrDir 225a\
+    SysDir <GAMS runtime>\
+    LogOption 3
+    AppendLog 1
+    --output results/on-integer.csv
+    --inputs models/on-domestic.inc
+    --target 270493.3542801000
+System information: 4 physical cores and 16 Gb physical memory detected
+GAMS 54.7.0   Copyright (C) 1987-2026 GAMS Development. All rights reserved
+--- Starting compilation
+--- mixed_integer_extension.gms(5) 2 Mb
+--- > on-domestic.inc(350) 3 Mb
+--- mixed_integer_extension.gms(28) 3 Mb
+--- Starting execution: elapsed 0:00:00.020
+--- mixed_integer_extension.gms(369) 4 Mb
+--- Generating MIP model wholeTrips
+--- mixed_integer_extension.gms(370) 4 Mb
+---   66 rows  65 columns  193 non-zeroes
+---   32 discrete-columns
+--- Range statistics (absolute non-zero finite values)
+--- RHS       [min, max] : [ 5.950E+03, 2.705E+05] - Zero values observed as well
+--- Bound     [min, max] : [ 4.260E+02, 9.875E+04] - Zero values observed as well
+--- Matrix    [min, max] : [ 1.000E+00, 2.055E+03]
+--- Executing CPLEX (Solvelink=2): elapsed 0:00:00.024
+
+IBM ILOG CPLEX   54.7.0 8b4e16d1 Nov 9, 2026           WEI x86 64bit/MS Window
+
+--- GMO setup time: 0.00s
+--- GMO memory 0.51 Mb (peak 0.52 Mb)
+--- Dictionary memory 0.00 Mb
+--- Cplex 22.2.0.1 link memory 0.00 Mb (peak 0.01 Mb)
+--- Starting Cplex
+
+Version identifier: 22.2.0.1 | 2026-10-22 | 48afc4248
+CPXPARAM_Advance                                 0
+CPXPARAM_MIP_Display                             4
+CPXPARAM_MIP_Pool_Capacity                       0
+CPXPARAM_Preprocessing_QCPDuals                  0
+CPXPARAM_TimeLimit                               60
+CPXPARAM_MIP_Tolerances_AbsMIPGap                0
+CPXPARAM_MIP_Tolerances_MIPGap                   1.0000000000000001e-05
+Generic callback                                 0x50
+Tried aggregator 1 time.
+MIP Presolve eliminated 21 rows and 1 columns.
+Reduced MIP has 44 rows, 64 columns, and 138 nonzeros.
+Reduced MIP has 0 binaries, 32 generals, 0 SOSs, and 0 indicators.
+Presolve time = 0.00 sec. (0.08 ticks)
+Found incumbent of value 6.9506636e+07 after 0.00 sec. (0.17 ticks)
+Tried aggregator 1 time.
+Detecting symmetries...
+Reduced MIP has 44 rows, 64 columns, and 138 nonzeros.
+Reduced MIP has 0 binaries, 32 generals, 0 SOSs, and 0 indicators.
+Presolve time = 0.00 sec. (0.09 ticks)
+MIP emphasis: balance optimality and feasibility.
+MIP search method: dynamic search.
+Parallel mode: deterministic, using up to 8 threads.
+Parallel mode: deterministic, using up to 2 threads for parallel tasks at root LP.
+Tried aggregator 1 time.
+LP Presolve eliminated 35 rows and 48 columns.
+Reduced LP has 9 rows, 16 columns, and 39 nonzeros.
+Presolve time = 0.00 sec. (0.03 ticks)
+Initializing dual steep norms . . .
+
+Iteration log . . .
+Iteration:     1   Dual objective     =       8566685.626224
+Initializing dual steep norms . . .
+Root relaxation solution time = 0.00 sec. (0.07 ticks)
+
+        Nodes                                         Cuts/
+   Node  Left     Objective  IInf  Best Integer    Best Bound    ItCnt     Gap
+
+*     0+    0                       6.95066e+07        0.0000           100.00%
+Found incumbent of value 6.9506636e+07 after 0.00 sec. (0.36 ticks)
+      0     0  9764037.0720    10   6.95066e+07  9764037.0720        7   85.95%
+*     0+    0                      9766974.6807  9764037.0720             0.03%
+Found incumbent of value 9766974.680750 after 0.00 sec. (0.39 ticks)
+      0     0  9766043.2014     2  9766974.6807      Cuts: 16       21    0.01%
+      0     0  9766246.1945     3  9766974.6807       Cuts: 4       25    0.01%
+      0     0  9766811.3177     5  9766974.6807    MIRcuts: 4       30    0.00%
+      0     0  9766868.1053     6  9766974.6807    MIRcuts: 4       34    0.00%
+      0     0  9766873.7923     6  9766974.6807    MIRcuts: 8       35    0.00%
+Detecting symmetries...
+*     0+    0                      9766952.5629  9766873.7923             0.00%
+Found incumbent of value 9766952.562906 after 0.02 sec. (2.27 ticks)
+
+Mixed integer rounding cuts applied:  20
+Multi commodity flow cuts applied:  2
+Gomory fractional cuts applied:  1
+
+Root node processing (before b&c):
+  Real time             =    0.12 sec. (2.28 ticks)
+Parallel b&c, 8 threads:
+  Real time             =    0.00 sec. (0.00 ticks)
+  Sync time (average)   =    0.00 sec.
+  Wait time (average)   =    0.00 sec.
+                          ------------
+Total (root+branch&cut) =    0.12 sec. (2.28 ticks)
+
+--- MIP status (102): integer optimal, tolerance.
+--- Cplex Time: 0.12sec (det. 2.28 ticks)
+
+
+Solution satisfies tolerances
+MIP Solution:      9766952.562906    (35 iterations, 0 nodes)
+
+Best possible:     9766906.712329
+Absolute gap:           45.850577
+Relative gap:            0.000005
+
+--- Reading solution for model wholeTrips
+--- Solver did not provide marginals for model wholeTrips
+--- To request marginals from the solver set option requestMarginals >= 1
+--- Executing after solve: elapsed 0:00:00.290
+--- mixed_integer_extension.gms(378) 5 Mb
+--- Putfile output results\on-integer.csv
+*** Status: Normal completion
+--- Job mixed_integer_extension.gms Stop 12/02/26 02:20:46 elapsed 0:00:00.290

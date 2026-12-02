@@ -1,0 +1,781 @@
+table,month,geography,series,unit,scale,value,quality
+chips,2025-01,British Columbia,"Total wood chips, production [25111]",Oven-dry metric tonnes,thousands,292.4,B
+chips,2025-01,British Columbia,"Softwood chips, production [2511111]",Oven-dry metric tonnes,thousands,,x
+chips,2025-01,British Columbia,"Hardwood chips, production [2511112]",Oven-dry metric tonnes,thousands,,x
+chips,2025-01,British Columbia,"Total wood chips, shipments [25111]",Oven-dry metric tonnes,thousands,280.2,B
+chips,2025-01,British Columbia,"Softwood chips, shipments [2511111]",Oven-dry metric tonnes,thousands,,x
+chips,2025-01,British Columbia,"Hardwood chips, shipments [2511112]",Oven-dry metric tonnes,thousands,,x
+chips,2025-01,British Columbia,"Total wood chips, stocks [25111]",Oven-dry metric tonnes,thousands,27.4,E
+chips,2025-01,British Columbia,"Softwood chips, stocks [2511111]",Oven-dry metric tonnes,thousands,27.3,E
+chips,2025-01,British Columbia,"Hardwood chips, stocks [2511112]",Oven-dry metric tonnes,thousands,0.1,E
+chips,2025-01,British Columbia coast,"Total wood chips, production [25111]",Oven-dry metric tonnes,thousands,66.6,B
+chips,2025-01,British Columbia coast,"Softwood chips, production [2511111]",Oven-dry metric tonnes,thousands,,x
+chips,2025-01,British Columbia coast,"Hardwood chips, production [2511112]",Oven-dry metric tonnes,thousands,,x
+chips,2025-01,British Columbia coast,"Total wood chips, shipments [25111]",Oven-dry metric tonnes,thousands,63.5,B
+chips,2025-01,British Columbia coast,"Softwood chips, shipments [2511111]",Oven-dry metric tonnes,thousands,,x
+chips,2025-01,British Columbia coast,"Hardwood chips, shipments [2511112]",Oven-dry metric tonnes,thousands,,x
+chips,2025-01,British Columbia coast,"Total wood chips, stocks [25111]",Oven-dry metric tonnes,thousands,4.5,C
+chips,2025-01,British Columbia coast,"Softwood chips, stocks [2511111]",Oven-dry metric tonnes,thousands,4.5,C
+chips,2025-01,British Columbia coast,"Hardwood chips, stocks [2511112]",Oven-dry metric tonnes,thousands,0.1,E
+chips,2025-01,British Columbia interior,"Total wood chips, production [25111]",Oven-dry metric tonnes,thousands,225.9,B
+chips,2025-01,British Columbia interior,"Softwood chips, production [2511111]",Oven-dry metric tonnes,thousands,225.9,B
+chips,2025-01,British Columbia interior,"Hardwood chips, production [2511112]",Oven-dry metric tonnes,thousands,0.0,E
+chips,2025-01,British Columbia interior,"Total wood chips, shipments [25111]",Oven-dry metric tonnes,thousands,216.7,B
+chips,2025-01,British Columbia interior,"Softwood chips, shipments [2511111]",Oven-dry metric tonnes,thousands,216.7,E
+chips,2025-01,British Columbia interior,"Hardwood chips, shipments [2511112]",Oven-dry metric tonnes,thousands,0.0,E
+chips,2025-01,British Columbia interior,"Total wood chips, stocks [25111]",Oven-dry metric tonnes,thousands,22.8,E
+chips,2025-01,British Columbia interior,"Softwood chips, stocks [2511111]",Oven-dry metric tonnes,thousands,22.8,E
+chips,2025-01,British Columbia interior,"Hardwood chips, stocks [2511112]",Oven-dry metric tonnes,thousands,0.0,E
+chips,2025-02,British Columbia,"Total wood chips, production [25111]",Oven-dry metric tonnes,thousands,251.3,B
+chips,2025-02,British Columbia,"Softwood chips, production [2511111]",Oven-dry metric tonnes,thousands,,x
+chips,2025-02,British Columbia,"Hardwood chips, production [2511112]",Oven-dry metric tonnes,thousands,,x
+chips,2025-02,British Columbia,"Total wood chips, shipments [25111]",Oven-dry metric tonnes,thousands,238.1,B
+chips,2025-02,British Columbia,"Softwood chips, shipments [2511111]",Oven-dry metric tonnes,thousands,,x
+chips,2025-02,British Columbia,"Hardwood chips, shipments [2511112]",Oven-dry metric tonnes,thousands,,x
+chips,2025-02,British Columbia,"Total wood chips, stocks [25111]",Oven-dry metric tonnes,thousands,28.4,E
+chips,2025-02,British Columbia,"Softwood chips, stocks [2511111]",Oven-dry metric tonnes,thousands,,x
+chips,2025-02,British Columbia,"Hardwood chips, stocks [2511112]",Oven-dry metric tonnes,thousands,,x
+chips,2025-02,British Columbia coast,"Total wood chips, production [25111]",Oven-dry metric tonnes,thousands,53.6,B
+chips,2025-02,British Columbia coast,"Softwood chips, production [2511111]",Oven-dry metric tonnes,thousands,,x
+chips,2025-02,British Columbia coast,"Hardwood chips, production [2511112]",Oven-dry metric tonnes,thousands,,x
+chips,2025-02,British Columbia coast,"Total wood chips, shipments [25111]",Oven-dry metric tonnes,thousands,52.2,B
+chips,2025-02,British Columbia coast,"Softwood chips, shipments [2511111]",Oven-dry metric tonnes,thousands,,x
+chips,2025-02,British Columbia coast,"Hardwood chips, shipments [2511112]",Oven-dry metric tonnes,thousands,,x
+chips,2025-02,British Columbia coast,"Total wood chips, stocks [25111]",Oven-dry metric tonnes,thousands,5.2,A
+chips,2025-02,British Columbia coast,"Softwood chips, stocks [2511111]",Oven-dry metric tonnes,thousands,,x
+chips,2025-02,British Columbia coast,"Hardwood chips, stocks [2511112]",Oven-dry metric tonnes,thousands,,x
+chips,2025-02,British Columbia interior,"Total wood chips, production [25111]",Oven-dry metric tonnes,thousands,197.7,B
+chips,2025-02,British Columbia interior,"Softwood chips, production [2511111]",Oven-dry metric tonnes,thousands,197.7,B
+chips,2025-02,British Columbia interior,"Hardwood chips, production [2511112]",Oven-dry metric tonnes,thousands,0.0,E
+chips,2025-02,British Columbia interior,"Total wood chips, shipments [25111]",Oven-dry metric tonnes,thousands,185.9,B
+chips,2025-02,British Columbia interior,"Softwood chips, shipments [2511111]",Oven-dry metric tonnes,thousands,185.9,E
+chips,2025-02,British Columbia interior,"Hardwood chips, shipments [2511112]",Oven-dry metric tonnes,thousands,0.0,E
+chips,2025-02,British Columbia interior,"Total wood chips, stocks [25111]",Oven-dry metric tonnes,thousands,23.2,E
+chips,2025-02,British Columbia interior,"Softwood chips, stocks [2511111]",Oven-dry metric tonnes,thousands,23.2,E
+chips,2025-02,British Columbia interior,"Hardwood chips, stocks [2511112]",Oven-dry metric tonnes,thousands,0.0,E
+chips,2025-03,British Columbia,"Total wood chips, production [25111]",Oven-dry metric tonnes,thousands,295.9,B
+chips,2025-03,British Columbia,"Softwood chips, production [2511111]",Oven-dry metric tonnes,thousands,,x
+chips,2025-03,British Columbia,"Hardwood chips, production [2511112]",Oven-dry metric tonnes,thousands,,x
+chips,2025-03,British Columbia,"Total wood chips, shipments [25111]",Oven-dry metric tonnes,thousands,288.2,B
+chips,2025-03,British Columbia,"Softwood chips, shipments [2511111]",Oven-dry metric tonnes,thousands,,x
+chips,2025-03,British Columbia,"Hardwood chips, shipments [2511112]",Oven-dry metric tonnes,thousands,,x
+chips,2025-03,British Columbia,"Total wood chips, stocks [25111]",Oven-dry metric tonnes,thousands,25.0,C
+chips,2025-03,British Columbia,"Softwood chips, stocks [2511111]",Oven-dry metric tonnes,thousands,24.9,C
+chips,2025-03,British Columbia,"Hardwood chips, stocks [2511112]",Oven-dry metric tonnes,thousands,0.1,A
+chips,2025-03,British Columbia coast,"Total wood chips, production [25111]",Oven-dry metric tonnes,thousands,55.1,B
+chips,2025-03,British Columbia coast,"Softwood chips, production [2511111]",Oven-dry metric tonnes,thousands,,x
+chips,2025-03,British Columbia coast,"Hardwood chips, production [2511112]",Oven-dry metric tonnes,thousands,,x
+chips,2025-03,British Columbia coast,"Total wood chips, shipments [25111]",Oven-dry metric tonnes,thousands,55.1,B
+chips,2025-03,British Columbia coast,"Softwood chips, shipments [2511111]",Oven-dry metric tonnes,thousands,,x
+chips,2025-03,British Columbia coast,"Hardwood chips, shipments [2511112]",Oven-dry metric tonnes,thousands,,x
+chips,2025-03,British Columbia coast,"Total wood chips, stocks [25111]",Oven-dry metric tonnes,thousands,4.2,A
+chips,2025-03,British Columbia coast,"Softwood chips, stocks [2511111]",Oven-dry metric tonnes,thousands,4.1,A
+chips,2025-03,British Columbia coast,"Hardwood chips, stocks [2511112]",Oven-dry metric tonnes,thousands,0.1,A
+chips,2025-03,British Columbia interior,"Total wood chips, production [25111]",Oven-dry metric tonnes,thousands,240.9,B
+chips,2025-03,British Columbia interior,"Softwood chips, production [2511111]",Oven-dry metric tonnes,thousands,240.9,B
+chips,2025-03,British Columbia interior,"Hardwood chips, production [2511112]",Oven-dry metric tonnes,thousands,0.0,E
+chips,2025-03,British Columbia interior,"Total wood chips, shipments [25111]",Oven-dry metric tonnes,thousands,233.1,B
+chips,2025-03,British Columbia interior,"Softwood chips, shipments [2511111]",Oven-dry metric tonnes,thousands,233.1,E
+chips,2025-03,British Columbia interior,"Hardwood chips, shipments [2511112]",Oven-dry metric tonnes,thousands,0.0,E
+chips,2025-03,British Columbia interior,"Total wood chips, stocks [25111]",Oven-dry metric tonnes,thousands,20.8,C
+chips,2025-03,British Columbia interior,"Softwood chips, stocks [2511111]",Oven-dry metric tonnes,thousands,20.8,C
+chips,2025-03,British Columbia interior,"Hardwood chips, stocks [2511112]",Oven-dry metric tonnes,thousands,0.0,E
+chips,2025-04,British Columbia,"Total wood chips, production [25111]",Oven-dry metric tonnes,thousands,287.8,B
+chips,2025-04,British Columbia,"Softwood chips, production [2511111]",Oven-dry metric tonnes,thousands,,x
+chips,2025-04,British Columbia,"Hardwood chips, production [2511112]",Oven-dry metric tonnes,thousands,,x
+chips,2025-04,British Columbia,"Total wood chips, shipments [25111]",Oven-dry metric tonnes,thousands,278.1,B
+chips,2025-04,British Columbia,"Softwood chips, shipments [2511111]",Oven-dry metric tonnes,thousands,,x
+chips,2025-04,British Columbia,"Hardwood chips, shipments [2511112]",Oven-dry metric tonnes,thousands,,x
+chips,2025-04,British Columbia,"Total wood chips, stocks [25111]",Oven-dry metric tonnes,thousands,23.8,E
+chips,2025-04,British Columbia,"Softwood chips, stocks [2511111]",Oven-dry metric tonnes,thousands,23.7,E
+chips,2025-04,British Columbia,"Hardwood chips, stocks [2511112]",Oven-dry metric tonnes,thousands,0.1,E
+chips,2025-04,British Columbia coast,"Total wood chips, production [25111]",Oven-dry metric tonnes,thousands,56.2,B
+chips,2025-04,British Columbia coast,"Softwood chips, production [2511111]",Oven-dry metric tonnes,thousands,,x
+chips,2025-04,British Columbia coast,"Hardwood chips, production [2511112]",Oven-dry metric tonnes,thousands,,x
+chips,2025-04,British Columbia coast,"Total wood chips, shipments [25111]",Oven-dry metric tonnes,thousands,54.4,B
+chips,2025-04,British Columbia coast,"Softwood chips, shipments [2511111]",Oven-dry metric tonnes,thousands,,x
+chips,2025-04,British Columbia coast,"Hardwood chips, shipments [2511112]",Oven-dry metric tonnes,thousands,,x
+chips,2025-04,British Columbia coast,"Total wood chips, stocks [25111]",Oven-dry metric tonnes,thousands,5.5,C
+chips,2025-04,British Columbia coast,"Softwood chips, stocks [2511111]",Oven-dry metric tonnes,thousands,5.4,C
+chips,2025-04,British Columbia coast,"Hardwood chips, stocks [2511112]",Oven-dry metric tonnes,thousands,0.1,E
+chips,2025-04,British Columbia interior,"Total wood chips, production [25111]",Oven-dry metric tonnes,thousands,231.6,B
+chips,2025-04,British Columbia interior,"Softwood chips, production [2511111]",Oven-dry metric tonnes,thousands,231.6,B
+chips,2025-04,British Columbia interior,"Hardwood chips, production [2511112]",Oven-dry metric tonnes,thousands,0.0,E
+chips,2025-04,British Columbia interior,"Total wood chips, shipments [25111]",Oven-dry metric tonnes,thousands,223.8,B
+chips,2025-04,British Columbia interior,"Softwood chips, shipments [2511111]",Oven-dry metric tonnes,thousands,223.8,E
+chips,2025-04,British Columbia interior,"Hardwood chips, shipments [2511112]",Oven-dry metric tonnes,thousands,0.0,E
+chips,2025-04,British Columbia interior,"Total wood chips, stocks [25111]",Oven-dry metric tonnes,thousands,18.3,E
+chips,2025-04,British Columbia interior,"Softwood chips, stocks [2511111]",Oven-dry metric tonnes,thousands,18.3,E
+chips,2025-04,British Columbia interior,"Hardwood chips, stocks [2511112]",Oven-dry metric tonnes,thousands,0.0,E
+chips,2025-05,British Columbia,"Total wood chips, production [25111]",Oven-dry metric tonnes,thousands,261.4,B
+chips,2025-05,British Columbia,"Softwood chips, production [2511111]",Oven-dry metric tonnes,thousands,,x
+chips,2025-05,British Columbia,"Hardwood chips, production [2511112]",Oven-dry metric tonnes,thousands,,x
+chips,2025-05,British Columbia,"Total wood chips, shipments [25111]",Oven-dry metric tonnes,thousands,252.7,B
+chips,2025-05,British Columbia,"Softwood chips, shipments [2511111]",Oven-dry metric tonnes,thousands,,x
+chips,2025-05,British Columbia,"Hardwood chips, shipments [2511112]",Oven-dry metric tonnes,thousands,,x
+chips,2025-05,British Columbia,"Total wood chips, stocks [25111]",Oven-dry metric tonnes,thousands,22.2,E
+chips,2025-05,British Columbia,"Softwood chips, stocks [2511111]",Oven-dry metric tonnes,thousands,22.1,E
+chips,2025-05,British Columbia,"Hardwood chips, stocks [2511112]",Oven-dry metric tonnes,thousands,0.0,E
+chips,2025-05,British Columbia coast,"Total wood chips, production [25111]",Oven-dry metric tonnes,thousands,60.2,B
+chips,2025-05,British Columbia coast,"Softwood chips, production [2511111]",Oven-dry metric tonnes,thousands,,x
+chips,2025-05,British Columbia coast,"Hardwood chips, production [2511112]",Oven-dry metric tonnes,thousands,,x
+chips,2025-05,British Columbia coast,"Total wood chips, shipments [25111]",Oven-dry metric tonnes,thousands,58.4,B
+chips,2025-05,British Columbia coast,"Softwood chips, shipments [2511111]",Oven-dry metric tonnes,thousands,,x
+chips,2025-05,British Columbia coast,"Hardwood chips, shipments [2511112]",Oven-dry metric tonnes,thousands,,x
+chips,2025-05,British Columbia coast,"Total wood chips, stocks [25111]",Oven-dry metric tonnes,thousands,6.1,A
+chips,2025-05,British Columbia coast,"Softwood chips, stocks [2511111]",Oven-dry metric tonnes,thousands,6.1,A
+chips,2025-05,British Columbia coast,"Hardwood chips, stocks [2511112]",Oven-dry metric tonnes,thousands,0.0,E
+chips,2025-05,British Columbia interior,"Total wood chips, production [25111]",Oven-dry metric tonnes,thousands,201.2,B
+chips,2025-05,British Columbia interior,"Softwood chips, production [2511111]",Oven-dry metric tonnes,thousands,201.2,B
+chips,2025-05,British Columbia interior,"Hardwood chips, production [2511112]",Oven-dry metric tonnes,thousands,0.0,E
+chips,2025-05,British Columbia interior,"Total wood chips, shipments [25111]",Oven-dry metric tonnes,thousands,194.3,B
+chips,2025-05,British Columbia interior,"Softwood chips, shipments [2511111]",Oven-dry metric tonnes,thousands,194.3,E
+chips,2025-05,British Columbia interior,"Hardwood chips, shipments [2511112]",Oven-dry metric tonnes,thousands,0.0,E
+chips,2025-05,British Columbia interior,"Total wood chips, stocks [25111]",Oven-dry metric tonnes,thousands,16.1,E
+chips,2025-05,British Columbia interior,"Softwood chips, stocks [2511111]",Oven-dry metric tonnes,thousands,16.1,E
+chips,2025-05,British Columbia interior,"Hardwood chips, stocks [2511112]",Oven-dry metric tonnes,thousands,0.0,E
+chips,2025-06,British Columbia,"Total wood chips, production [25111]",Oven-dry metric tonnes,thousands,282.8,B
+chips,2025-06,British Columbia,"Softwood chips, production [2511111]",Oven-dry metric tonnes,thousands,,x
+chips,2025-06,British Columbia,"Hardwood chips, production [2511112]",Oven-dry metric tonnes,thousands,,x
+chips,2025-06,British Columbia,"Total wood chips, shipments [25111]",Oven-dry metric tonnes,thousands,269.5,B
+chips,2025-06,British Columbia,"Softwood chips, shipments [2511111]",Oven-dry metric tonnes,thousands,,x
+chips,2025-06,British Columbia,"Hardwood chips, shipments [2511112]",Oven-dry metric tonnes,thousands,,x
+chips,2025-06,British Columbia,"Total wood chips, stocks [25111]",Oven-dry metric tonnes,thousands,23.6,E
+chips,2025-06,British Columbia,"Softwood chips, stocks [2511111]",Oven-dry metric tonnes,thousands,23.6,E
+chips,2025-06,British Columbia,"Hardwood chips, stocks [2511112]",Oven-dry metric tonnes,thousands,0.0,E
+chips,2025-06,British Columbia coast,"Total wood chips, production [25111]",Oven-dry metric tonnes,thousands,52.8,B
+chips,2025-06,British Columbia coast,"Softwood chips, production [2511111]",Oven-dry metric tonnes,thousands,,x
+chips,2025-06,British Columbia coast,"Hardwood chips, production [2511112]",Oven-dry metric tonnes,thousands,,x
+chips,2025-06,British Columbia coast,"Total wood chips, shipments [25111]",Oven-dry metric tonnes,thousands,53.0,B
+chips,2025-06,British Columbia coast,"Softwood chips, shipments [2511111]",Oven-dry metric tonnes,thousands,,x
+chips,2025-06,British Columbia coast,"Hardwood chips, shipments [2511112]",Oven-dry metric tonnes,thousands,,x
+chips,2025-06,British Columbia coast,"Total wood chips, stocks [25111]",Oven-dry metric tonnes,thousands,5.4,A
+chips,2025-06,British Columbia coast,"Softwood chips, stocks [2511111]",Oven-dry metric tonnes,thousands,5.4,A
+chips,2025-06,British Columbia coast,"Hardwood chips, stocks [2511112]",Oven-dry metric tonnes,thousands,0.0,E
+chips,2025-06,British Columbia interior,"Total wood chips, production [25111]",Oven-dry metric tonnes,thousands,230.0,B
+chips,2025-06,British Columbia interior,"Softwood chips, production [2511111]",Oven-dry metric tonnes,thousands,230.0,B
+chips,2025-06,British Columbia interior,"Hardwood chips, production [2511112]",Oven-dry metric tonnes,thousands,0.0,E
+chips,2025-06,British Columbia interior,"Total wood chips, shipments [25111]",Oven-dry metric tonnes,thousands,216.5,B
+chips,2025-06,British Columbia interior,"Softwood chips, shipments [2511111]",Oven-dry metric tonnes,thousands,216.5,E
+chips,2025-06,British Columbia interior,"Hardwood chips, shipments [2511112]",Oven-dry metric tonnes,thousands,0.0,E
+chips,2025-06,British Columbia interior,"Total wood chips, stocks [25111]",Oven-dry metric tonnes,thousands,18.2,E
+chips,2025-06,British Columbia interior,"Softwood chips, stocks [2511111]",Oven-dry metric tonnes,thousands,18.2,E
+chips,2025-06,British Columbia interior,"Hardwood chips, stocks [2511112]",Oven-dry metric tonnes,thousands,0.0,E
+chips,2025-07,British Columbia,"Total wood chips, production [25111]",Oven-dry metric tonnes,thousands,295.8,B
+chips,2025-07,British Columbia,"Softwood chips, production [2511111]",Oven-dry metric tonnes,thousands,,x
+chips,2025-07,British Columbia,"Hardwood chips, production [2511112]",Oven-dry metric tonnes,thousands,,x
+chips,2025-07,British Columbia,"Total wood chips, shipments [25111]",Oven-dry metric tonnes,thousands,285.7,B
+chips,2025-07,British Columbia,"Softwood chips, shipments [2511111]",Oven-dry metric tonnes,thousands,,x
+chips,2025-07,British Columbia,"Hardwood chips, shipments [2511112]",Oven-dry metric tonnes,thousands,,x
+chips,2025-07,British Columbia,"Total wood chips, stocks [25111]",Oven-dry metric tonnes,thousands,22.4,C
+chips,2025-07,British Columbia,"Softwood chips, stocks [2511111]",Oven-dry metric tonnes,thousands,22.4,C
+chips,2025-07,British Columbia,"Hardwood chips, stocks [2511112]",Oven-dry metric tonnes,thousands,0.0,A
+chips,2025-07,British Columbia coast,"Total wood chips, production [25111]",Oven-dry metric tonnes,thousands,55.5,B
+chips,2025-07,British Columbia coast,"Softwood chips, production [2511111]",Oven-dry metric tonnes,thousands,,x
+chips,2025-07,British Columbia coast,"Hardwood chips, production [2511112]",Oven-dry metric tonnes,thousands,,x
+chips,2025-07,British Columbia coast,"Total wood chips, shipments [25111]",Oven-dry metric tonnes,thousands,56.8,B
+chips,2025-07,British Columbia coast,"Softwood chips, shipments [2511111]",Oven-dry metric tonnes,thousands,,x
+chips,2025-07,British Columbia coast,"Hardwood chips, shipments [2511112]",Oven-dry metric tonnes,thousands,,x
+chips,2025-07,British Columbia coast,"Total wood chips, stocks [25111]",Oven-dry metric tonnes,thousands,3.7,E
+chips,2025-07,British Columbia coast,"Softwood chips, stocks [2511111]",Oven-dry metric tonnes,thousands,3.7,E
+chips,2025-07,British Columbia coast,"Hardwood chips, stocks [2511112]",Oven-dry metric tonnes,thousands,0.0,A
+chips,2025-07,British Columbia interior,"Total wood chips, production [25111]",Oven-dry metric tonnes,thousands,240.3,B
+chips,2025-07,British Columbia interior,"Softwood chips, production [2511111]",Oven-dry metric tonnes,thousands,240.3,B
+chips,2025-07,British Columbia interior,"Hardwood chips, production [2511112]",Oven-dry metric tonnes,thousands,0.0,E
+chips,2025-07,British Columbia interior,"Total wood chips, shipments [25111]",Oven-dry metric tonnes,thousands,228.9,B
+chips,2025-07,British Columbia interior,"Softwood chips, shipments [2511111]",Oven-dry metric tonnes,thousands,228.9,E
+chips,2025-07,British Columbia interior,"Hardwood chips, shipments [2511112]",Oven-dry metric tonnes,thousands,0.0,E
+chips,2025-07,British Columbia interior,"Total wood chips, stocks [25111]",Oven-dry metric tonnes,thousands,18.8,C
+chips,2025-07,British Columbia interior,"Softwood chips, stocks [2511111]",Oven-dry metric tonnes,thousands,18.8,C
+chips,2025-07,British Columbia interior,"Hardwood chips, stocks [2511112]",Oven-dry metric tonnes,thousands,0.0,E
+chips,2025-08,British Columbia,"Total wood chips, production [25111]",Oven-dry metric tonnes,thousands,276.6,B
+chips,2025-08,British Columbia,"Softwood chips, production [2511111]",Oven-dry metric tonnes,thousands,,x
+chips,2025-08,British Columbia,"Hardwood chips, production [2511112]",Oven-dry metric tonnes,thousands,,x
+chips,2025-08,British Columbia,"Total wood chips, shipments [25111]",Oven-dry metric tonnes,thousands,265.2,B
+chips,2025-08,British Columbia,"Softwood chips, shipments [2511111]",Oven-dry metric tonnes,thousands,,x
+chips,2025-08,British Columbia,"Hardwood chips, shipments [2511112]",Oven-dry metric tonnes,thousands,,x
+chips,2025-08,British Columbia,"Total wood chips, stocks [25111]",Oven-dry metric tonnes,thousands,23.3,E
+chips,2025-08,British Columbia,"Softwood chips, stocks [2511111]",Oven-dry metric tonnes,thousands,23.2,E
+chips,2025-08,British Columbia,"Hardwood chips, stocks [2511112]",Oven-dry metric tonnes,thousands,0.0,A
+chips,2025-08,British Columbia coast,"Total wood chips, production [25111]",Oven-dry metric tonnes,thousands,43.8,B
+chips,2025-08,British Columbia coast,"Softwood chips, production [2511111]",Oven-dry metric tonnes,thousands,,x
+chips,2025-08,British Columbia coast,"Hardwood chips, production [2511112]",Oven-dry metric tonnes,thousands,,x
+chips,2025-08,British Columbia coast,"Total wood chips, shipments [25111]",Oven-dry metric tonnes,thousands,42.6,B
+chips,2025-08,British Columbia coast,"Softwood chips, shipments [2511111]",Oven-dry metric tonnes,thousands,,x
+chips,2025-08,British Columbia coast,"Hardwood chips, shipments [2511112]",Oven-dry metric tonnes,thousands,,x
+chips,2025-08,British Columbia coast,"Total wood chips, stocks [25111]",Oven-dry metric tonnes,thousands,4.3,C
+chips,2025-08,British Columbia coast,"Softwood chips, stocks [2511111]",Oven-dry metric tonnes,thousands,4.3,E
+chips,2025-08,British Columbia coast,"Hardwood chips, stocks [2511112]",Oven-dry metric tonnes,thousands,0.0,A
+chips,2025-08,British Columbia interior,"Total wood chips, production [25111]",Oven-dry metric tonnes,thousands,232.7,B
+chips,2025-08,British Columbia interior,"Softwood chips, production [2511111]",Oven-dry metric tonnes,thousands,232.7,B
+chips,2025-08,British Columbia interior,"Hardwood chips, production [2511112]",Oven-dry metric tonnes,thousands,0.0,E
+chips,2025-08,British Columbia interior,"Total wood chips, shipments [25111]",Oven-dry metric tonnes,thousands,222.6,B
+chips,2025-08,British Columbia interior,"Softwood chips, shipments [2511111]",Oven-dry metric tonnes,thousands,222.6,E
+chips,2025-08,British Columbia interior,"Hardwood chips, shipments [2511112]",Oven-dry metric tonnes,thousands,0.0,E
+chips,2025-08,British Columbia interior,"Total wood chips, stocks [25111]",Oven-dry metric tonnes,thousands,18.9,E
+chips,2025-08,British Columbia interior,"Softwood chips, stocks [2511111]",Oven-dry metric tonnes,thousands,18.9,E
+chips,2025-08,British Columbia interior,"Hardwood chips, stocks [2511112]",Oven-dry metric tonnes,thousands,0.0,E
+chips,2025-09,British Columbia,"Total wood chips, production [25111]",Oven-dry metric tonnes,thousands,279.4,B
+chips,2025-09,British Columbia,"Softwood chips, production [2511111]",Oven-dry metric tonnes,thousands,,x
+chips,2025-09,British Columbia,"Hardwood chips, production [2511112]",Oven-dry metric tonnes,thousands,,x
+chips,2025-09,British Columbia,"Total wood chips, shipments [25111]",Oven-dry metric tonnes,thousands,271.5,B
+chips,2025-09,British Columbia,"Softwood chips, shipments [2511111]",Oven-dry metric tonnes,thousands,,x
+chips,2025-09,British Columbia,"Hardwood chips, shipments [2511112]",Oven-dry metric tonnes,thousands,,x
+chips,2025-09,British Columbia,"Total wood chips, stocks [25111]",Oven-dry metric tonnes,thousands,20.5,E
+chips,2025-09,British Columbia,"Softwood chips, stocks [2511111]",Oven-dry metric tonnes,thousands,,x
+chips,2025-09,British Columbia,"Hardwood chips, stocks [2511112]",Oven-dry metric tonnes,thousands,,x
+chips,2025-09,British Columbia coast,"Total wood chips, production [25111]",Oven-dry metric tonnes,thousands,47.9,B
+chips,2025-09,British Columbia coast,"Softwood chips, production [2511111]",Oven-dry metric tonnes,thousands,,x
+chips,2025-09,British Columbia coast,"Hardwood chips, production [2511112]",Oven-dry metric tonnes,thousands,,x
+chips,2025-09,British Columbia coast,"Total wood chips, shipments [25111]",Oven-dry metric tonnes,thousands,47.6,B
+chips,2025-09,British Columbia coast,"Softwood chips, shipments [2511111]",Oven-dry metric tonnes,thousands,,x
+chips,2025-09,British Columbia coast,"Hardwood chips, shipments [2511112]",Oven-dry metric tonnes,thousands,,x
+chips,2025-09,British Columbia coast,"Total wood chips, stocks [25111]",Oven-dry metric tonnes,thousands,4.0,A
+chips,2025-09,British Columbia coast,"Softwood chips, stocks [2511111]",Oven-dry metric tonnes,thousands,,x
+chips,2025-09,British Columbia coast,"Hardwood chips, stocks [2511112]",Oven-dry metric tonnes,thousands,,x
+chips,2025-09,British Columbia interior,"Total wood chips, production [25111]",Oven-dry metric tonnes,thousands,231.5,B
+chips,2025-09,British Columbia interior,"Softwood chips, production [2511111]",Oven-dry metric tonnes,thousands,231.5,B
+chips,2025-09,British Columbia interior,"Hardwood chips, production [2511112]",Oven-dry metric tonnes,thousands,0.0,E
+chips,2025-09,British Columbia interior,"Total wood chips, shipments [25111]",Oven-dry metric tonnes,thousands,223.9,B
+chips,2025-09,British Columbia interior,"Softwood chips, shipments [2511111]",Oven-dry metric tonnes,thousands,223.9,E
+chips,2025-09,British Columbia interior,"Hardwood chips, shipments [2511112]",Oven-dry metric tonnes,thousands,0.0,E
+chips,2025-09,British Columbia interior,"Total wood chips, stocks [25111]",Oven-dry metric tonnes,thousands,16.5,E
+chips,2025-09,British Columbia interior,"Softwood chips, stocks [2511111]",Oven-dry metric tonnes,thousands,16.5,E
+chips,2025-09,British Columbia interior,"Hardwood chips, stocks [2511112]",Oven-dry metric tonnes,thousands,0.0,E
+chips,2025-10,British Columbia,"Total wood chips, production [25111]",Oven-dry metric tonnes,thousands,269.8,B
+chips,2025-10,British Columbia,"Softwood chips, production [2511111]",Oven-dry metric tonnes,thousands,,x
+chips,2025-10,British Columbia,"Hardwood chips, production [2511112]",Oven-dry metric tonnes,thousands,,x
+chips,2025-10,British Columbia,"Total wood chips, shipments [25111]",Oven-dry metric tonnes,thousands,268.1,B
+chips,2025-10,British Columbia,"Softwood chips, shipments [2511111]",Oven-dry metric tonnes,thousands,,x
+chips,2025-10,British Columbia,"Hardwood chips, shipments [2511112]",Oven-dry metric tonnes,thousands,,x
+chips,2025-10,British Columbia,"Total wood chips, stocks [25111]",Oven-dry metric tonnes,thousands,21.3,E
+chips,2025-10,British Columbia,"Softwood chips, stocks [2511111]",Oven-dry metric tonnes,thousands,,x
+chips,2025-10,British Columbia,"Hardwood chips, stocks [2511112]",Oven-dry metric tonnes,thousands,,x
+chips,2025-10,British Columbia coast,"Total wood chips, production [25111]",Oven-dry metric tonnes,thousands,50.2,B
+chips,2025-10,British Columbia coast,"Softwood chips, production [2511111]",Oven-dry metric tonnes,thousands,,x
+chips,2025-10,British Columbia coast,"Hardwood chips, production [2511112]",Oven-dry metric tonnes,thousands,,x
+chips,2025-10,British Columbia coast,"Total wood chips, shipments [25111]",Oven-dry metric tonnes,thousands,50.1,B
+chips,2025-10,British Columbia coast,"Softwood chips, shipments [2511111]",Oven-dry metric tonnes,thousands,,x
+chips,2025-10,British Columbia coast,"Hardwood chips, shipments [2511112]",Oven-dry metric tonnes,thousands,,x
+chips,2025-10,British Columbia coast,"Total wood chips, stocks [25111]",Oven-dry metric tonnes,thousands,3.3,C
+chips,2025-10,British Columbia coast,"Softwood chips, stocks [2511111]",Oven-dry metric tonnes,thousands,,x
+chips,2025-10,British Columbia coast,"Hardwood chips, stocks [2511112]",Oven-dry metric tonnes,thousands,,x
+chips,2025-10,British Columbia interior,"Total wood chips, production [25111]",Oven-dry metric tonnes,thousands,219.6,B
+chips,2025-10,British Columbia interior,"Softwood chips, production [2511111]",Oven-dry metric tonnes,thousands,219.6,B
+chips,2025-10,British Columbia interior,"Hardwood chips, production [2511112]",Oven-dry metric tonnes,thousands,0.0,E
+chips,2025-10,British Columbia interior,"Total wood chips, shipments [25111]",Oven-dry metric tonnes,thousands,217.9,B
+chips,2025-10,British Columbia interior,"Softwood chips, shipments [2511111]",Oven-dry metric tonnes,thousands,217.9,E
+chips,2025-10,British Columbia interior,"Hardwood chips, shipments [2511112]",Oven-dry metric tonnes,thousands,0.0,E
+chips,2025-10,British Columbia interior,"Total wood chips, stocks [25111]",Oven-dry metric tonnes,thousands,18.0,E
+chips,2025-10,British Columbia interior,"Softwood chips, stocks [2511111]",Oven-dry metric tonnes,thousands,18.0,E
+chips,2025-10,British Columbia interior,"Hardwood chips, stocks [2511112]",Oven-dry metric tonnes,thousands,0.0,E
+chips,2025-11,British Columbia,"Total wood chips, production [25111]",Oven-dry metric tonnes,thousands,273.0,B
+chips,2025-11,British Columbia,"Softwood chips, production [2511111]",Oven-dry metric tonnes,thousands,,x
+chips,2025-11,British Columbia,"Hardwood chips, production [2511112]",Oven-dry metric tonnes,thousands,,x
+chips,2025-11,British Columbia,"Total wood chips, shipments [25111]",Oven-dry metric tonnes,thousands,269.4,B
+chips,2025-11,British Columbia,"Softwood chips, shipments [2511111]",Oven-dry metric tonnes,thousands,,x
+chips,2025-11,British Columbia,"Hardwood chips, shipments [2511112]",Oven-dry metric tonnes,thousands,,x
+chips,2025-11,British Columbia,"Total wood chips, stocks [25111]",Oven-dry metric tonnes,thousands,24.4,E
+chips,2025-11,British Columbia,"Softwood chips, stocks [2511111]",Oven-dry metric tonnes,thousands,,x
+chips,2025-11,British Columbia,"Hardwood chips, stocks [2511112]",Oven-dry metric tonnes,thousands,,x
+chips,2025-11,British Columbia coast,"Total wood chips, production [25111]",Oven-dry metric tonnes,thousands,47.1,B
+chips,2025-11,British Columbia coast,"Softwood chips, production [2511111]",Oven-dry metric tonnes,thousands,,x
+chips,2025-11,British Columbia coast,"Hardwood chips, production [2511112]",Oven-dry metric tonnes,thousands,,x
+chips,2025-11,British Columbia coast,"Total wood chips, shipments [25111]",Oven-dry metric tonnes,thousands,46.2,B
+chips,2025-11,British Columbia coast,"Softwood chips, shipments [2511111]",Oven-dry metric tonnes,thousands,,x
+chips,2025-11,British Columbia coast,"Hardwood chips, shipments [2511112]",Oven-dry metric tonnes,thousands,,x
+chips,2025-11,British Columbia coast,"Total wood chips, stocks [25111]",Oven-dry metric tonnes,thousands,3.2,B
+chips,2025-11,British Columbia coast,"Softwood chips, stocks [2511111]",Oven-dry metric tonnes,thousands,,x
+chips,2025-11,British Columbia coast,"Hardwood chips, stocks [2511112]",Oven-dry metric tonnes,thousands,,x
+chips,2025-11,British Columbia interior,"Total wood chips, production [25111]",Oven-dry metric tonnes,thousands,225.9,B
+chips,2025-11,British Columbia interior,"Softwood chips, production [2511111]",Oven-dry metric tonnes,thousands,225.9,B
+chips,2025-11,British Columbia interior,"Hardwood chips, production [2511112]",Oven-dry metric tonnes,thousands,0.0,E
+chips,2025-11,British Columbia interior,"Total wood chips, shipments [25111]",Oven-dry metric tonnes,thousands,223.2,B
+chips,2025-11,British Columbia interior,"Softwood chips, shipments [2511111]",Oven-dry metric tonnes,thousands,223.2,E
+chips,2025-11,British Columbia interior,"Hardwood chips, shipments [2511112]",Oven-dry metric tonnes,thousands,0.0,E
+chips,2025-11,British Columbia interior,"Total wood chips, stocks [25111]",Oven-dry metric tonnes,thousands,21.3,E
+chips,2025-11,British Columbia interior,"Softwood chips, stocks [2511111]",Oven-dry metric tonnes,thousands,21.3,E
+chips,2025-11,British Columbia interior,"Hardwood chips, stocks [2511112]",Oven-dry metric tonnes,thousands,0.0,E
+chips,2025-12,British Columbia,"Total wood chips, production [25111]",Oven-dry metric tonnes,thousands,205.1,B
+chips,2025-12,British Columbia,"Softwood chips, production [2511111]",Oven-dry metric tonnes,thousands,,x
+chips,2025-12,British Columbia,"Hardwood chips, production [2511112]",Oven-dry metric tonnes,thousands,,x
+chips,2025-12,British Columbia,"Total wood chips, shipments [25111]",Oven-dry metric tonnes,thousands,200.1,B
+chips,2025-12,British Columbia,"Softwood chips, shipments [2511111]",Oven-dry metric tonnes,thousands,,x
+chips,2025-12,British Columbia,"Hardwood chips, shipments [2511112]",Oven-dry metric tonnes,thousands,,x
+chips,2025-12,British Columbia,"Total wood chips, stocks [25111]",Oven-dry metric tonnes,thousands,28.9,E
+chips,2025-12,British Columbia,"Softwood chips, stocks [2511111]",Oven-dry metric tonnes,thousands,,x
+chips,2025-12,British Columbia,"Hardwood chips, stocks [2511112]",Oven-dry metric tonnes,thousands,,x
+chips,2025-12,British Columbia coast,"Total wood chips, production [25111]",Oven-dry metric tonnes,thousands,31.6,B
+chips,2025-12,British Columbia coast,"Softwood chips, production [2511111]",Oven-dry metric tonnes,thousands,,x
+chips,2025-12,British Columbia coast,"Hardwood chips, production [2511112]",Oven-dry metric tonnes,thousands,,x
+chips,2025-12,British Columbia coast,"Total wood chips, shipments [25111]",Oven-dry metric tonnes,thousands,32.1,B
+chips,2025-12,British Columbia coast,"Softwood chips, shipments [2511111]",Oven-dry metric tonnes,thousands,,x
+chips,2025-12,British Columbia coast,"Hardwood chips, shipments [2511112]",Oven-dry metric tonnes,thousands,,x
+chips,2025-12,British Columbia coast,"Total wood chips, stocks [25111]",Oven-dry metric tonnes,thousands,2.1,B
+chips,2025-12,British Columbia coast,"Softwood chips, stocks [2511111]",Oven-dry metric tonnes,thousands,,x
+chips,2025-12,British Columbia coast,"Hardwood chips, stocks [2511112]",Oven-dry metric tonnes,thousands,,x
+chips,2025-12,British Columbia interior,"Total wood chips, production [25111]",Oven-dry metric tonnes,thousands,173.5,B
+chips,2025-12,British Columbia interior,"Softwood chips, production [2511111]",Oven-dry metric tonnes,thousands,173.5,B
+chips,2025-12,British Columbia interior,"Hardwood chips, production [2511112]",Oven-dry metric tonnes,thousands,0.0,E
+chips,2025-12,British Columbia interior,"Total wood chips, shipments [25111]",Oven-dry metric tonnes,thousands,168.0,B
+chips,2025-12,British Columbia interior,"Softwood chips, shipments [2511111]",Oven-dry metric tonnes,thousands,168.0,E
+chips,2025-12,British Columbia interior,"Hardwood chips, shipments [2511112]",Oven-dry metric tonnes,thousands,0.0,E
+chips,2025-12,British Columbia interior,"Total wood chips, stocks [25111]",Oven-dry metric tonnes,thousands,26.8,E
+chips,2025-12,British Columbia interior,"Softwood chips, stocks [2511111]",Oven-dry metric tonnes,thousands,26.8,E
+chips,2025-12,British Columbia interior,"Hardwood chips, stocks [2511112]",Oven-dry metric tonnes,thousands,0.0,E
+lumber,2025-01,Ontario,"Total softwood and hardwood, production",Cubic metres,thousands,372.1,A
+lumber,2025-01,Ontario,"Total hardwood, production [24111]",Cubic metres,thousands,,x
+lumber,2025-01,Ontario,"Total softwood, production [24112]",Cubic metres,thousands,,x
+lumber,2025-01,Ontario,"Spruce, pine and fir, production [2411211]",Cubic metres,thousands,,x
+lumber,2025-01,Ontario,"Douglas fir and western larch, production [2411231]",Cubic metres,thousands,0.0,E
+lumber,2025-01,Ontario,"Hemlock fir, production [2411221]",Cubic metres,thousands,0.0,E
+lumber,2025-01,Ontario,"Western red cedar, production [2411241]",Cubic metres,thousands,0.0,E
+lumber,2025-01,Ontario,"All other softwood, not elsewhere specified, production [2411251]",Cubic metres,thousands,,x
+lumber,2025-01,Ontario,"Total softwood excluding spruce, pine and fir, production",Cubic metres,thousands,,x
+lumber,2025-01,British Columbia,"Total softwood and hardwood, production",Cubic metres,thousands,,x
+lumber,2025-01,British Columbia,"Total hardwood, production [24111]",Cubic metres,thousands,,x
+lumber,2025-01,British Columbia,"Total softwood, production [24112]",Cubic metres,thousands,1328.2,B
+lumber,2025-01,British Columbia,"Spruce, pine and fir, production [2411211]",Cubic metres,thousands,932.5,B
+lumber,2025-01,British Columbia,"Douglas fir and western larch, production [2411231]",Cubic metres,thousands,181.9,A
+lumber,2025-01,British Columbia,"Hemlock fir, production [2411221]",Cubic metres,thousands,111.2,A
+lumber,2025-01,British Columbia,"Western red cedar, production [2411241]",Cubic metres,thousands,102.6,B
+lumber,2025-01,British Columbia,"All other softwood, not elsewhere specified, production [2411251]",Cubic metres,thousands,0.0,E
+lumber,2025-01,British Columbia,"Total softwood excluding spruce, pine and fir, production",Cubic metres,thousands,395.7,A
+lumber,2025-01,British Columbia coast,"Total softwood and hardwood, production",Cubic metres,thousands,,x
+lumber,2025-01,British Columbia coast,"Total hardwood, production [24111]",Cubic metres,thousands,,x
+lumber,2025-01,British Columbia coast,"Total softwood, production [24112]",Cubic metres,thousands,165.1,A
+lumber,2025-01,British Columbia coast,"Spruce, pine and fir, production [2411211]",Cubic metres,thousands,0.0,E
+lumber,2025-01,British Columbia coast,"Douglas fir and western larch, production [2411231]",Cubic metres,thousands,24.5,A
+lumber,2025-01,British Columbia coast,"Hemlock fir, production [2411221]",Cubic metres,thousands,83.5,A
+lumber,2025-01,British Columbia coast,"Western red cedar, production [2411241]",Cubic metres,thousands,57.2,B
+lumber,2025-01,British Columbia coast,"All other softwood, not elsewhere specified, production [2411251]",Cubic metres,thousands,0.0,E
+lumber,2025-01,British Columbia coast,"Total softwood excluding spruce, pine and fir, production",Cubic metres,thousands,165.1,A
+lumber,2025-01,British Columbia interior,"Total softwood and hardwood, production",Cubic metres,thousands,1163.1,B
+lumber,2025-01,British Columbia interior,"Total hardwood, production [24111]",Cubic metres,thousands,0.0,E
+lumber,2025-01,British Columbia interior,"Total softwood, production [24112]",Cubic metres,thousands,1163.1,B
+lumber,2025-01,British Columbia interior,"Spruce, pine and fir, production [2411211]",Cubic metres,thousands,932.5,B
+lumber,2025-01,British Columbia interior,"Douglas fir and western larch, production [2411231]",Cubic metres,thousands,157.4,A
+lumber,2025-01,British Columbia interior,"Hemlock fir, production [2411221]",Cubic metres,thousands,27.7,A
+lumber,2025-01,British Columbia interior,"Western red cedar, production [2411241]",Cubic metres,thousands,45.5,A
+lumber,2025-01,British Columbia interior,"All other softwood, not elsewhere specified, production [2411251]",Cubic metres,thousands,0.0,E
+lumber,2025-01,British Columbia interior,"Total softwood excluding spruce, pine and fir, production",Cubic metres,thousands,230.6,A
+lumber,2025-02,Ontario,"Total softwood and hardwood, production",Cubic metres,thousands,376.5,A
+lumber,2025-02,Ontario,"Total hardwood, production [24111]",Cubic metres,thousands,,x
+lumber,2025-02,Ontario,"Total softwood, production [24112]",Cubic metres,thousands,,x
+lumber,2025-02,Ontario,"Spruce, pine and fir, production [2411211]",Cubic metres,thousands,,x
+lumber,2025-02,Ontario,"Douglas fir and western larch, production [2411231]",Cubic metres,thousands,0.0,E
+lumber,2025-02,Ontario,"Hemlock fir, production [2411221]",Cubic metres,thousands,0.0,E
+lumber,2025-02,Ontario,"Western red cedar, production [2411241]",Cubic metres,thousands,0.0,E
+lumber,2025-02,Ontario,"All other softwood, not elsewhere specified, production [2411251]",Cubic metres,thousands,,x
+lumber,2025-02,Ontario,"Total softwood excluding spruce, pine and fir, production",Cubic metres,thousands,,x
+lumber,2025-02,British Columbia,"Total softwood and hardwood, production",Cubic metres,thousands,,x
+lumber,2025-02,British Columbia,"Total hardwood, production [24111]",Cubic metres,thousands,,x
+lumber,2025-02,British Columbia,"Total softwood, production [24112]",Cubic metres,thousands,1147.9,B
+lumber,2025-02,British Columbia,"Spruce, pine and fir, production [2411211]",Cubic metres,thousands,805.1,B
+lumber,2025-02,British Columbia,"Douglas fir and western larch, production [2411231]",Cubic metres,thousands,187.2,A
+lumber,2025-02,British Columbia,"Hemlock fir, production [2411221]",Cubic metres,thousands,76.8,A
+lumber,2025-02,British Columbia,"Western red cedar, production [2411241]",Cubic metres,thousands,78.8,B
+lumber,2025-02,British Columbia,"All other softwood, not elsewhere specified, production [2411251]",Cubic metres,thousands,0.0,E
+lumber,2025-02,British Columbia,"Total softwood excluding spruce, pine and fir, production",Cubic metres,thousands,342.8,A
+lumber,2025-02,British Columbia coast,"Total softwood and hardwood, production",Cubic metres,thousands,,x
+lumber,2025-02,British Columbia coast,"Total hardwood, production [24111]",Cubic metres,thousands,,x
+lumber,2025-02,British Columbia coast,"Total softwood, production [24112]",Cubic metres,thousands,129.8,B
+lumber,2025-02,British Columbia coast,"Spruce, pine and fir, production [2411211]",Cubic metres,thousands,0.0,E
+lumber,2025-02,British Columbia coast,"Douglas fir and western larch, production [2411231]",Cubic metres,thousands,37.2,B
+lumber,2025-02,British Columbia coast,"Hemlock fir, production [2411221]",Cubic metres,thousands,51.9,A
+lumber,2025-02,British Columbia coast,"Western red cedar, production [2411241]",Cubic metres,thousands,40.7,B
+lumber,2025-02,British Columbia coast,"All other softwood, not elsewhere specified, production [2411251]",Cubic metres,thousands,0.0,E
+lumber,2025-02,British Columbia coast,"Total softwood excluding spruce, pine and fir, production",Cubic metres,thousands,129.8,B
+lumber,2025-02,British Columbia interior,"Total softwood and hardwood, production",Cubic metres,thousands,1018.1,B
+lumber,2025-02,British Columbia interior,"Total hardwood, production [24111]",Cubic metres,thousands,0.0,E
+lumber,2025-02,British Columbia interior,"Total softwood, production [24112]",Cubic metres,thousands,1018.1,B
+lumber,2025-02,British Columbia interior,"Spruce, pine and fir, production [2411211]",Cubic metres,thousands,805.1,B
+lumber,2025-02,British Columbia interior,"Douglas fir and western larch, production [2411231]",Cubic metres,thousands,150.0,A
+lumber,2025-02,British Columbia interior,"Hemlock fir, production [2411221]",Cubic metres,thousands,24.9,A
+lumber,2025-02,British Columbia interior,"Western red cedar, production [2411241]",Cubic metres,thousands,38.1,A
+lumber,2025-02,British Columbia interior,"All other softwood, not elsewhere specified, production [2411251]",Cubic metres,thousands,0.0,E
+lumber,2025-02,British Columbia interior,"Total softwood excluding spruce, pine and fir, production",Cubic metres,thousands,213.0,A
+lumber,2025-03,Ontario,"Total softwood and hardwood, production",Cubic metres,thousands,440.2,A
+lumber,2025-03,Ontario,"Total hardwood, production [24111]",Cubic metres,thousands,,x
+lumber,2025-03,Ontario,"Total softwood, production [24112]",Cubic metres,thousands,,x
+lumber,2025-03,Ontario,"Spruce, pine and fir, production [2411211]",Cubic metres,thousands,,x
+lumber,2025-03,Ontario,"Douglas fir and western larch, production [2411231]",Cubic metres,thousands,0.0,E
+lumber,2025-03,Ontario,"Hemlock fir, production [2411221]",Cubic metres,thousands,0.0,E
+lumber,2025-03,Ontario,"Western red cedar, production [2411241]",Cubic metres,thousands,0.0,E
+lumber,2025-03,Ontario,"All other softwood, not elsewhere specified, production [2411251]",Cubic metres,thousands,,x
+lumber,2025-03,Ontario,"Total softwood excluding spruce, pine and fir, production",Cubic metres,thousands,,x
+lumber,2025-03,British Columbia,"Total softwood and hardwood, production",Cubic metres,thousands,,x
+lumber,2025-03,British Columbia,"Total hardwood, production [24111]",Cubic metres,thousands,,x
+lumber,2025-03,British Columbia,"Total softwood, production [24112]",Cubic metres,thousands,1357.5,B
+lumber,2025-03,British Columbia,"Spruce, pine and fir, production [2411211]",Cubic metres,thousands,949.7,B
+lumber,2025-03,British Columbia,"Douglas fir and western larch, production [2411231]",Cubic metres,thousands,226.2,A
+lumber,2025-03,British Columbia,"Hemlock fir, production [2411221]",Cubic metres,thousands,,x
+lumber,2025-03,British Columbia,"Western red cedar, production [2411241]",Cubic metres,thousands,73.2,B
+lumber,2025-03,British Columbia,"All other softwood, not elsewhere specified, production [2411251]",Cubic metres,thousands,,x
+lumber,2025-03,British Columbia,"Total softwood excluding spruce, pine and fir, production",Cubic metres,thousands,407.8,A
+lumber,2025-03,British Columbia coast,"Total softwood and hardwood, production",Cubic metres,thousands,,x
+lumber,2025-03,British Columbia coast,"Total hardwood, production [24111]",Cubic metres,thousands,,x
+lumber,2025-03,British Columbia coast,"Total softwood, production [24112]",Cubic metres,thousands,161.9,B
+lumber,2025-03,British Columbia coast,"Spruce, pine and fir, production [2411211]",Cubic metres,thousands,0.0,E
+lumber,2025-03,British Columbia coast,"Douglas fir and western larch, production [2411231]",Cubic metres,thousands,36.4,B
+lumber,2025-03,British Columbia coast,"Hemlock fir, production [2411221]",Cubic metres,thousands,,x
+lumber,2025-03,British Columbia coast,"Western red cedar, production [2411241]",Cubic metres,thousands,45.9,B
+lumber,2025-03,British Columbia coast,"All other softwood, not elsewhere specified, production [2411251]",Cubic metres,thousands,,x
+lumber,2025-03,British Columbia coast,"Total softwood excluding spruce, pine and fir, production",Cubic metres,thousands,161.9,B
+lumber,2025-03,British Columbia interior,"Total softwood and hardwood, production",Cubic metres,thousands,1195.5,B
+lumber,2025-03,British Columbia interior,"Total hardwood, production [24111]",Cubic metres,thousands,0.0,E
+lumber,2025-03,British Columbia interior,"Total softwood, production [24112]",Cubic metres,thousands,1195.5,B
+lumber,2025-03,British Columbia interior,"Spruce, pine and fir, production [2411211]",Cubic metres,thousands,949.7,B
+lumber,2025-03,British Columbia interior,"Douglas fir and western larch, production [2411231]",Cubic metres,thousands,189.8,A
+lumber,2025-03,British Columbia interior,"Hemlock fir, production [2411221]",Cubic metres,thousands,28.6,A
+lumber,2025-03,British Columbia interior,"Western red cedar, production [2411241]",Cubic metres,thousands,27.4,A
+lumber,2025-03,British Columbia interior,"All other softwood, not elsewhere specified, production [2411251]",Cubic metres,thousands,0.0,E
+lumber,2025-03,British Columbia interior,"Total softwood excluding spruce, pine and fir, production",Cubic metres,thousands,245.8,A
+lumber,2025-04,Ontario,"Total softwood and hardwood, production",Cubic metres,thousands,434.9,A
+lumber,2025-04,Ontario,"Total hardwood, production [24111]",Cubic metres,thousands,13.2,C
+lumber,2025-04,Ontario,"Total softwood, production [24112]",Cubic metres,thousands,421.7,A
+lumber,2025-04,Ontario,"Spruce, pine and fir, production [2411211]",Cubic metres,thousands,,x
+lumber,2025-04,Ontario,"Douglas fir and western larch, production [2411231]",Cubic metres,thousands,0.0,E
+lumber,2025-04,Ontario,"Hemlock fir, production [2411221]",Cubic metres,thousands,0.0,E
+lumber,2025-04,Ontario,"Western red cedar, production [2411241]",Cubic metres,thousands,0.0,E
+lumber,2025-04,Ontario,"All other softwood, not elsewhere specified, production [2411251]",Cubic metres,thousands,,x
+lumber,2025-04,Ontario,"Total softwood excluding spruce, pine and fir, production",Cubic metres,thousands,,x
+lumber,2025-04,British Columbia,"Total softwood and hardwood, production",Cubic metres,thousands,,x
+lumber,2025-04,British Columbia,"Total hardwood, production [24111]",Cubic metres,thousands,,x
+lumber,2025-04,British Columbia,"Total softwood, production [24112]",Cubic metres,thousands,1324.0,B
+lumber,2025-04,British Columbia,"Spruce, pine and fir, production [2411211]",Cubic metres,thousands,924.1,B
+lumber,2025-04,British Columbia,"Douglas fir and western larch, production [2411231]",Cubic metres,thousands,190.4,B
+lumber,2025-04,British Columbia,"Hemlock fir, production [2411221]",Cubic metres,thousands,131.3,B
+lumber,2025-04,British Columbia,"Western red cedar, production [2411241]",Cubic metres,thousands,78.2,B
+lumber,2025-04,British Columbia,"All other softwood, not elsewhere specified, production [2411251]",Cubic metres,thousands,0.0,E
+lumber,2025-04,British Columbia,"Total softwood excluding spruce, pine and fir, production",Cubic metres,thousands,400.0,B
+lumber,2025-04,British Columbia coast,"Total softwood and hardwood, production",Cubic metres,thousands,,x
+lumber,2025-04,British Columbia coast,"Total hardwood, production [24111]",Cubic metres,thousands,,x
+lumber,2025-04,British Columbia coast,"Total softwood, production [24112]",Cubic metres,thousands,172.6,B
+lumber,2025-04,British Columbia coast,"Spruce, pine and fir, production [2411211]",Cubic metres,thousands,0.0,E
+lumber,2025-04,British Columbia coast,"Douglas fir and western larch, production [2411231]",Cubic metres,thousands,36.3,B
+lumber,2025-04,British Columbia coast,"Hemlock fir, production [2411221]",Cubic metres,thousands,83.0,B
+lumber,2025-04,British Columbia coast,"Western red cedar, production [2411241]",Cubic metres,thousands,53.3,B
+lumber,2025-04,British Columbia coast,"All other softwood, not elsewhere specified, production [2411251]",Cubic metres,thousands,0.0,E
+lumber,2025-04,British Columbia coast,"Total softwood excluding spruce, pine and fir, production",Cubic metres,thousands,172.6,B
+lumber,2025-04,British Columbia interior,"Total softwood and hardwood, production",Cubic metres,thousands,1151.4,B
+lumber,2025-04,British Columbia interior,"Total hardwood, production [24111]",Cubic metres,thousands,0.0,E
+lumber,2025-04,British Columbia interior,"Total softwood, production [24112]",Cubic metres,thousands,1151.4,B
+lumber,2025-04,British Columbia interior,"Spruce, pine and fir, production [2411211]",Cubic metres,thousands,924.1,B
+lumber,2025-04,British Columbia interior,"Douglas fir and western larch, production [2411231]",Cubic metres,thousands,154.1,B
+lumber,2025-04,British Columbia interior,"Hemlock fir, production [2411221]",Cubic metres,thousands,48.3,A
+lumber,2025-04,British Columbia interior,"Western red cedar, production [2411241]",Cubic metres,thousands,24.8,A
+lumber,2025-04,British Columbia interior,"All other softwood, not elsewhere specified, production [2411251]",Cubic metres,thousands,0.0,E
+lumber,2025-04,British Columbia interior,"Total softwood excluding spruce, pine and fir, production",Cubic metres,thousands,227.3,B
+lumber,2025-05,Ontario,"Total softwood and hardwood, production",Cubic metres,thousands,462.4,A
+lumber,2025-05,Ontario,"Total hardwood, production [24111]",Cubic metres,thousands,,x
+lumber,2025-05,Ontario,"Total softwood, production [24112]",Cubic metres,thousands,,x
+lumber,2025-05,Ontario,"Spruce, pine and fir, production [2411211]",Cubic metres,thousands,,x
+lumber,2025-05,Ontario,"Douglas fir and western larch, production [2411231]",Cubic metres,thousands,0.0,E
+lumber,2025-05,Ontario,"Hemlock fir, production [2411221]",Cubic metres,thousands,0.0,E
+lumber,2025-05,Ontario,"Western red cedar, production [2411241]",Cubic metres,thousands,0.0,E
+lumber,2025-05,Ontario,"All other softwood, not elsewhere specified, production [2411251]",Cubic metres,thousands,,x
+lumber,2025-05,Ontario,"Total softwood excluding spruce, pine and fir, production",Cubic metres,thousands,,x
+lumber,2025-05,British Columbia,"Total softwood and hardwood, production",Cubic metres,thousands,,x
+lumber,2025-05,British Columbia,"Total hardwood, production [24111]",Cubic metres,thousands,,x
+lumber,2025-05,British Columbia,"Total softwood, production [24112]",Cubic metres,thousands,1153.7,B
+lumber,2025-05,British Columbia,"Spruce, pine and fir, production [2411211]",Cubic metres,thousands,754.1,B
+lumber,2025-05,British Columbia,"Douglas fir and western larch, production [2411231]",Cubic metres,thousands,211.2,B
+lumber,2025-05,British Columbia,"Hemlock fir, production [2411221]",Cubic metres,thousands,,x
+lumber,2025-05,British Columbia,"Western red cedar, production [2411241]",Cubic metres,thousands,87.3,B
+lumber,2025-05,British Columbia,"All other softwood, not elsewhere specified, production [2411251]",Cubic metres,thousands,,x
+lumber,2025-05,British Columbia,"Total softwood excluding spruce, pine and fir, production",Cubic metres,thousands,399.6,B
+lumber,2025-05,British Columbia coast,"Total softwood and hardwood, production",Cubic metres,thousands,,x
+lumber,2025-05,British Columbia coast,"Total hardwood, production [24111]",Cubic metres,thousands,,x
+lumber,2025-05,British Columbia coast,"Total softwood, production [24112]",Cubic metres,thousands,170.9,B
+lumber,2025-05,British Columbia coast,"Spruce, pine and fir, production [2411211]",Cubic metres,thousands,0.0,E
+lumber,2025-05,British Columbia coast,"Douglas fir and western larch, production [2411231]",Cubic metres,thousands,45.8,B
+lumber,2025-05,British Columbia coast,"Hemlock fir, production [2411221]",Cubic metres,thousands,,x
+lumber,2025-05,British Columbia coast,"Western red cedar, production [2411241]",Cubic metres,thousands,,x
+lumber,2025-05,British Columbia coast,"All other softwood, not elsewhere specified, production [2411251]",Cubic metres,thousands,,x
+lumber,2025-05,British Columbia coast,"Total softwood excluding spruce, pine and fir, production",Cubic metres,thousands,170.9,B
+lumber,2025-05,British Columbia interior,"Total softwood and hardwood, production",Cubic metres,thousands,982.8,B
+lumber,2025-05,British Columbia interior,"Total hardwood, production [24111]",Cubic metres,thousands,0.0,E
+lumber,2025-05,British Columbia interior,"Total softwood, production [24112]",Cubic metres,thousands,982.8,B
+lumber,2025-05,British Columbia interior,"Spruce, pine and fir, production [2411211]",Cubic metres,thousands,754.1,B
+lumber,2025-05,British Columbia interior,"Douglas fir and western larch, production [2411231]",Cubic metres,thousands,165.4,B
+lumber,2025-05,British Columbia interior,"Hemlock fir, production [2411221]",Cubic metres,thousands,,x
+lumber,2025-05,British Columbia interior,"Western red cedar, production [2411241]",Cubic metres,thousands,,x
+lumber,2025-05,British Columbia interior,"All other softwood, not elsewhere specified, production [2411251]",Cubic metres,thousands,0.0,E
+lumber,2025-05,British Columbia interior,"Total softwood excluding spruce, pine and fir, production",Cubic metres,thousands,228.7,B
+lumber,2025-06,Ontario,"Total softwood and hardwood, production",Cubic metres,thousands,419.9,A
+lumber,2025-06,Ontario,"Total hardwood, production [24111]",Cubic metres,thousands,,x
+lumber,2025-06,Ontario,"Total softwood, production [24112]",Cubic metres,thousands,,x
+lumber,2025-06,Ontario,"Spruce, pine and fir, production [2411211]",Cubic metres,thousands,,x
+lumber,2025-06,Ontario,"Douglas fir and western larch, production [2411231]",Cubic metres,thousands,0.0,E
+lumber,2025-06,Ontario,"Hemlock fir, production [2411221]",Cubic metres,thousands,,x
+lumber,2025-06,Ontario,"Western red cedar, production [2411241]",Cubic metres,thousands,0.0,E
+lumber,2025-06,Ontario,"All other softwood, not elsewhere specified, production [2411251]",Cubic metres,thousands,23.9,A
+lumber,2025-06,Ontario,"Total softwood excluding spruce, pine and fir, production",Cubic metres,thousands,,x
+lumber,2025-06,British Columbia,"Total softwood and hardwood, production",Cubic metres,thousands,,x
+lumber,2025-06,British Columbia,"Total hardwood, production [24111]",Cubic metres,thousands,,x
+lumber,2025-06,British Columbia,"Total softwood, production [24112]",Cubic metres,thousands,1253.9,B
+lumber,2025-06,British Columbia,"Spruce, pine and fir, production [2411211]",Cubic metres,thousands,737.4,B
+lumber,2025-06,British Columbia,"Douglas fir and western larch, production [2411231]",Cubic metres,thousands,294.4,B
+lumber,2025-06,British Columbia,"Hemlock fir, production [2411221]",Cubic metres,thousands,139.9,A
+lumber,2025-06,British Columbia,"Western red cedar, production [2411241]",Cubic metres,thousands,,x
+lumber,2025-06,British Columbia,"All other softwood, not elsewhere specified, production [2411251]",Cubic metres,thousands,,x
+lumber,2025-06,British Columbia,"Total softwood excluding spruce, pine and fir, production",Cubic metres,thousands,516.6,B
+lumber,2025-06,British Columbia coast,"Total softwood and hardwood, production",Cubic metres,thousands,,x
+lumber,2025-06,British Columbia coast,"Total hardwood, production [24111]",Cubic metres,thousands,,x
+lumber,2025-06,British Columbia coast,"Total softwood, production [24112]",Cubic metres,thousands,152.7,B
+lumber,2025-06,British Columbia coast,"Spruce, pine and fir, production [2411211]",Cubic metres,thousands,0.0,E
+lumber,2025-06,British Columbia coast,"Douglas fir and western larch, production [2411231]",Cubic metres,thousands,19.8,B
+lumber,2025-06,British Columbia coast,"Hemlock fir, production [2411221]",Cubic metres,thousands,84.3,B
+lumber,2025-06,British Columbia coast,"Western red cedar, production [2411241]",Cubic metres,thousands,,x
+lumber,2025-06,British Columbia coast,"All other softwood, not elsewhere specified, production [2411251]",Cubic metres,thousands,,x
+lumber,2025-06,British Columbia coast,"Total softwood excluding spruce, pine and fir, production",Cubic metres,thousands,152.7,B
+lumber,2025-06,British Columbia interior,"Total softwood and hardwood, production",Cubic metres,thousands,1101.3,B
+lumber,2025-06,British Columbia interior,"Total hardwood, production [24111]",Cubic metres,thousands,0.0,E
+lumber,2025-06,British Columbia interior,"Total softwood, production [24112]",Cubic metres,thousands,1101.3,B
+lumber,2025-06,British Columbia interior,"Spruce, pine and fir, production [2411211]",Cubic metres,thousands,737.4,B
+lumber,2025-06,British Columbia interior,"Douglas fir and western larch, production [2411231]",Cubic metres,thousands,274.6,B
+lumber,2025-06,British Columbia interior,"Hemlock fir, production [2411221]",Cubic metres,thousands,55.6,A
+lumber,2025-06,British Columbia interior,"Western red cedar, production [2411241]",Cubic metres,thousands,33.8,A
+lumber,2025-06,British Columbia interior,"All other softwood, not elsewhere specified, production [2411251]",Cubic metres,thousands,0.0,E
+lumber,2025-06,British Columbia interior,"Total softwood excluding spruce, pine and fir, production",Cubic metres,thousands,363.9,B
+lumber,2025-07,Ontario,"Total softwood and hardwood, production",Cubic metres,thousands,420.0,A
+lumber,2025-07,Ontario,"Total hardwood, production [24111]",Cubic metres,thousands,,x
+lumber,2025-07,Ontario,"Total softwood, production [24112]",Cubic metres,thousands,,x
+lumber,2025-07,Ontario,"Spruce, pine and fir, production [2411211]",Cubic metres,thousands,,x
+lumber,2025-07,Ontario,"Douglas fir and western larch, production [2411231]",Cubic metres,thousands,0.0,E
+lumber,2025-07,Ontario,"Hemlock fir, production [2411221]",Cubic metres,thousands,,x
+lumber,2025-07,Ontario,"Western red cedar, production [2411241]",Cubic metres,thousands,0.0,E
+lumber,2025-07,Ontario,"All other softwood, not elsewhere specified, production [2411251]",Cubic metres,thousands,18.1,A
+lumber,2025-07,Ontario,"Total softwood excluding spruce, pine and fir, production",Cubic metres,thousands,,x
+lumber,2025-07,British Columbia,"Total softwood and hardwood, production",Cubic metres,thousands,,x
+lumber,2025-07,British Columbia,"Total hardwood, production [24111]",Cubic metres,thousands,,x
+lumber,2025-07,British Columbia,"Total softwood, production [24112]",Cubic metres,thousands,1311.9,B
+lumber,2025-07,British Columbia,"Spruce, pine and fir, production [2411211]",Cubic metres,thousands,880.2,B
+lumber,2025-07,British Columbia,"Douglas fir and western larch, production [2411231]",Cubic metres,thousands,237.1,A
+lumber,2025-07,British Columbia,"Hemlock fir, production [2411221]",Cubic metres,thousands,111.3,B
+lumber,2025-07,British Columbia,"Western red cedar, production [2411241]",Cubic metres,thousands,83.2,B
+lumber,2025-07,British Columbia,"All other softwood, not elsewhere specified, production [2411251]",Cubic metres,thousands,0.0,A
+lumber,2025-07,British Columbia,"Total softwood excluding spruce, pine and fir, production",Cubic metres,thousands,431.6,B
+lumber,2025-07,British Columbia coast,"Total softwood and hardwood, production",Cubic metres,thousands,,x
+lumber,2025-07,British Columbia coast,"Total hardwood, production [24111]",Cubic metres,thousands,,x
+lumber,2025-07,British Columbia coast,"Total softwood, production [24112]",Cubic metres,thousands,152.9,B
+lumber,2025-07,British Columbia coast,"Spruce, pine and fir, production [2411211]",Cubic metres,thousands,0.0,E
+lumber,2025-07,British Columbia coast,"Douglas fir and western larch, production [2411231]",Cubic metres,thousands,43.1,B
+lumber,2025-07,British Columbia coast,"Hemlock fir, production [2411221]",Cubic metres,thousands,69.4,B
+lumber,2025-07,British Columbia coast,"Western red cedar, production [2411241]",Cubic metres,thousands,40.4,B
+lumber,2025-07,British Columbia coast,"All other softwood, not elsewhere specified, production [2411251]",Cubic metres,thousands,0.0,A
+lumber,2025-07,British Columbia coast,"Total softwood excluding spruce, pine and fir, production",Cubic metres,thousands,152.9,B
+lumber,2025-07,British Columbia interior,"Total softwood and hardwood, production",Cubic metres,thousands,1159.0,B
+lumber,2025-07,British Columbia interior,"Total hardwood, production [24111]",Cubic metres,thousands,0.0,E
+lumber,2025-07,British Columbia interior,"Total softwood, production [24112]",Cubic metres,thousands,1159.0,B
+lumber,2025-07,British Columbia interior,"Spruce, pine and fir, production [2411211]",Cubic metres,thousands,880.2,B
+lumber,2025-07,British Columbia interior,"Douglas fir and western larch, production [2411231]",Cubic metres,thousands,194.0,A
+lumber,2025-07,British Columbia interior,"Hemlock fir, production [2411221]",Cubic metres,thousands,41.9,A
+lumber,2025-07,British Columbia interior,"Western red cedar, production [2411241]",Cubic metres,thousands,42.9,A
+lumber,2025-07,British Columbia interior,"All other softwood, not elsewhere specified, production [2411251]",Cubic metres,thousands,0.0,E
+lumber,2025-07,British Columbia interior,"Total softwood excluding spruce, pine and fir, production",Cubic metres,thousands,278.8,A
+lumber,2025-08,Ontario,"Total softwood and hardwood, production",Cubic metres,thousands,388.6,A
+lumber,2025-08,Ontario,"Total hardwood, production [24111]",Cubic metres,thousands,,x
+lumber,2025-08,Ontario,"Total softwood, production [24112]",Cubic metres,thousands,,x
+lumber,2025-08,Ontario,"Spruce, pine and fir, production [2411211]",Cubic metres,thousands,,x
+lumber,2025-08,Ontario,"Douglas fir and western larch, production [2411231]",Cubic metres,thousands,0.0,E
+lumber,2025-08,Ontario,"Hemlock fir, production [2411221]",Cubic metres,thousands,,x
+lumber,2025-08,Ontario,"Western red cedar, production [2411241]",Cubic metres,thousands,0.0,E
+lumber,2025-08,Ontario,"All other softwood, not elsewhere specified, production [2411251]",Cubic metres,thousands,,x
+lumber,2025-08,Ontario,"Total softwood excluding spruce, pine and fir, production",Cubic metres,thousands,,x
+lumber,2025-08,British Columbia,"Total softwood and hardwood, production",Cubic metres,thousands,,x
+lumber,2025-08,British Columbia,"Total hardwood, production [24111]",Cubic metres,thousands,,x
+lumber,2025-08,British Columbia,"Total softwood, production [24112]",Cubic metres,thousands,1228.3,B
+lumber,2025-08,British Columbia,"Spruce, pine and fir, production [2411211]",Cubic metres,thousands,872.7,B
+lumber,2025-08,British Columbia,"Douglas fir and western larch, production [2411231]",Cubic metres,thousands,189.8,B
+lumber,2025-08,British Columbia,"Hemlock fir, production [2411221]",Cubic metres,thousands,,x
+lumber,2025-08,British Columbia,"Western red cedar, production [2411241]",Cubic metres,thousands,71.1,B
+lumber,2025-08,British Columbia,"All other softwood, not elsewhere specified, production [2411251]",Cubic metres,thousands,,x
+lumber,2025-08,British Columbia,"Total softwood excluding spruce, pine and fir, production",Cubic metres,thousands,355.6,B
+lumber,2025-08,British Columbia coast,"Total softwood and hardwood, production",Cubic metres,thousands,,x
+lumber,2025-08,British Columbia coast,"Total hardwood, production [24111]",Cubic metres,thousands,,x
+lumber,2025-08,British Columbia coast,"Total softwood, production [24112]",Cubic metres,thousands,116.7,B
+lumber,2025-08,British Columbia coast,"Spruce, pine and fir, production [2411211]",Cubic metres,thousands,0.0,E
+lumber,2025-08,British Columbia coast,"Douglas fir and western larch, production [2411231]",Cubic metres,thousands,21.7,B
+lumber,2025-08,British Columbia coast,"Hemlock fir, production [2411221]",Cubic metres,thousands,,x
+lumber,2025-08,British Columbia coast,"Western red cedar, production [2411241]",Cubic metres,thousands,37.7,B
+lumber,2025-08,British Columbia coast,"All other softwood, not elsewhere specified, production [2411251]",Cubic metres,thousands,,x
+lumber,2025-08,British Columbia coast,"Total softwood excluding spruce, pine and fir, production",Cubic metres,thousands,116.7,B
+lumber,2025-08,British Columbia interior,"Total softwood and hardwood, production",Cubic metres,thousands,1111.6,B
+lumber,2025-08,British Columbia interior,"Total hardwood, production [24111]",Cubic metres,thousands,0.0,E
+lumber,2025-08,British Columbia interior,"Total softwood, production [24112]",Cubic metres,thousands,1111.6,B
+lumber,2025-08,British Columbia interior,"Spruce, pine and fir, production [2411211]",Cubic metres,thousands,872.7,B
+lumber,2025-08,British Columbia interior,"Douglas fir and western larch, production [2411231]",Cubic metres,thousands,168.1,B
+lumber,2025-08,British Columbia interior,"Hemlock fir, production [2411221]",Cubic metres,thousands,37.5,A
+lumber,2025-08,British Columbia interior,"Western red cedar, production [2411241]",Cubic metres,thousands,33.4,A
+lumber,2025-08,British Columbia interior,"All other softwood, not elsewhere specified, production [2411251]",Cubic metres,thousands,0.0,E
+lumber,2025-08,British Columbia interior,"Total softwood excluding spruce, pine and fir, production",Cubic metres,thousands,238.9,B
+lumber,2025-09,Ontario,"Total softwood and hardwood, production",Cubic metres,thousands,,x
+lumber,2025-09,Ontario,"Total hardwood, production [24111]",Cubic metres,thousands,,x
+lumber,2025-09,Ontario,"Total softwood, production [24112]",Cubic metres,thousands,401.5,A
+lumber,2025-09,Ontario,"Spruce, pine and fir, production [2411211]",Cubic metres,thousands,,x
+lumber,2025-09,Ontario,"Douglas fir and western larch, production [2411231]",Cubic metres,thousands,0.0,E
+lumber,2025-09,Ontario,"Hemlock fir, production [2411221]",Cubic metres,thousands,0.0,E
+lumber,2025-09,Ontario,"Western red cedar, production [2411241]",Cubic metres,thousands,0.0,E
+lumber,2025-09,Ontario,"All other softwood, not elsewhere specified, production [2411251]",Cubic metres,thousands,,x
+lumber,2025-09,Ontario,"Total softwood excluding spruce, pine and fir, production",Cubic metres,thousands,,x
+lumber,2025-09,British Columbia,"Total softwood and hardwood, production",Cubic metres,thousands,,x
+lumber,2025-09,British Columbia,"Total hardwood, production [24111]",Cubic metres,thousands,,x
+lumber,2025-09,British Columbia,"Total softwood, production [24112]",Cubic metres,thousands,1118.5,B
+lumber,2025-09,British Columbia,"Spruce, pine and fir, production [2411211]",Cubic metres,thousands,792.5,B
+lumber,2025-09,British Columbia,"Douglas fir and western larch, production [2411231]",Cubic metres,thousands,145.1,B
+lumber,2025-09,British Columbia,"Hemlock fir, production [2411221]",Cubic metres,thousands,125.8,A
+lumber,2025-09,British Columbia,"Western red cedar, production [2411241]",Cubic metres,thousands,55.2,B
+lumber,2025-09,British Columbia,"All other softwood, not elsewhere specified, production [2411251]",Cubic metres,thousands,0.0,E
+lumber,2025-09,British Columbia,"Total softwood excluding spruce, pine and fir, production",Cubic metres,thousands,326.1,A
+lumber,2025-09,British Columbia coast,"Total softwood and hardwood, production",Cubic metres,thousands,,x
+lumber,2025-09,British Columbia coast,"Total hardwood, production [24111]",Cubic metres,thousands,,x
+lumber,2025-09,British Columbia coast,"Total softwood, production [24112]",Cubic metres,thousands,116.7,A
+lumber,2025-09,British Columbia coast,"Spruce, pine and fir, production [2411211]",Cubic metres,thousands,0.0,E
+lumber,2025-09,British Columbia coast,"Douglas fir and western larch, production [2411231]",Cubic metres,thousands,19.4,A
+lumber,2025-09,British Columbia coast,"Hemlock fir, production [2411221]",Cubic metres,thousands,,x
+lumber,2025-09,British Columbia coast,"Western red cedar, production [2411241]",Cubic metres,thousands,,x
+lumber,2025-09,British Columbia coast,"All other softwood, not elsewhere specified, production [2411251]",Cubic metres,thousands,0.0,E
+lumber,2025-09,British Columbia coast,"Total softwood excluding spruce, pine and fir, production",Cubic metres,thousands,116.7,A
+lumber,2025-09,British Columbia interior,"Total softwood and hardwood, production",Cubic metres,thousands,1001.8,B
+lumber,2025-09,British Columbia interior,"Total hardwood, production [24111]",Cubic metres,thousands,0.0,E
+lumber,2025-09,British Columbia interior,"Total softwood, production [24112]",Cubic metres,thousands,1001.8,B
+lumber,2025-09,British Columbia interior,"Spruce, pine and fir, production [2411211]",Cubic metres,thousands,792.5,B
+lumber,2025-09,British Columbia interior,"Douglas fir and western larch, production [2411231]",Cubic metres,thousands,125.7,B
+lumber,2025-09,British Columbia interior,"Hemlock fir, production [2411221]",Cubic metres,thousands,,x
+lumber,2025-09,British Columbia interior,"Western red cedar, production [2411241]",Cubic metres,thousands,,x
+lumber,2025-09,British Columbia interior,"All other softwood, not elsewhere specified, production [2411251]",Cubic metres,thousands,0.0,E
+lumber,2025-09,British Columbia interior,"Total softwood excluding spruce, pine and fir, production",Cubic metres,thousands,209.4,B
+lumber,2025-10,Ontario,"Total softwood and hardwood, production",Cubic metres,thousands,415.3,A
+lumber,2025-10,Ontario,"Total hardwood, production [24111]",Cubic metres,thousands,17.0,C
+lumber,2025-10,Ontario,"Total softwood, production [24112]",Cubic metres,thousands,398.3,A
+lumber,2025-10,Ontario,"Spruce, pine and fir, production [2411211]",Cubic metres,thousands,,x
+lumber,2025-10,Ontario,"Douglas fir and western larch, production [2411231]",Cubic metres,thousands,0.0,E
+lumber,2025-10,Ontario,"Hemlock fir, production [2411221]",Cubic metres,thousands,0.0,E
+lumber,2025-10,Ontario,"Western red cedar, production [2411241]",Cubic metres,thousands,0.0,E
+lumber,2025-10,Ontario,"All other softwood, not elsewhere specified, production [2411251]",Cubic metres,thousands,,x
+lumber,2025-10,Ontario,"Total softwood excluding spruce, pine and fir, production",Cubic metres,thousands,,x
+lumber,2025-10,British Columbia,"Total softwood and hardwood, production",Cubic metres,thousands,,x
+lumber,2025-10,British Columbia,"Total hardwood, production [24111]",Cubic metres,thousands,,x
+lumber,2025-10,British Columbia,"Total softwood, production [24112]",Cubic metres,thousands,1101.4,B
+lumber,2025-10,British Columbia,"Spruce, pine and fir, production [2411211]",Cubic metres,thousands,743.4,B
+lumber,2025-10,British Columbia,"Douglas fir and western larch, production [2411231]",Cubic metres,thousands,114.5,B
+lumber,2025-10,British Columbia,"Hemlock fir, production [2411221]",Cubic metres,thousands,157.2,A
+lumber,2025-10,British Columbia,"Western red cedar, production [2411241]",Cubic metres,thousands,86.3,B
+lumber,2025-10,British Columbia,"All other softwood, not elsewhere specified, production [2411251]",Cubic metres,thousands,0.0,E
+lumber,2025-10,British Columbia,"Total softwood excluding spruce, pine and fir, production",Cubic metres,thousands,357.9,B
+lumber,2025-10,British Columbia coast,"Total softwood and hardwood, production",Cubic metres,thousands,,x
+lumber,2025-10,British Columbia coast,"Total hardwood, production [24111]",Cubic metres,thousands,,x
+lumber,2025-10,British Columbia coast,"Total softwood, production [24112]",Cubic metres,thousands,142.7,B
+lumber,2025-10,British Columbia coast,"Spruce, pine and fir, production [2411211]",Cubic metres,thousands,0.0,E
+lumber,2025-10,British Columbia coast,"Douglas fir and western larch, production [2411231]",Cubic metres,thousands,22.3,B
+lumber,2025-10,British Columbia coast,"Hemlock fir, production [2411221]",Cubic metres,thousands,80.2,B
+lumber,2025-10,British Columbia coast,"Western red cedar, production [2411241]",Cubic metres,thousands,40.1,B
+lumber,2025-10,British Columbia coast,"All other softwood, not elsewhere specified, production [2411251]",Cubic metres,thousands,0.0,E
+lumber,2025-10,British Columbia coast,"Total softwood excluding spruce, pine and fir, production",Cubic metres,thousands,142.7,B
+lumber,2025-10,British Columbia interior,"Total softwood and hardwood, production",Cubic metres,thousands,958.7,B
+lumber,2025-10,British Columbia interior,"Total hardwood, production [24111]",Cubic metres,thousands,0.0,E
+lumber,2025-10,British Columbia interior,"Total softwood, production [24112]",Cubic metres,thousands,958.7,B
+lumber,2025-10,British Columbia interior,"Spruce, pine and fir, production [2411211]",Cubic metres,thousands,743.4,B
+lumber,2025-10,British Columbia interior,"Douglas fir and western larch, production [2411231]",Cubic metres,thousands,92.2,B
+lumber,2025-10,British Columbia interior,"Hemlock fir, production [2411221]",Cubic metres,thousands,76.9,A
+lumber,2025-10,British Columbia interior,"Western red cedar, production [2411241]",Cubic metres,thousands,46.2,A
+lumber,2025-10,British Columbia interior,"All other softwood, not elsewhere specified, production [2411251]",Cubic metres,thousands,0.0,E
+lumber,2025-10,British Columbia interior,"Total softwood excluding spruce, pine and fir, production",Cubic metres,thousands,215.3,A
+lumber,2025-11,Ontario,"Total softwood and hardwood, production",Cubic metres,thousands,355.5,A
+lumber,2025-11,Ontario,"Total hardwood, production [24111]",Cubic metres,thousands,,x
+lumber,2025-11,Ontario,"Total softwood, production [24112]",Cubic metres,thousands,,x
+lumber,2025-11,Ontario,"Spruce, pine and fir, production [2411211]",Cubic metres,thousands,,x
+lumber,2025-11,Ontario,"Douglas fir and western larch, production [2411231]",Cubic metres,thousands,0.0,E
+lumber,2025-11,Ontario,"Hemlock fir, production [2411221]",Cubic metres,thousands,0.0,E
+lumber,2025-11,Ontario,"Western red cedar, production [2411241]",Cubic metres,thousands,0.0,E
+lumber,2025-11,Ontario,"All other softwood, not elsewhere specified, production [2411251]",Cubic metres,thousands,,x
+lumber,2025-11,Ontario,"Total softwood excluding spruce, pine and fir, production",Cubic metres,thousands,,x
+lumber,2025-11,British Columbia,"Total softwood and hardwood, production",Cubic metres,thousands,,x
+lumber,2025-11,British Columbia,"Total hardwood, production [24111]",Cubic metres,thousands,,x
+lumber,2025-11,British Columbia,"Total softwood, production [24112]",Cubic metres,thousands,1086.2,B
+lumber,2025-11,British Columbia,"Spruce, pine and fir, production [2411211]",Cubic metres,thousands,733.8,B
+lumber,2025-11,British Columbia,"Douglas fir and western larch, production [2411231]",Cubic metres,thousands,165.5,B
+lumber,2025-11,British Columbia,"Hemlock fir, production [2411221]",Cubic metres,thousands,96.8,B
+lumber,2025-11,British Columbia,"Western red cedar, production [2411241]",Cubic metres,thousands,90.0,B
+lumber,2025-11,British Columbia,"All other softwood, not elsewhere specified, production [2411251]",Cubic metres,thousands,0.0,A
+lumber,2025-11,British Columbia,"Total softwood excluding spruce, pine and fir, production",Cubic metres,thousands,352.4,B
+lumber,2025-11,British Columbia coast,"Total softwood and hardwood, production",Cubic metres,thousands,,x
+lumber,2025-11,British Columbia coast,"Total hardwood, production [24111]",Cubic metres,thousands,,x
+lumber,2025-11,British Columbia coast,"Total softwood, production [24112]",Cubic metres,thousands,123.9,B
+lumber,2025-11,British Columbia coast,"Spruce, pine and fir, production [2411211]",Cubic metres,thousands,0.0,E
+lumber,2025-11,British Columbia coast,"Douglas fir and western larch, production [2411231]",Cubic metres,thousands,18.2,B
+lumber,2025-11,British Columbia coast,"Hemlock fir, production [2411221]",Cubic metres,thousands,56.6,B
+lumber,2025-11,British Columbia coast,"Western red cedar, production [2411241]",Cubic metres,thousands,49.1,B
+lumber,2025-11,British Columbia coast,"All other softwood, not elsewhere specified, production [2411251]",Cubic metres,thousands,0.0,A
+lumber,2025-11,British Columbia coast,"Total softwood excluding spruce, pine and fir, production",Cubic metres,thousands,123.9,B
+lumber,2025-11,British Columbia interior,"Total softwood and hardwood, production",Cubic metres,thousands,962.3,B
+lumber,2025-11,British Columbia interior,"Total hardwood, production [24111]",Cubic metres,thousands,0.0,E
+lumber,2025-11,British Columbia interior,"Total softwood, production [24112]",Cubic metres,thousands,962.3,B
+lumber,2025-11,British Columbia interior,"Spruce, pine and fir, production [2411211]",Cubic metres,thousands,733.8,B
+lumber,2025-11,British Columbia interior,"Douglas fir and western larch, production [2411231]",Cubic metres,thousands,147.4,B
+lumber,2025-11,British Columbia interior,"Hemlock fir, production [2411221]",Cubic metres,thousands,40.2,A
+lumber,2025-11,British Columbia interior,"Western red cedar, production [2411241]",Cubic metres,thousands,40.9,B
+lumber,2025-11,British Columbia interior,"All other softwood, not elsewhere specified, production [2411251]",Cubic metres,thousands,0.0,E
+lumber,2025-11,British Columbia interior,"Total softwood excluding spruce, pine and fir, production",Cubic metres,thousands,228.5,B
+lumber,2025-12,Ontario,"Total softwood and hardwood, production",Cubic metres,thousands,298.7,A
+lumber,2025-12,Ontario,"Total hardwood, production [24111]",Cubic metres,thousands,,x
+lumber,2025-12,Ontario,"Total softwood, production [24112]",Cubic metres,thousands,,x
+lumber,2025-12,Ontario,"Spruce, pine and fir, production [2411211]",Cubic metres,thousands,,x
+lumber,2025-12,Ontario,"Douglas fir and western larch, production [2411231]",Cubic metres,thousands,0.0,E
+lumber,2025-12,Ontario,"Hemlock fir, production [2411221]",Cubic metres,thousands,,x
+lumber,2025-12,Ontario,"Western red cedar, production [2411241]",Cubic metres,thousands,0.0,E
+lumber,2025-12,Ontario,"All other softwood, not elsewhere specified, production [2411251]",Cubic metres,thousands,,x
+lumber,2025-12,Ontario,"Total softwood excluding spruce, pine and fir, production",Cubic metres,thousands,,x
+lumber,2025-12,British Columbia,"Total softwood and hardwood, production",Cubic metres,thousands,,x
+lumber,2025-12,British Columbia,"Total hardwood, production [24111]",Cubic metres,thousands,,x
+lumber,2025-12,British Columbia,"Total softwood, production [24112]",Cubic metres,thousands,871.8,B
+lumber,2025-12,British Columbia,"Spruce, pine and fir, production [2411211]",Cubic metres,thousands,587.4,B
+lumber,2025-12,British Columbia,"Douglas fir and western larch, production [2411231]",Cubic metres,thousands,125.3,B
+lumber,2025-12,British Columbia,"Hemlock fir, production [2411221]",Cubic metres,thousands,105.0,B
+lumber,2025-12,British Columbia,"Western red cedar, production [2411241]",Cubic metres,thousands,54.1,B
+lumber,2025-12,British Columbia,"All other softwood, not elsewhere specified, production [2411251]",Cubic metres,thousands,0.0,E
+lumber,2025-12,British Columbia,"Total softwood excluding spruce, pine and fir, production",Cubic metres,thousands,284.4,B
+lumber,2025-12,British Columbia coast,"Total softwood and hardwood, production",Cubic metres,thousands,,x
+lumber,2025-12,British Columbia coast,"Total hardwood, production [24111]",Cubic metres,thousands,,x
+lumber,2025-12,British Columbia coast,"Total softwood, production [24112]",Cubic metres,thousands,85.9,B
+lumber,2025-12,British Columbia coast,"Spruce, pine and fir, production [2411211]",Cubic metres,thousands,0.0,E
+lumber,2025-12,British Columbia coast,"Douglas fir and western larch, production [2411231]",Cubic metres,thousands,10.9,B
+lumber,2025-12,British Columbia coast,"Hemlock fir, production [2411221]",Cubic metres,thousands,52.5,B
+lumber,2025-12,British Columbia coast,"Western red cedar, production [2411241]",Cubic metres,thousands,22.4,B
+lumber,2025-12,British Columbia coast,"All other softwood, not elsewhere specified, production [2411251]",Cubic metres,thousands,0.0,E
+lumber,2025-12,British Columbia coast,"Total softwood excluding spruce, pine and fir, production",Cubic metres,thousands,85.9,B
+lumber,2025-12,British Columbia interior,"Total softwood and hardwood, production",Cubic metres,thousands,785.9,B
+lumber,2025-12,British Columbia interior,"Total hardwood, production [24111]",Cubic metres,thousands,0.0,E
+lumber,2025-12,British Columbia interior,"Total softwood, production [24112]",Cubic metres,thousands,785.9,B
+lumber,2025-12,British Columbia interior,"Spruce, pine and fir, production [2411211]",Cubic metres,thousands,587.4,B
+lumber,2025-12,British Columbia interior,"Douglas fir and western larch, production [2411231]",Cubic metres,thousands,114.4,B
+lumber,2025-12,British Columbia interior,"Hemlock fir, production [2411221]",Cubic metres,thousands,52.5,A
+lumber,2025-12,British Columbia interior,"Western red cedar, production [2411241]",Cubic metres,thousands,31.7,B
+lumber,2025-12,British Columbia interior,"All other softwood, not elsewhere specified, production [2411251]",Cubic metres,thousands,0.0,E
+lumber,2025-12,British Columbia interior,"Total softwood excluding spruce, pine and fir, production",Cubic metres,thousands,198.5,B
+diesel,2025-01,"Toronto, Ontario",Diesel fuel at self service filling stations,Cents per litre,units,170.5,
+diesel,2025-01,"Vancouver, British Columbia",Diesel fuel at self service filling stations,Cents per litre,units,192.3,
+diesel,2025-02,"Toronto, Ontario",Diesel fuel at self service filling stations,Cents per litre,units,169.4,
+diesel,2025-02,"Vancouver, British Columbia",Diesel fuel at self service filling stations,Cents per litre,units,192.3,
+diesel,2025-03,"Toronto, Ontario",Diesel fuel at self service filling stations,Cents per litre,units,163.5,
+diesel,2025-03,"Vancouver, British Columbia",Diesel fuel at self service filling stations,Cents per litre,units,190.3,
+diesel,2025-04,"Toronto, Ontario",Diesel fuel at self service filling stations,Cents per litre,units,134.8,
+diesel,2025-04,"Vancouver, British Columbia",Diesel fuel at self service filling stations,Cents per litre,units,166.7,
+diesel,2025-05,"Toronto, Ontario",Diesel fuel at self service filling stations,Cents per litre,units,131.2,
+diesel,2025-05,"Vancouver, British Columbia",Diesel fuel at self service filling stations,Cents per litre,units,170.3,
+diesel,2025-06,"Toronto, Ontario",Diesel fuel at self service filling stations,Cents per litre,units,134.4,
+diesel,2025-06,"Vancouver, British Columbia",Diesel fuel at self service filling stations,Cents per litre,units,175.8,
+diesel,2025-07,"Toronto, Ontario",Diesel fuel at self service filling stations,Cents per litre,units,140.6,
+diesel,2025-07,"Vancouver, British Columbia",Diesel fuel at self service filling stations,Cents per litre,units,180.7,
+diesel,2025-08,"Toronto, Ontario",Diesel fuel at self service filling stations,Cents per litre,units,136.0,
+diesel,2025-08,"Vancouver, British Columbia",Diesel fuel at self service filling stations,Cents per litre,units,177.5,
+diesel,2025-09,"Toronto, Ontario",Diesel fuel at self service filling stations,Cents per litre,units,136.8,
+diesel,2025-09,"Vancouver, British Columbia",Diesel fuel at self service filling stations,Cents per litre,units,179.8,
+diesel,2025-10,"Toronto, Ontario",Diesel fuel at self service filling stations,Cents per litre,units,136.8,
+diesel,2025-10,"Vancouver, British Columbia",Diesel fuel at self service filling stations,Cents per litre,units,177.8,
+diesel,2025-11,"Toronto, Ontario",Diesel fuel at self service filling stations,Cents per litre,units,150.3,
+diesel,2025-11,"Vancouver, British Columbia",Diesel fuel at self service filling stations,Cents per litre,units,177.0,
+diesel,2025-12,"Toronto, Ontario",Diesel fuel at self service filling stations,Cents per litre,units,141.6,
+diesel,2025-12,"Vancouver, British Columbia",Diesel fuel at self service filling stations,Cents per litre,units,161.2,

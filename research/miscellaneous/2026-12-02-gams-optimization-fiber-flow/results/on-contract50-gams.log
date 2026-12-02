@@ -1,0 +1,112 @@
+--- Job contract_constraints.gms Start 12/02/26 02:20:46 54.7.0 8b4e16d1 WEX-WEI x86 64bit/MS Windows
+--- Applying:
+    <GAMS runtime>\gmsprmNT.txt
+--- GAMS Parameters defined
+    Input models\contract_constraints.gms
+    Output results\on-contract50-gams.lst
+    ScrDir 225a\
+    SysDir <GAMS runtime>\
+    LogOption 3
+    AppendLog 1
+    --output results/on-contract50-gams.csv
+    --inputs models/on-contract50.inc
+System information: 4 physical cores and 16 Gb physical memory detected
+GAMS 54.7.0   Copyright (C) 1987-2026 GAMS Development. All rights reserved
+--- Starting compilation
+--- contract_constraints.gms(3) 2 Mb
+--- > fibre_transport_core.gms(5) 2 Mb
+--- >> on-contract50.inc(350) 3 Mb
+--- > fibre_transport_core.gms(45) 3 Mb
+--- contract_constraints.gms(3) 3 Mb
+--- Starting execution: elapsed 0:00:00.027
+--- contract_constraints.gms(374) 4 Mb
+--- Generating LP model fibre
+--- contract_constraints.gms(375) 4 Mb
+---   34 rows  34 columns  130 non-zeroes
+--- Range statistics (absolute non-zero finite values)
+--- RHS       [min, max] : [ 5.950E+03, 9.946E+04] - Zero values observed as well
+--- Bound     [min, max] : [ 2.102E+02, 9.875E+04]
+--- Matrix    [min, max] : [ 1.000E+00, 1.784E+02]
+--- Executing CPLEX (Solvelink=2): elapsed 0:00:00.032
+
+IBM ILOG CPLEX   54.7.0 8b4e16d1 Nov 9, 2026           WEI x86 64bit/MS Window
+
+--- GMO setup time: 0.00s
+--- GMO memory 0.51 Mb (peak 0.51 Mb)
+--- Dictionary memory 0.00 Mb
+--- Cplex 22.2.0.1 link memory 0.00 Mb (peak 0.00 Mb)
+--- Starting Cplex
+
+Version identifier: 22.2.0.1 | 2026-10-22 | 48afc4248
+CPXPARAM_Advance                                 0
+CPXPARAM_MIP_Display                             4
+CPXPARAM_MIP_Pool_Capacity                       0
+CPXPARAM_Preprocessing_QCPDuals                  0
+CPXPARAM_MIP_Tolerances_AbsMIPGap                0
+CPXPARAM_MIP_Tolerances_MIPGap                   0
+Tried aggregator 1 time.
+LP Presolve eliminated 25 rows and 23 columns.
+Reduced LP has 8 rows, 11 columns, and 21 nonzeros.
+Presolve time = 0.00 sec. (0.02 ticks)
+Initializing dual steep norms . . .
+
+Iteration log . . .
+Iteration:     1   Dual objective     =        354743.901608
+
+--- LP status (1): optimal.
+--- Cplex Time: 0.00sec (det. 0.04 ticks)
+
+
+Optimal solution found
+Objective:       270493.354280
+
+--- Reading solution for model fibre
+--- Executing after solve: elapsed 0:00:00.112
+--- contract_constraints.gms(377) 4 Mb
+--- Generating LP model fibre
+--- contract_constraints.gms(378) 4 Mb
+---   34 rows  34 columns  130 non-zeroes
+--- Range statistics (absolute non-zero finite values)
+--- RHS       [min, max] : [ 5.950E+03, 9.946E+04] - Zero values observed as well
+--- Bound     [min, max] : [ 2.102E+02, 2.705E+05]
+--- Matrix    [min, max] : [ 1.000E+00, 1.784E+02]
+--- Executing CPLEX (Solvelink=2): elapsed 0:00:00.112
+
+IBM ILOG CPLEX   54.7.0 8b4e16d1 Nov 9, 2026           WEI x86 64bit/MS Window
+
+--- GMO setup time: 0.00s
+--- GMO memory 0.51 Mb (peak 0.51 Mb)
+--- Dictionary memory 0.00 Mb
+--- Cplex 22.2.0.1 link memory 0.00 Mb (peak 0.00 Mb)
+--- Starting Cplex
+
+Version identifier: 22.2.0.1 | 2026-10-22 | 48afc4248
+CPXPARAM_Advance                                 2
+CPXPARAM_MIP_Display                             4
+CPXPARAM_MIP_Pool_Capacity                       0
+CPXPARAM_Preprocessing_QCPDuals                  0
+CPXPARAM_MIP_Tolerances_AbsMIPGap                0
+CPXPARAM_MIP_Tolerances_MIPGap                   0
+Tried aggregator 1 time.
+LP Presolve eliminated 24 rows and 20 columns.
+Reduced LP has 9 rows, 14 columns, and 35 nonzeros.
+Presolve time = 0.00 sec. (0.02 ticks)
+
+Iteration log . . .
+Iteration:     1    Infeasibility =          5525.000000
+Switched to devex.
+Iteration:     3    Objective     =      15262273.306143
+
+--- LP status (1): optimal.
+--- Cplex Time: 0.00sec (det. 0.06 ticks)
+
+
+Optimal solution found
+Objective:     12894178.479812
+
+--- Reading solution for model fibre
+--- Executing after solve: elapsed 0:00:00.191
+--- contract_constraints.gms(398) 4 Mb
+--- Putfile export results\on-contract50-gams.csv
+*** Status: Normal completion
+--- Job contract_constraints.gms Stop 12/02/26 02:20:46 elapsed 0:00:00.191

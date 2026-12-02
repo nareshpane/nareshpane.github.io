@@ -1,0 +1,112 @@
+--- Job sensitivity_analysis.gms Start 12/02/26 02:20:45 54.7.0 8b4e16d1 WEX-WEI x86 64bit/MS Windows
+--- Applying:
+    <GAMS runtime>\gmsprmNT.txt
+--- GAMS Parameters defined
+    Input models\sensitivity_analysis.gms
+    Output results\on-closure-gams.lst
+    ScrDir 225a\
+    SysDir <GAMS runtime>\
+    LogOption 3
+    AppendLog 1
+    --output results/on-closure-gams.csv
+    --inputs models/on-closure.inc
+System information: 4 physical cores and 16 Gb physical memory detected
+GAMS 54.7.0   Copyright (C) 1987-2026 GAMS Development. All rights reserved
+--- Starting compilation
+--- sensitivity_analysis.gms(3) 2 Mb
+--- > fibre_transport_core.gms(5) 2 Mb
+--- >> on-closure.inc(350) 3 Mb
+--- > fibre_transport_core.gms(45) 3 Mb
+--- sensitivity_analysis.gms(3) 3 Mb
+--- Starting execution: elapsed 0:00:00.032
+--- sensitivity_analysis.gms(374) 4 Mb
+--- Generating LP model fibre
+--- sensitivity_analysis.gms(375) 4 Mb
+---   33 rows  34 columns  123 non-zeroes
+--- Range statistics (absolute non-zero finite values)
+--- RHS       [min, max] : [ 5.950E+03, 9.946E+04] - Zero values observed as well
+--- Bound     [min, max] : [ 5.950E+03, 9.875E+04] - Zero values observed as well
+--- Matrix    [min, max] : [ 1.000E+00, 1.784E+02]
+--- Executing CPLEX (Solvelink=2): elapsed 0:00:00.090
+
+IBM ILOG CPLEX   54.7.0 8b4e16d1 Nov 9, 2026           WEI x86 64bit/MS Window
+
+--- GMO setup time: 0.00s
+--- GMO memory 0.51 Mb (peak 0.51 Mb)
+--- Dictionary memory 0.00 Mb
+--- Cplex 22.2.0.1 link memory 0.00 Mb (peak 0.00 Mb)
+--- Starting Cplex
+
+Version identifier: 22.2.0.1 | 2026-10-22 | 48afc4248
+CPXPARAM_Advance                                 0
+CPXPARAM_MIP_Display                             4
+CPXPARAM_MIP_Pool_Capacity                       0
+CPXPARAM_Preprocessing_QCPDuals                  0
+CPXPARAM_MIP_Tolerances_AbsMIPGap                0
+CPXPARAM_MIP_Tolerances_MIPGap                   0
+Tried aggregator 1 time.
+LP Presolve eliminated 27 rows and 27 columns.
+Reduced LP has 5 rows, 7 columns, and 13 nonzeros.
+Presolve time = 0.00 sec. (0.02 ticks)
+
+Iteration log . . .
+Iteration:     1   Dual objective     =        305676.738818
+
+--- LP status (1): optimal.
+--- Cplex Time: 0.00sec (det. 0.04 ticks)
+
+
+Optimal solution found
+Objective:       221426.191489
+
+--- Reading solution for model fibre
+--- Executing after solve: elapsed 0:00:00.197
+--- sensitivity_analysis.gms(377) 4 Mb
+--- Generating LP model fibre
+--- sensitivity_analysis.gms(378) 4 Mb
+---   33 rows  34 columns  123 non-zeroes
+--- Range statistics (absolute non-zero finite values)
+--- RHS       [min, max] : [ 5.950E+03, 9.946E+04] - Zero values observed as well
+--- Bound     [min, max] : [ 5.950E+03, 2.214E+05] - Zero values observed as well
+--- Matrix    [min, max] : [ 1.000E+00, 1.784E+02]
+--- Executing CPLEX (Solvelink=2): elapsed 0:00:00.199
+
+IBM ILOG CPLEX   54.7.0 8b4e16d1 Nov 9, 2026           WEI x86 64bit/MS Window
+
+--- GMO setup time: 0.00s
+--- GMO memory 0.51 Mb (peak 0.51 Mb)
+--- Dictionary memory 0.00 Mb
+--- Cplex 22.2.0.1 link memory 0.00 Mb (peak 0.00 Mb)
+--- Starting Cplex
+
+Version identifier: 22.2.0.1 | 2026-10-22 | 48afc4248
+CPXPARAM_Advance                                 2
+CPXPARAM_MIP_Display                             4
+CPXPARAM_MIP_Pool_Capacity                       0
+CPXPARAM_Preprocessing_QCPDuals                  0
+CPXPARAM_MIP_Tolerances_AbsMIPGap                0
+CPXPARAM_MIP_Tolerances_MIPGap                   0
+Tried aggregator 1 time.
+LP Presolve eliminated 26 rows and 23 columns.
+Reduced LP has 6 rows, 11 columns, and 25 nonzeros.
+Presolve time = 0.00 sec. (0.02 ticks)
+
+Iteration log . . .
+Iteration:     1    Infeasibility =         11050.000000
+Switched to devex.
+Iteration:     3    Objective     =       9069836.205114
+
+--- LP status (1): optimal.
+--- Cplex Time: 0.00sec (det. 0.06 ticks)
+
+
+Optimal solution found
+Objective:      8993302.764745
+
+--- Reading solution for model fibre
+--- Executing after solve: elapsed 0:00:00.285
+--- sensitivity_analysis.gms(379) 4 Mb
+--- sensitivity_analysis.gms(398) 4 Mb
+--- Putfile export results\on-closure-gams.csv
+*** Status: Normal completion
+--- Job sensitivity_analysis.gms Stop 12/02/26 02:20:45 elapsed 0:00:00.287

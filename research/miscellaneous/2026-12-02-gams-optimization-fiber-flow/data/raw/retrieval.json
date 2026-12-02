@@ -1,0 +1,44 @@
+{
+  "bc.geojson": {
+    "url": "https://delivery.maps.gov.bc.ca/arcgis/rest/services/whse/bcgw_pub_whse_imagery_and_base_maps/MapServer/55/query?where=1%3D1&outFields=*&outSR=4326&f=geojson",
+    "bytes": 257273,
+    "sha256": "396d09106262a3bd063a27cf1b7ca9bf83f56214b72ff74095c84cfa2c3181bc",
+    "retrieved_utc": "2026-12-02T09:45:09.447836+00:00"
+  },
+  "on.geojson": {
+    "url": "https://ws.lioservices.lrc.gov.on.ca/arcgis2/rest/services/LIO_OPEN_DATA/LIO_Open07/MapServer/22/query?where=1%3D1&outFields=*&outSR=4326&f=geojson",
+    "bytes": 53518,
+    "sha256": "668fa331eb853c766ca43f162f4ce79b5798fdc63f372810f10ed2cb8d825156",
+    "retrieved_utc": "2026-12-02T09:44:43.666227+00:00"
+  },
+  "on-2024.xlsx": {
+    "url": "https://data.ontario.ca/dataset/d320749e-093a-41ea-97ec-0b01c916a5e5/resource/e672ed0f-384c-475a-988b-eb51ae9cc28e/download/forest_resource_mills_2023-24-en.xlsx",
+    "bytes": 24494,
+    "sha256": "ec323b778affd1107e9a4a7b138dd0aaed5c5c4a399458983b6ffe5e19f84f47",
+    "retrieved_utc": "2026-12-02T09:44:43.839864+00:00"
+  },
+  "chips.zip": {
+    "url": "https://www150.statcan.gc.ca/n1/tbl/csv/16100046-eng.zip",
+    "bytes": 53853,
+    "sha256": "9e37badf48c9c6554dec944f7119004e913359e8361116f84043124985aadc3f",
+    "retrieved_utc": "2026-12-02T09:44:43.399098+00:00"
+  },
+  "lumber.zip": {
+    "url": "https://www150.statcan.gc.ca/n1/tbl/csv/16100017-eng.zip",
+    "bytes": 573746,
+    "sha256": "bb407d185f95cbc860e650f91ff261dbb8c4e82fb464b2bc86ad78dedf4930b7",
+    "retrieved_utc": "2026-12-02T09:46:26.470442+00:00"
+  },
+  "diesel.zip": {
+    "url": "https://www150.statcan.gc.ca/n1/tbl/csv/18100001-eng.zip",
+    "bytes": 305885,
+    "sha256": "c6cb8f7bb77e1ee73dc5ed76d05695deb262d0c23e0cbb6d331ad86dff0d9ff2",
+    "retrieved_utc": "2026-12-02T09:44:44.255791+00:00"
+  },
+  "boundaries.zip": {
+    "url": "https://naturalearth.s3.amazonaws.com/50m_cultural/ne_50m_admin_1_states_provinces_lakes.zip",
+    "bytes": 921268,
+    "sha256": "2506a9fad6b5de40d6fe096e341d32ced112d58ac5dd3eb85b907bb16942e6bc",
+    "retrieved_utc": "2026-12-02T09:44:45.459643+00:00"
+  }
+}

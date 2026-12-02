@@ -1,0 +1,204 @@
+route_id,study_province,origin,destination,geodesic_km,configuration,retrieved_utc,loaded_km,empty_km,loaded_hours,empty_hours,method,eligible,exclusion_reason
+bc442-bc488,BC,bc442,bc488,14.983208716135161,domestic,2026-12-02T10:11:55.637992+00:00,18.57,19.434,0.27597527777777775,0.2972291666666667,Valhalla truck; recommended path; OSM; public approach only,True,
+bc442-bc483,BC,bc442,bc483,18.969852369243842,domestic,2026-12-02T09:51:26.399099+00:00,23.791,23.757,0.41705861111111114,0.4183577777777778,Valhalla truck; recommended path; OSM,True,
+bc442-bc503,BC,bc442,bc503,558.9018455503261,domestic,,,,,,,False,Island–mainland ferry excluded
+bc442-bc497,BC,bc442,bc497,453.98547178671487,domestic,,,,,,,False,Island–mainland ferry excluded
+bc442-bc948,BC,bc442,bc948,366.5788316807212,domestic,,,,,,,False,Island–mainland ferry excluded
+bc442-bc113panel,BC,bc442,bc113panel,455.29648222533467,domestic,,,,,,,False,Island–mainland ferry excluded
+bc442-bc2,BC,bc442,bc2,309.54238079922214,domestic,,,,,,,False,Island–mainland ferry excluded
+bc442-bc929,BC,bc442,bc929,370.4153415590991,domestic,,,,,,,False,Island–mainland ferry excluded
+bc442-bc1,BC,bc442,bc1,592.7996113681021,domestic,,,,,,,False,Island–mainland ferry excluded
+bc442-bc501,BC,bc442,bc501,446.3975471401287,domestic,,,,,,,False,Island–mainland ferry excluded
+bc442-abHinton,BC,bc442,abHinton,656.7898561392929,extended,,,,,,,False,Outside external scenario
+bc546-bc488,BC,bc546,bc488,3.0036646376734524,domestic,2026-12-02T10:11:58.243084+00:00,4.448,3.2,0.1360113888888889,0.06275722222222221,Valhalla truck; recommended path; OSM; public approach only,True,
+bc546-bc483,BC,bc546,bc483,35.35337779175373,domestic,2026-12-02T09:51:28.712276+00:00,46.784,44.764,0.7276797222222222,0.6409713888888888,Valhalla truck; recommended path; OSM,True,
+bc546-bc503,BC,bc546,bc503,542.8750461178553,domestic,,,,,,,False,Island–mainland ferry excluded
+bc546-bc497,BC,bc546,bc497,438.47662120318006,domestic,,,,,,,False,Island–mainland ferry excluded
+bc546-bc948,BC,bc546,bc948,352.2146490426426,domestic,,,,,,,False,Island–mainland ferry excluded
+bc546-bc113panel,BC,bc546,bc113panel,439.741969478095,domestic,,,,,,,False,Island–mainland ferry excluded
+bc546-bc2,BC,bc546,bc2,303.0575074990943,domestic,,,,,,,False,Island–mainland ferry excluded
+bc546-bc929,BC,bc546,bc929,367.13782786859804,domestic,,,,,,,False,Island–mainland ferry excluded
+bc546-bc1,BC,bc546,bc1,593.7818605124271,domestic,,,,,,,False,Island–mainland ferry excluded
+bc546-bc501,BC,bc546,bc501,449.2246567548459,domestic,,,,,,,False,Island–mainland ferry excluded
+bc546-abHinton,BC,bc546,abHinton,646.8343203296942,extended,,,,,,,False,Outside external scenario
+bc320-bc488,BC,bc320,bc488,44.87414464835673,domestic,2026-12-02T10:12:05.001713+00:00,54.627,55.481,0.7869033333333333,0.8047258333333334,Valhalla truck; recommended path; OSM; public approach only,True,
+bc320-bc483,BC,bc320,bc483,13.200123389145554,domestic,2026-12-02T09:51:30.998248+00:00,23.689,23.773,0.49152555555555555,0.49215666666666663,Valhalla truck; recommended path; OSM,True,
+bc320-bc503,BC,bc320,bc503,584.1104161864223,domestic,,,,,,,False,Island–mainland ferry excluded
+bc320-bc497,BC,bc320,bc497,478.0975812378037,domestic,,,,,,,False,Island–mainland ferry excluded
+bc320-bc948,BC,bc320,bc948,388.41563281431826,domestic,,,,,,,False,Island–mainland ferry excluded
+bc320-bc113panel,BC,bc320,bc113panel,479.5085199885716,domestic,,,,,,,False,Island–mainland ferry excluded
+bc320-bc2,BC,bc320,bc2,316.9708449674134,domestic,,,,,,,False,Island–mainland ferry excluded
+bc320-bc929,BC,bc320,bc929,371.80036683644283,domestic,,,,,,,False,Island–mainland ferry excluded
+bc320-bc1,BC,bc320,bc1,586.0456316116112,domestic,,,,,,,False,Island–mainland ferry excluded
+bc320-bc501,BC,bc320,bc501,436.8811466056572,domestic,,,,,,,False,Island–mainland ferry excluded
+bc320-abHinton,BC,bc320,abHinton,669.5010329380143,extended,,,,,,,False,Outside external scenario
+bc149-bc488,BC,bc149,bc488,538.2266933102468,domestic,,,,,,,False,Island–mainland ferry excluded
+bc149-bc483,BC,bc149,bc483,564.8330004366862,domestic,,,,,,,False,Island–mainland ferry excluded
+bc149-bc503,BC,bc149,bc503,6.633512263356395,domestic,2026-12-02T09:51:32.007432+00:00,11.031,12.647,0.31679388888888893,0.33778722222222224,Valhalla truck; recommended path; OSM,True,
+bc149-bc497,BC,bc149,bc497,104.69937338844272,domestic,2026-12-02T09:51:33.382805+00:00,128.473,127.677,1.6716016666666667,1.6569677777777778,Valhalla truck; recommended path; OSM,True,
+bc149-bc948,BC,bc149,bc948,205.28890364090412,domestic,2026-12-02T09:51:34.545945+00:00,244.952,244.672,3.0122125,3.011642222222222,Valhalla truck; recommended path; OSM,True,
+bc149-bc113panel,BC,bc149,bc113panel,102.55626000752716,domestic,2026-12-02T09:51:35.603322+00:00,121.158,120.951,1.5602102777777778,1.5603766666666665,Valhalla truck; recommended path; OSM,True,
+bc149-bc2,BC,bc149,bc2,393.47655303596486,domestic,,,,,,,False,Outside geodesic acquisition screen
+bc149-bc929,BC,bc149,bc929,456.4357140319219,domestic,,,,,,,False,Outside geodesic acquisition screen
+bc149-bc1,BC,bc149,bc1,654.6189328396183,domestic,,,,,,,False,Outside geodesic acquisition screen
+bc149-bc501,BC,bc149,bc501,617.0861221844177,domestic,,,,,,,False,Outside geodesic acquisition screen
+bc149-abHinton,BC,bc149,abHinton,346.42006660161985,extended,,,,,,,False,Outside external scenario
+bc158-bc488,BC,bc158,bc488,470.67373800737136,domestic,,,,,,,False,Island–mainland ferry excluded
+bc158-bc483,BC,bc158,bc483,496.15973097906715,domestic,,,,,,,False,Island–mainland ferry excluded
+bc158-bc503,BC,bc158,bc503,79.53446041284779,domestic,2026-12-02T09:51:36.594663+00:00,92.298,92.307,1.3169480555555555,1.3064644444444444,Valhalla truck; recommended path; OSM,True,
+bc158-bc497,BC,bc158,bc497,31.22945793415084,domestic,2026-12-02T09:51:37.726199+00:00,45.928,45.38,0.6349944444444444,0.6189375,Valhalla truck; recommended path; OSM,True,
+bc158-bc948,BC,bc158,bc948,131.0613348638188,domestic,2026-12-02T09:51:39.056035+00:00,162.407,162.375,1.9756055555555556,1.9736116666666668,Valhalla truck; recommended path; OSM,True,
+bc158-bc113panel,BC,bc158,bc113panel,29.570444271236585,domestic,2026-12-02T09:51:40.028201+00:00,38.613,38.654,0.5236027777777778,0.5223463888888888,Valhalla truck; recommended path; OSM,True,
+bc158-bc2,BC,bc158,bc2,320.708489957518,domestic,2026-12-02T09:51:41.629784+00:00,451.13,450.602,5.605509166666666,5.5516105555555555,Valhalla truck; recommended path; OSM,True,
+bc158-bc929,BC,bc158,bc929,387.04411248831065,domestic,,,,,,,False,Outside geodesic acquisition screen
+bc158-bc1,BC,bc158,bc1,595.7957625053818,domestic,,,,,,,False,Outside geodesic acquisition screen
+bc158-bc501,BC,bc158,bc501,548.8730307256876,domestic,,,,,,,False,Outside geodesic acquisition screen
+bc158-abHinton,BC,bc158,abHinton,326.51020889973694,extended,,,,,,,False,Outside external scenario
+bc113-bc488,BC,bc113,bc488,439.6540272070954,domestic,,,,,,,False,Island–mainland ferry excluded
+bc113-bc483,BC,bc113,bc483,464.9750167891146,domestic,,,,,,,False,Island–mainland ferry excluded
+bc113-bc503,BC,bc113,bc503,110.05669796747512,domestic,2026-12-02T09:51:42.330677+00:00,130.818,130.844,1.7710880555555557,1.7609719444444445,Valhalla truck; recommended path; OSM,True,
+bc113-bc497,BC,bc113,bc497,1.3632849902296262,domestic,2026-12-02T09:51:43.494571+00:00,6.987,6.428,0.16603194444444444,0.14942499999999997,Valhalla truck; recommended path; OSM,True,
+bc113-bc948,BC,bc113,bc948,101.06936297428932,domestic,2026-12-02T09:51:44.891104+00:00,123.466,123.423,1.5066430555555554,1.5040991666666665,Valhalla truck; recommended path; OSM,True,
+bc113-bc113panel,BC,bc113,bc113panel,2.046444824690517,domestic,2026-12-02T09:51:45.793814+00:00,3.432,3.423,0.09872305555555556,0.09840194444444444,Valhalla truck; recommended path; OSM,True,
+bc113-bc2,BC,bc113,bc2,294.4736784318825,domestic,2026-12-02T09:51:47.304594+00:00,412.189,411.65,5.136546666666667,5.082098888888889,Valhalla truck; recommended path; OSM,True,
+bc113-bc929,BC,bc113,bc929,364.14074625291556,domestic,2026-12-02T09:51:48.445664+00:00,515.487,515.316,6.588088611111111,6.5947525,Valhalla truck; recommended path; OSM,True,
+bc113-bc1,BC,bc113,bc1,579.968043371329,domestic,,,,,,,False,Outside geodesic acquisition screen
+bc113-bc501,BC,bc113,bc501,526.5603059840163,domestic,,,,,,,False,Outside geodesic acquisition screen
+bc113-abHinton,BC,bc113,abHinton,332.9641449609129,extended,,,,,,,False,Outside external scenario
+bc114-bc488,BC,bc114,bc488,356.3564978484649,domestic,,,,,,,False,Island–mainland ferry excluded
+bc114-bc483,BC,bc114,bc483,379.28990406860066,domestic,,,,,,,False,Island–mainland ferry excluded
+bc114-bc503,BC,bc114,bc503,205.35575144786964,domestic,2026-12-02T09:51:49.497896+00:00,251.458,251.424,3.236848611111111,3.2267833333333336,Valhalla truck; recommended path; OSM,True,
+bc114-bc497,BC,bc114,bc497,95.36855452970076,domestic,2026-12-02T09:51:50.559330+00:00,117.667,118.088,1.5067691666666665,1.5073180555555556,Valhalla truck; recommended path; OSM,True,
+bc114-bc948,BC,bc114,bc948,6.062786616789284,domestic,2026-12-02T09:51:51.530571+00:00,7.135,7.178,0.16141250000000001,0.16255527777777776,Valhalla truck; recommended path; OSM,True,
+bc114-bc113panel,BC,bc114,bc113panel,97.64422314842228,domestic,2026-12-02T09:51:52.941320+00:00,124.072,124.003,1.5644847222222222,1.564213888888889,Valhalla truck; recommended path; OSM,True,
+bc114-bc2,BC,bc114,bc2,204.99042745439402,domestic,2026-12-02T09:51:54.078513+00:00,295.992,295.544,3.7917791666666667,3.7372691666666666,Valhalla truck; recommended path; OSM,True,
+bc114-bc929,BC,bc114,bc929,282.2737031541167,domestic,2026-12-02T09:51:55.434727+00:00,399.29,399.211,5.243323888888889,5.249926666666667,Valhalla truck; recommended path; OSM,True,
+bc114-bc1,BC,bc114,bc1,514.5234888672001,domestic,,,,,,,False,Outside geodesic acquisition screen
+bc114-bc501,BC,bc114,bc501,444.4575978371257,domestic,,,,,,,False,Outside geodesic acquisition screen
+bc114-abHinton,BC,bc114,abHinton,341.27976040629164,extended,,,,,,,False,Outside external scenario
+bc95-bc488,BC,bc95,bc488,332.7030017286734,domestic,,,,,,,False,Island–mainland ferry excluded
+bc95-bc483,BC,bc95,bc483,350.1239704316783,domestic,,,,,,,False,Island–mainland ferry excluded
+bc95-bc503,BC,bc95,bc503,274.51981967546124,domestic,2026-12-02T09:51:56.323595+00:00,345.216,345.202,4.3774175,4.363463333333334,Valhalla truck; recommended path; OSM,True,
+bc95-bc497,BC,bc95,bc497,168.76361963167716,domestic,2026-12-02T09:51:57.469352+00:00,211.425,211.866,2.6473375000000003,2.6439975,Valhalla truck; recommended path; OSM,True,
+bc95-bc948,BC,bc95,bc948,75.27653567284872,domestic,2026-12-02T09:51:58.604182+00:00,94.746,94.564,1.209638611111111,1.2045608333333333,Valhalla truck; recommended path; OSM,True,
+bc95-bc113panel,BC,bc95,bc113panel,171.42460193336865,domestic,2026-12-02T09:51:59.767468+00:00,217.831,217.781,2.705053333333333,2.700893888888889,Valhalla truck; recommended path; OSM,True,
+bc95-bc2,BC,bc95,bc2,125.25272284517325,domestic,2026-12-02T09:52:00.967433+00:00,204.144,203.674,2.699012222222222,2.644505833333333,Valhalla truck; recommended path; OSM,True,
+bc95-bc929,BC,bc95,bc929,201.05486397964498,domestic,2026-12-02T09:52:02.258711+00:00,307.441,307.34,4.150555555555556,4.157163888888889,Valhalla truck; recommended path; OSM,True,
+bc95-bc1,BC,bc95,bc1,437.35982913741594,domestic,,,,,,,False,Outside geodesic acquisition screen
+bc95-bc501,BC,bc95,bc501,363.16135524298545,domestic,2026-12-02T09:52:03.440061+00:00,,,,,,False,Outside 660 km round-trip average operating envelope
+bc95-abHinton,BC,bc95,abHinton,321.7138549104421,extended,,,,,,,False,Outside external scenario
+bc70-bc488,BC,bc70,bc488,361.2503385082805,domestic,,,,,,,False,Island–mainland ferry excluded
+bc70-bc483,BC,bc70,bc483,366.95617605640666,domestic,,,,,,,False,Island–mainland ferry excluded
+bc70-bc503,BC,bc70,bc503,393.0104334024879,domestic,,,,,,,False,Outside geodesic acquisition screen
+bc70-bc497,BC,bc70,bc497,296.9333718851271,domestic,2026-12-02T09:52:04.243635+00:00,401.214,401.775,6.269992222222223,6.268860555555555,Valhalla truck; recommended path; OSM,True,
+bc70-bc948,BC,bc70,bc948,212.65381856754834,domestic,2026-12-02T09:52:05.512844+00:00,284.535,284.473,4.832294166666666,4.829424722222222,Valhalla truck; recommended path; OSM,True,
+bc70-bc113panel,BC,bc70,bc113panel,299.769754581175,domestic,2026-12-02T09:52:06.843859+00:00,407.619,407.69,6.327706111111111,6.325757222222222,Valhalla truck; recommended path; OSM,True,
+bc70-bc2,BC,bc70,bc2,58.83317603875204,domestic,2026-12-02T09:52:07.831987+00:00,119.127,119.798,2.6262233333333334,2.630326944444444,Valhalla truck; recommended path; OSM,True,
+bc70-bc929,BC,bc70,bc929,66.872405223388,domestic,2026-12-02T09:52:08.977474+00:00,218.709,218.236,4.068414166666667,4.073563888888889,Valhalla truck; recommended path; OSM,True,
+bc70-bc1,BC,bc70,bc1,301.7692477903496,domestic,2026-12-02T09:52:10.462736+00:00,,,,,,False,Outside 660 km round-trip average operating envelope
+bc70-bc501,BC,bc70,bc501,228.76417713566352,domestic,2026-12-02T09:52:11.749316+00:00,637.652,637.305,8.623347222222222,8.613915833333333,Valhalla truck; recommended path; OSM,True,
+bc70-abHinton,BC,bc70,abHinton,308.91599590343236,extended,,,,,,,False,Outside external scenario
+bc68-bc488,BC,bc68,bc488,361.5548453277997,domestic,,,,,,,False,Island–mainland ferry excluded
+bc68-bc483,BC,bc68,bc483,360.8962850656855,domestic,,,,,,,False,Island–mainland ferry excluded
+bc68-bc503,BC,bc68,bc503,464.1774995480212,domestic,,,,,,,False,Outside geodesic acquisition screen
+bc68-bc497,BC,bc68,bc497,366.9069609464712,domestic,,,,,,,False,Outside geodesic acquisition screen
+bc68-bc948,BC,bc68,bc948,278.9727809131637,domestic,2026-12-02T09:52:12.751539+00:00,399.645,399.892,5.119835,5.127476944444445,Valhalla truck; recommended path; OSM,True,
+bc68-bc113panel,BC,bc68,bc113panel,369.72273126637475,domestic,,,,,,,False,Outside geodesic acquisition screen
+bc68-bc2,BC,bc68,bc2,89.69418262674513,domestic,2026-12-02T09:52:13.924315+00:00,119.407,120.031,1.8969,1.8832841666666666,Valhalla truck; recommended path; OSM,True,
+bc68-bc929,BC,bc68,bc929,6.694547340434969,domestic,2026-12-02T09:52:14.891807+00:00,11.027,11.193,0.2035025,0.19665194444444445,Valhalla truck; recommended path; OSM,True,
+bc68-bc1,BC,bc68,bc1,253.02267189943322,domestic,2026-12-02T09:52:16.400447+00:00,480.067,479.937,6.60562861111111,6.611777222222223,Valhalla truck; recommended path; OSM,True,
+bc68-bc501,BC,bc68,bc501,159.5354558377015,domestic,2026-12-02T09:52:17.734639+00:00,364.734,364.268,5.163874722222222,5.144741111111111,Valhalla truck; recommended path; OSM,True,
+bc68-abHinton,BC,bc68,abHinton,355.26739633400547,extended,,,,,,,False,Outside external scenario
+bc62-bc488,BC,bc62,bc488,446.3270129178885,domestic,,,,,,,False,Island–mainland ferry excluded
+bc62-bc483,BC,bc62,bc483,434.6517204452951,domestic,,,,,,,False,Island–mainland ferry excluded
+bc62-bc503,BC,bc62,bc503,619.7334711325626,domestic,,,,,,,False,Outside geodesic acquisition screen
+bc62-bc497,BC,bc62,bc497,525.1144972916095,domestic,,,,,,,False,Outside geodesic acquisition screen
+bc62-bc948,BC,bc62,bc948,437.79717714447696,domestic,,,,,,,False,Outside geodesic acquisition screen
+bc62-bc113panel,BC,bc62,bc113panel,527.9476815440481,domestic,,,,,,,False,Outside geodesic acquisition screen
+bc62-bc2,BC,bc62,bc2,243.3081816917504,domestic,2026-12-02T09:52:18.989885+00:00,531.536,531.631,6.472977777777778,6.445471388888889,Valhalla truck; recommended path; OSM,True,
+bc62-bc929,BC,bc62,bc929,162.0298524799,domestic,2026-12-02T09:52:20.298100+00:00,374.79,375.716,5.285091111111112,5.305900555555555,Valhalla truck; recommended path; OSM,True,
+bc62-bc1,BC,bc62,bc1,156.24206722452382,domestic,2026-12-02T09:52:21.447064+00:00,292.122,291.904,3.9751772222222224,4.005639444444444,Valhalla truck; recommended path; OSM,True,
+bc62-bc501,BC,bc62,bc501,0.8779269144896147,domestic,2026-12-02T09:52:22.370229+00:00,4.168,4.168,0.23462694444444446,0.23239888888888888,Valhalla truck; recommended path; OSM,True,
+bc62-abHinton,BC,bc62,abHinton,453.85218673159966,extended,,,,,,,False,Outside external scenario
+bc30-bc488,BC,bc30,bc488,396.16240456112445,domestic,,,,,,,False,Island–mainland ferry excluded
+bc30-bc483,BC,bc30,bc483,382.03166863504066,domestic,,,,,,,False,Island–mainland ferry excluded
+bc30-bc503,BC,bc30,bc503,624.9751779531036,domestic,,,,,,,False,Outside geodesic acquisition screen
+bc30-bc497,BC,bc30,bc497,524.8198781497093,domestic,,,,,,,False,Outside geodesic acquisition screen
+bc30-bc948,BC,bc30,bc948,431.7532462095359,domestic,,,,,,,False,Outside geodesic acquisition screen
+bc30-bc113panel,BC,bc30,bc113panel,527.5787026164356,domestic,,,,,,,False,Outside geodesic acquisition screen
+bc30-bc2,BC,bc30,bc2,232.86609576784605,domestic,2026-12-02T09:52:23.912691+00:00,429.754,428.606,5.092174444444445,5.041413611111111,Valhalla truck; recommended path; OSM,True,
+bc30-bc929,BC,bc30,bc929,167.21003338546583,domestic,2026-12-02T09:52:25.203751+00:00,273.008,272.691,3.9042855555555556,3.901846388888889,Valhalla truck; recommended path; OSM,True,
+bc30-bc1,BC,bc30,bc1,217.4149897072689,domestic,2026-12-02T09:52:26.603084+00:00,374.881,374.756,4.788007222222222,4.8090069444444445,Valhalla truck; recommended path; OSM,True,
+bc30-bc501,BC,bc30,bc501,62.381426233633334,domestic,2026-12-02T09:52:27.588988+00:00,101.58,101.008,1.4111958333333334,1.39072,Valhalla truck; recommended path; OSM,True,
+bc30-abHinton,BC,bc30,abHinton,491.94638094927814,extended,,,,,,,False,Outside external scenario
+bc90-bc488,BC,bc90,bc488,582.0874454377315,domestic,,,,,,,False,Island–mainland ferry excluded
+bc90-bc483,BC,bc90,bc483,578.0540800294148,domestic,,,,,,,False,Island–mainland ferry excluded
+bc90-bc503,BC,bc90,bc503,584.6118112354673,domestic,,,,,,,False,Outside geodesic acquisition screen
+bc90-bc497,BC,bc90,bc497,513.5186252158039,domestic,,,,,,,False,Outside geodesic acquisition screen
+bc90-bc948,BC,bc90,bc948,451.81488152702747,domestic,,,,,,,False,Outside geodesic acquisition screen
+bc90-bc113panel,BC,bc90,bc113panel,516.3362145323539,domestic,,,,,,,False,Outside geodesic acquisition screen
+bc90-bc2,BC,bc90,bc2,304.98161214856685,domestic,2026-12-02T09:52:28.979205+00:00,470.284,470.715,6.142172777777778,6.122588888888889,Valhalla truck; recommended path; OSM,True,
+bc90-bc929,BC,bc90,bc929,221.01740722876724,domestic,2026-12-02T09:52:29.944430+00:00,378.031,378.539,4.9694975,4.969171388888888,Valhalla truck; recommended path; OSM,True,
+bc90-bc1,BC,bc90,bc1,82.31859911605035,domestic,2026-12-02T09:52:30.848486+00:00,96.205,96.264,1.612663888888889,1.6170355555555558,Valhalla truck; recommended path; OSM,True,
+bc90-bc501,BC,bc90,bc501,185.19321087824454,domestic,2026-12-02T09:52:32.469242+00:00,379.475,379.752,5.295138888888889,5.266727777777778,Valhalla truck; recommended path; OSM,True,
+bc90-abHinton,BC,bc90,abHinton,326.50968255406576,extended,2026-12-02T09:57:07.486432+00:00,725.726,730.442,8.025578611111111,8.067293611111111,Valhalla truck; recommended path; OSM,True,
+on2114-on1103,ON,on2114,on1103,156.94375885014682,domestic,2026-12-02T09:52:34.351469+00:00,209.745,209.08,3.3688788888888888,3.3666863888888887,Valhalla truck; recommended path; OSM,True,
+on2114-on2504,ON,on2114,on2504,156.7566761336564,domestic,2026-12-02T09:52:35.649259+00:00,203.547,203.666,2.5605525,2.5756116666666666,Valhalla truck; recommended path; OSM,True,
+on2114-on2113,ON,on2114,on2113,21.821356612773336,domestic,2026-12-02T09:52:36.595743+00:00,34.847,34.9,0.7470830555555555,0.7455555555555555,Valhalla truck; recommended path; OSM,True,
+on2114-on3412,ON,on2114,on3412,490.4650705843413,domestic,,,,,,,False,Outside geodesic acquisition screen
+on2114-on3506,ON,on2114,on3506,654.6616720333697,domestic,,,,,,,False,Outside geodesic acquisition screen
+on2114-mnFalls,ON,on2114,mnFalls,151.86900810134918,extended,2026-12-02T09:52:37.927835+00:00,177.489,177.46,2.446456388888889,2.4461033333333333,Valhalla truck; recommended path; OSM,True,
+on2590-on1103,ON,on2590,on1103,307.4282979803028,domestic,2026-12-02T09:52:39.163323+00:00,357.68,356.825,4.039266388888889,4.035576666666667,Valhalla truck; recommended path; OSM,True,
+on2590-on2504,ON,on2590,on2504,5.641779020345633,domestic,2026-12-02T09:52:40.087295+00:00,9.387,9.517,0.18750527777777778,0.18908416666666666,Valhalla truck; recommended path; OSM,True,
+on2590-on2113,ON,on2590,on2113,182.72501282937236,domestic,2026-12-02T09:52:41.376367+00:00,212.162,211.952,2.5281005555555556,2.5263533333333332,Valhalla truck; recommended path; OSM,True,
+on2590-on3412,ON,on2590,on3412,348.5470538695784,domestic,2026-12-02T09:52:42.800570+00:00,508.983,509.029,6.571053055555556,6.559098611111112,Valhalla truck; recommended path; OSM,True,
+on2590-on3506,ON,on2590,on3506,512.8397417053596,domestic,,,,,,,False,Outside geodesic acquisition screen
+on2590-mnFalls,ON,on2590,mnFalls,308.0446108369982,extended,2026-12-02T09:52:43.731265+00:00,354.804,354.512,4.227472777777778,4.226901666666667,Valhalla truck; recommended path; OSM,True,
+on1301-on1103,ON,on1301,on1103,88.56175628945452,domestic,2026-12-02T09:52:45.100055+00:00,99.55,98.885,1.0919005555555557,1.0896369444444445,Valhalla truck; recommended path; OSM,True,
+on1301-on2504,ON,on1301,on2504,214.84051171252082,domestic,2026-12-02T09:52:46.473753+00:00,258.273,258.319,2.8611222222222223,2.879211388888889,Valhalla truck; recommended path; OSM,True,
+on1301-on2113,ON,on1301,on2113,74.9129156579247,domestic,2026-12-02T09:52:47.968463+00:00,159.519,159.519,2.5947316666666667,2.593862777777778,Valhalla truck; recommended path; OSM,True,
+on1301-on3412,ON,on1301,on3412,514.7878446684463,domestic,,,,,,,False,Outside geodesic acquisition screen
+on1301-on3506,ON,on1301,on3506,675.7747897431501,domestic,,,,,,,False,Outside geodesic acquisition screen
+on1301-mnFalls,ON,on1301,mnFalls,151.3540491740011,extended,2026-12-02T09:52:49.521543+00:00,290.271,289.577,4.351309166666667,4.348605,Valhalla truck; recommended path; OSM,True,
+on4704-on1103,ON,on4704,on1103,565.1059511331515,domestic,,,,,,,False,Outside geodesic acquisition screen
+on4704-on2504,ON,on4704,on2504,297.5092201171093,domestic,2026-12-02T09:52:51.120096+00:00,390.269,390.238,4.352598888888889,4.367193333333334,Valhalla truck; recommended path; OSM,True,
+on4704-on2113,ON,on4704,on2113,466.6630618081943,domestic,,,,,,,False,Outside geodesic acquisition screen
+on4704-on3412,ON,on4704,on3412,82.92702609046657,domestic,2026-12-02T09:52:52.586641+00:00,111.397,111.397,2.118515,2.1185525,Valhalla truck; recommended path; OSM,True,
+on4704-on3506,ON,on4704,on3506,229.49870377096858,domestic,2026-12-02T09:52:54.131809+00:00,330.697,330.697,4.644513333333333,4.644571666666666,Valhalla truck; recommended path; OSM,True,
+on4704-mnFalls,ON,on4704,mnFalls,595.9860224785697,extended,,,,,,,False,Outside external scenario
+on3401-on1103,ON,on3401,on1103,595.2526056912383,domestic,,,,,,,False,Outside geodesic acquisition screen
+on3401-on2504,ON,on3401,on2504,353.9811480672592,domestic,2026-12-02T09:52:55.903312+00:00,501.223,501.192,6.477779722222222,6.493629444444444,Valhalla truck; recommended path; OSM,True,
+on3401-on2113,ON,on3401,on2113,512.1572175460843,domestic,,,,,,,False,Outside geodesic acquisition screen
+on3401-on3412,ON,on3401,on3412,0.31484281895536037,domestic,,,,,,,False,Adjacent integrated transfer reserved outside study
+on3401-on3506,ON,on3401,on3506,164.84618520070106,domestic,2026-12-02T09:52:57.535338+00:00,237.729,237.729,3.3353211111111114,3.3366944444444444,Valhalla truck; recommended path; OSM,True,
+on3401-mnFalls,ON,on3401,mnFalls,642.2293443587162,extended,,,,,,,False,Outside external scenario
+on3406-on1103,ON,on3406,on1103,661.2893342420863,domestic,,,,,,,False,Outside geodesic acquisition screen
+on3406-on2504,ON,on3406,on2504,438.82220672013534,domestic,,,,,,,False,Outside geodesic acquisition screen
+on3406-on2113,ON,on3406,on2113,589.540494858962,domestic,,,,,,,False,Outside geodesic acquisition screen
+on3406-on3412,ON,on3406,on3412,90.4538910273452,domestic,2026-12-02T09:52:59.130737+00:00,141.486,141.486,2.2772113888888885,2.275506111111111,Valhalla truck; recommended path; OSM,True,
+on3406-on3506,ON,on3406,on3506,94.9504211056373,domestic,2026-12-02T09:53:00.538502+00:00,95.81,95.81,1.0529008333333334,1.0525925,Valhalla truck; recommended path; OSM,True,
+on3406-mnFalls,ON,on3406,mnFalls,719.0463695301908,extended,,,,,,,False,Outside external scenario
+on3101-on1103,ON,on3101,on1103,723.7691957065276,domestic,,,,,,,False,Outside geodesic acquisition screen
+on3101-on2504,ON,on3101,on2504,441.7749927776983,domestic,,,,,,,False,Outside geodesic acquisition screen
+on3101-on2113,ON,on3101,on2113,617.1510819469239,domestic,,,,,,,False,Outside geodesic acquisition screen
+on3101-on3412,ON,on3101,on3412,177.3571575389042,domestic,2026-12-02T09:53:02.169727+00:00,344.336,344.183,5.171476111111111,5.170713888888889,Valhalla truck; recommended path; OSM,True,
+on3101-on3506,ON,on3101,on3506,189.34473011814848,domestic,2026-12-02T09:53:03.862733+00:00,368.4,368.243,5.225860833333333,5.219162222222223,Valhalla truck; recommended path; OSM,True,
+on3101-mnFalls,ON,on3101,mnFalls,744.2523049861356,extended,,,,,,,False,Outside external scenario
+on3521-on1103,ON,on3521,on1103,754.0550438516522,domestic,,,,,,,False,Outside geodesic acquisition screen
+on3521-on2504,ON,on3521,on2504,518.5452536219118,domestic,,,,,,,False,Outside geodesic acquisition screen
+on3521-on2113,ON,on3521,on2113,676.5914844240416,domestic,,,,,,,False,Outside geodesic acquisition screen
+on3521-on3412,ON,on3521,on3412,164.960706713272,domestic,2026-12-02T09:53:05.632868+00:00,237.576,237.576,3.321456944444445,3.3187258333333336,Valhalla truck; recommended path; OSM,True,
+on3521-on3506,ON,on3521,on3506,0.8058797832868189,domestic,2026-12-02T09:53:07.105724+00:00,0.732,0.732,0.029351944444444444,0.030265833333333332,Valhalla truck; recommended path; OSM,True,
+on3521-mnFalls,ON,on3521,mnFalls,806.5828754421858,extended,,,,,,,False,Outside external scenario
+on3202-on1103,ON,on3202,on1103,862.0297283740484,domestic,,,,,,,False,Outside geodesic acquisition screen
+on3202-on2504,ON,on3202,on2504,616.330369762578,domestic,,,,,,,False,Outside geodesic acquisition screen
+on3202-on2113,ON,on3202,on2113,779.6950569654492,domestic,,,,,,,False,Outside geodesic acquisition screen
+on3202-on3412,ON,on3202,on3412,268.2054730761902,domestic,2026-12-02T09:53:08.667421+00:00,357.646,357.68,4.643076111111111,4.640724722222222,Valhalla truck; recommended path; OSM,True,
+on3202-on3506,ON,on3202,on3506,110.87019996560991,domestic,2026-12-02T09:53:10.088946+00:00,120.745,120.779,1.3508977777777778,1.3503858333333334,Valhalla truck; recommended path; OSM,True,
+on3202-mnFalls,ON,on3202,mnFalls,909.7774293856519,extended,,,,,,,False,Outside external scenario
+on3803-on1103,ON,on3803,on1103,850.2012652564595,domestic,,,,,,,False,Outside geodesic acquisition screen
+on3803-on2504,ON,on3803,on2504,589.1208291687348,domestic,,,,,,,False,Outside geodesic acquisition screen
+on3803-on2113,ON,on3803,on2113,758.3612327134686,domestic,,,,,,,False,Outside geodesic acquisition screen
+on3803-on3412,ON,on3803,on3412,256.6846651672816,domestic,2026-12-02T09:53:11.827461+00:00,404.654,404.621,5.643029444444444,5.636472777777778,Valhalla truck; recommended path; OSM,True,
+on3803-on3506,ON,on3803,on3506,130.09943820191248,domestic,2026-12-02T09:53:13.472278+00:00,167.753,167.72,2.350851111111111,2.346136111111111,Valhalla truck; recommended path; OSM,True,
+on3803-mnFalls,ON,on3803,mnFalls,887.9203668172514,extended,,,,,,,False,Outside external scenario

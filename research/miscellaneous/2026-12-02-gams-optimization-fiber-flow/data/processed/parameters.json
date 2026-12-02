@@ -1,0 +1,45 @@
+{
+  "year": 2025,
+  "lumber_km3": {
+    "British Columbia": 14283.300000000001,
+    "British Columbia coast": 1691.8,
+    "British Columbia interior": 12591.5,
+    "Ontario": null
+  },
+  "chips_kodmt": {
+    "British Columbia": null,
+    "British Columbia coast": null,
+    "British Columbia interior": 2650.8,
+    "Ontario": null
+  },
+  "chips_shipments_kodmt": {
+    "British Columbia": null,
+    "British Columbia coast": null,
+    "British Columbia interior": 2554.8,
+    "Ontario": null
+  },
+  "chips_december_stock_kodmt": {
+    "British Columbia": null,
+    "British Columbia coast": null,
+    "British Columbia interior": 26.8,
+    "Ontario": null
+  },
+  "chip_per_lumber_m3": {
+    "Interior": 0.21052297184608665,
+    "Coast": 0.189470674661478,
+    "Ontario": 0.23
+  },
+  "diesel_cad_l": {
+    "BC": 1.7847499999999998,
+    "ON": 1.4549166666666666
+  },
+  "recovery": 0.5,
+  "dry_lumber_odmt_m3": 0.43,
+  "fines_odmt_m3": 0.095,
+  "bark_odmt_m3": 0.065,
+  "ontario_corporate_anchors": {
+    "greenfirst_actual_mmfbm": 401.1,
+    "greenfirst_capacity_mmfbm": 525,
+    "domtar_nw_capacity_mmfbm": 514
+  }
+}
