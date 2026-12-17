@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg">
+<defs>
+  <pattern id="grid" width="12" height="12" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r=".8" fill="#214c48" opacity=".18"/></pattern>
+</defs>
+<symbol id="apple" viewBox="0 0 180 105">
+  <rect x="5" y="8" width="170" height="89" rx="15" fill="#e0eee9"/><rect x="5" y="8" width="170" height="89" rx="15" fill="url(#grid)"/>
+  <g stroke="#245951" stroke-width="2" stroke-linejoin="round">
+    <rect x="61" y="26" width="60" height="43" rx="4" fill="#f8fbf6"/><path d="M55 71h72l8 8H47z" fill="#aaccbd"/>
+    <rect x="39" y="44" width="22" height="36" rx="4" fill="#f9eee0"/><path d="M44 50h12m-9 23h7"/>
+    <path d="M127 52c-12 0-12-12-3-14 2-9 17-10 21 1 9 0 11 13 1 13Z" fill="#aaccbd"/>
+    <path fill="none" d="M75 49h9l4-9 6 17 5-8h9m25 4v14h15m-9-22h5m-3-3v6m-73 24h48"/>
+    <path d="M24 28h14v11m114 19h9v16H145v-8" fill="none" stroke="#548981" stroke-width="1.35" stroke-dasharray="2.5 3"/>
+    <circle cx="24" cy="28" r="2" fill="#f9eee0"/><circle cx="161" cy="74" r="2" fill="#f9eee0"/>
+  </g>
+</symbol>
+<symbol id="exxon-mobil" viewBox="0 0 180 105">
+  <rect x="5" y="8" width="170" height="89" rx="15" fill="#f1e5d9"/><rect x="5" y="8" width="170" height="89" rx="15" fill="url(#grid)"/>
+  <g stroke="#774a36" stroke-width="2" stroke-linejoin="round">
+    <path fill="#d2a385" d="M33 77l12-43h11l12 43z"/><path fill="none" d="M40 53h20M36 67h28m-24 0l19-14m-17 0l19 14m-11-33V25M28 79h123"/>
+    <path fill="#fff7ee" d="M78 78V58h15v-9h19v29z"/><path fill="#d2a385" d="M118 78V37h10v41m6 0V28h8v50"/>
+    <path fill="none" d="M69 72h9m34 0h6m-30-9h5m5 0h5m-15 7h5m5 0h5m-31-34h21v13m-7-12v-8h9"/>
+    <path d="M147 61q8-7 16 0v16h-16Z" fill="#f7efe3"/><path d="M147 66h16M112 83h39v-6m-5-36h12v15M26 83h75" fill="none" stroke-width="1.35"/>
+  </g>
+</symbol>
+<symbol id="walmart" viewBox="0 0 180 105">
+  <rect x="5" y="8" width="170" height="89" rx="15" fill="#e7ecd9"/><rect x="5" y="8" width="170" height="89" rx="15" fill="url(#grid)"/>
+  <g stroke="#4b633a" stroke-width="2" stroke-linejoin="round">
+    <path fill="#bacba5" d="M39 77V46l25-17 27 17h46v31z"/><path fill="#f6f7ed" d="M48 77V51h35v26m-30-19h25m-25 8h25m17-12h31v11H95z"/><path fill="none" d="M30 80h122"/>
+    <path fill="#eee0c7" d="M100 74V62h25v12m0 0V66h12l6 8v6h-43z"/>
+    <circle cx="111" cy="80" r="4" fill="#f5f6ea"/><circle cx="134" cy="80" r="4" fill="#f5f6ea"/>
+    <path d="M53 77v-8h8v8m8 0v-8h8v8m-19-11v-7h10v7m4-28h14m59 26h13m-5-4 5 4-5 4M22 50h12m-8 5h8" fill="none" stroke-width="1.4"/>
+  </g>
+</symbol>
+<symbol id="royal-caribbean" viewBox="0 0 180 105">
+  <rect x="5" y="8" width="170" height="89" rx="15" fill="#e1ebf0"/><rect x="5" y="8" width="170" height="89" rx="15" fill="url(#grid)"/>
+  <g stroke="#2b536a" stroke-width="2" stroke-linejoin="round">
+    <path fill="#9abfce" d="M32 66h118l-24 13H49z"/>
+    <path fill="#f5f9fa" d="M44 66l6-13h82l10 13m-85-13l5-11h50l10 11m-34-11V31h12v11"/>
+    <path fill="none" d="M59 59h5m7 0h5m7 0h5m7 0h5m7 0h5m7 0h5m-57-11h7m6 0h7m6 0h7M37 84h33m5 0h47m5 0h17"/>
+    <path d="M62 40h13v-5h12m14 3h15l8 7h-10m-68 27h82m-80-6h80m-17-28h4m-59 23h62m-90 25h11m102-3h18" fill="none" stroke-width="1.2"/>
+    <path d="M87 36h14v-5H89Z" fill="#bd9485" stroke-width="1.3"/>
+  </g>
+</symbol>
+<symbol id="jpmorgan-chase" viewBox="0 0 180 105">
+  <rect x="5" y="8" width="170" height="89" rx="15" fill="#e8e5f1"/><rect x="5" y="8" width="170" height="89" rx="15" fill="url(#grid)"/>
+  <g stroke="#554d76" stroke-width="2" stroke-linejoin="round">
+    <path fill="#bfb8d5" d="M63 47l27-16 27 16zM66 72h48v6H66z"/><path fill="#f9f8fc" d="M72 47v25h7V47m7 0v25h7V47m7 0v25h7V47"/>
+    <circle cx="39" cy="67" r="12" fill="#f9f8fc"/><path d="M39 61v12m4-10h-6a2 2 0 0 0 0 4h4a2 2 0 0 1 0 4h-6" fill="none" stroke-width="1.3"/>
+    <path d="M131 55h15l5 5v19h-20Z" fill="#f9f8fc"/><path d="M146 55v6h5m-16 4h12m-12 4h10m-10 4h8" fill="none" stroke-width="1.25"/>
+    <path fill="none" d="M44 50l11-9m-5 0h6v5m67 3l11 3m-1-4 3 5-5 2m-77 25h9m54 0h9"/>
+    <circle cx="90" cy="41" r="2" fill="#f9f8fc" stroke-width="1.2"/>
+  </g>
+</symbol>
+</svg>

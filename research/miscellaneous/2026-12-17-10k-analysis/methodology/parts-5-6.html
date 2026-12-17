@@ -1,0 +1,84 @@
+# Risk, valuation and empirical methods
+## risk | Reading Item 1A as evidence
+<p>Start by asking what could change cash, how quickly, and which part of the firm would transmit the shock. A raw-material shortage can interrupt production and create working-capital pressure. A credit downturn can increase defaults and weaken collateral simultaneously. A disclosure may discuss both event likelihood and potential loss, but qualitative language usually supports a mechanism rather than a calibrated probability.</p>
+{{widget:risk}}
+<blockquote class="verbatim"><p><strong>Walmart · Item 1A · Verbatim excerpt</strong></p>
+<p>“Disruptions in our systems could harm our ability to conduct our operations.”</p>
+<footer>{{source:WMT}}</footer></blockquote>
+<p>The reported exposures illustrate shared categories with different channels. Supply constraints can affect Apple’s device availability, ExxonMobil's industrial projects or Walmart’s sourcing. A data compromise can disrupt online commerce, ship operations or payment and settlement services. Climate and regulation matter to facilities, port access and underwriting through different mechanisms. Compare the placement and specificity of discussion, including which risks are cross-referenced elsewhere, to understand the explanatory purpose of each disclosure.</p>
+{{shots:risks}}
+
+## mda | Management’s discussion and the reported numbers
+<p>MD&amp;A links a change in statement amounts to management’s explanation of volume, price, mix, exchange rates, expenses and capital plans. Read the reported differences first, then look for the quantitative bridge and the scope of management’s terminology. A narrative that attributes growth to demand may be compatible with flat units if the mix shifted towards higher-value products.</p>
+{{widget:narrative}}
+<p>Apple’s product mix and tax explanations, ExxonMobil’s price and volume bridge, Walmart’s comparable-sales conventions, Royal Caribbean’s yield and capacity commentary, and JPMorganChase’s reported versus managed results illustrate the need to keep the narrative’s denominator in view. In JPMorganChase’s case, the prior period included a large Visa-related gain. An earnings growth calculation and an assessment of underlying persistence are separate analytical questions.</p>
+
+## sensitivity | Market risk and sensitivity
+<p>Item 7A addresses specified market risks such as interest rates, foreign exchange and commodity prices. Some firms present derivatives or scenario sensitivity in MD&amp;A or the notes. A single market-risk sensitivity generally holds other factors fixed. An operating exposure also depends on volumes, competitor responses, pricing, hedging, maturities and substitution.</p>
+<div class="equation">\[\Delta V\approx V_x\Delta x+\tfrac12V_{xx}(\Delta x)^2\]</div>
+<p>For a hypothetical exposure of $2 million per percentage point with curvature of $0.3 million per percentage point squared, a two-point rise gives $4.6 million under the quadratic approximation. Large changes can invalidate a local expansion, especially when covenants bind or operations reach capacity. A change in the statistical variance of a shock also changes the interpretation of a nonlinear sensitivity.</p>
+{{widget:sensitivity}}
+<p>Compare the calculated alternatives with the relevant filing item or note. All elasticities, projected shocks and interactions in the model are assumptions. The stated direction of a sensitivity can reverse if the hedge or funding position changes.</p>
+
+## earnings-quality | Earnings quality and distress
+<p>Cash conversion helps diagnose differences in timing and measurement. A large accrual can come from fast sales growth, accumulation of inventory, low collections, provisions, impairment or a change in accounting assumptions. The starting measure uses consolidated earnings to match the cash-flow reconciliation.</p>
+<div class="equation">\[TA=NI_{\mathrm{consolidated}}-CFO\]</div>
+{{widget:accrual}}
+<p>To investigate persistence, identify transitory items, trace reversals across periods and check whether current cash results reflect working-capital financing. The calculation is intentionally broad. For the bank, trading-related operating cash can dominate it and the result is omitted from the industrial screen.</p>
+### distress-models | What the classic screening models require
+<p>The modified Jones model (Dechow, Sloan and Sweeney, 1995, extending Jones, 1991) relates scaled accruals to revenue change and property, plant and equipment. In the event-period prediction it adjusts sales for receivables, based on a hypothesis about discretionary credit sales. Estimation needs a larger, comparable sample, stable accrual measurement and out-of-sample diagnostics. A residual can combine growth, noise and managerial choice.</p>
+<p>Beneish (1999) estimates a manipulation screen using financial-change indices, including days sales in receivables and asset quality. Altman (1968) fits a discriminant model of distress to a historical manufacturing sample. Classification cutoffs depend on the training population and base rate. Neither model is estimated on these five heterogeneous reports. A high score in a properly fitted model can justify further examination, while a conclusion about conduct would require direct and independent evidence.</p>
+
+## valuation | The time structure of financial value
+<p>A dollar available today can be invested before next year. At a 10% annual discount rate, a promised $110 in one year has present value $100 if the discount rate matches its risk and timing. In industrial valuation, forecasts of free cash flow to the firm (FCFF) are discounted at the weighted average cost of capital (WACC). Match nominal cash flows with nominal rates and match currency and claim.</p>
+<div class="equation">\[\begin{aligned}V_0&=\sum_{t=1}^T\frac{FCFF_t}{(1+WACC)^t}+\frac{TV_T}{(1+WACC)^T}\\
+TV_T&=\frac{FCFF_{T+1}}{WACC-g},\quad WACC>g\end{aligned}\]</div>
+<p>Under CAPM, \(k_e=r_f+\beta(E[R_m]-r_f)\). Weight the cost of equity and after-tax marginal cost of debt by market financing shares, with explicit assumptions about stable capital structure and usable tax shields. Convert operating enterprise value to common equity value by adding eligible nonoperating assets and deducting debt, preferred claims and other relevant claims. A growth rate requires corresponding reinvestment. A narrow spread between WACC and terminal growth makes sensitivity large and can make a valuation depend mainly on distant assumptions.</p>
+{{widget:dcf}}
+<p>For a bank, assets and liabilities used in intermediation are operational. Equity approaches can value dividends or residual income \(NI_{\mathrm{common}}-k_eE_{t-1}\) under book-equity reconciliation assumptions. Constraints such as capital requirements and stress capacity influence the distributions available to equity investors.</p>
+
+## text-econometrics | Sentiment, entropy and textual econometrics
+### linguistic-registers | How financial language changes by item
+<p>Business describes how the entity operates. Risk Factors emphasizes potential adverse outcomes. MD&amp;A attributes changes and discusses known trends and uncertainties. The word “liability” often names a balance-sheet category. Negativity, uncertainty, litigiousness and modal strength are distinct language constructs. A high frequency of adverse terms may reflect the item’s purpose rather than the issuer’s prospects.</p>
+### dictionary-method | Dictionary-based measures
+<div class="equation">\[S=(N_+-N_-)/N\]</div>
+<p>The experiment matches uppercase alphabetic tokens to the March 2026 Loughran–McDonald Master Dictionary. \(N\) includes all retained alphabetic tokens, including words outside the dictionary. Positive, negative, uncertainty and litigious categories are counted independently. The evidence consists of bounded windows inside the Business, Risk Factors and MD&amp;A text. The exported data records the exact pages, token counts, lexical category counts and file checksum. Numeric table rows, page furniture and headings are filtered by explicit rules.</p>
+### context | Contextual models and semantic ambiguity
+<p>A dictionary can count “material,” while context establishes whether the text concerns material quantities, an adverse legal development or accounting materiality. Counting “adverse” in “no adverse effect” still increments negativity. Contextual systems such as FinBERT learn from surrounding tokens and can process negation and some domain-specific constructions. Their classifications depend on training labels, domain shift and token context. The study’s empirical output uses dictionary matching. FinBERT is described as a possible extension.</p>
+### text-measures | Measured variation within filings
+{{widget:text}}
+<p>In every selected filing, net tone is lower in the sampled Risk Factors window than in its Business and MD&amp;A windows. Apple’s risk sample contains 48 negative and four positive matches in 988 tokens, giving −4.45%. Royal Caribbean’s risk sample contains 137 negative and 17 positive matches across 2,917 tokens, giving −4.11%. The recurrence across issuers is consistent with the adverse-outcome focus of Item 1A. Differences between these windows also include issuer- and format-specific composition.</p>
+<p>Read a cell against its underlying count and token denominator. Small differences can be unstable with changes in extraction boundaries. Negative words can be concentrated in repeated boilerplate, and litigation terminology can reflect obligations to explain a pending case. The matrix describes selected text, with no assumption that its levels predict returns.</p>
+### abnormal-tone | Abnormal language conditional on fundamentals
+<div class="equation">\[\begin{aligned}S_{it}&=\alpha_i+\lambda_t+\boldsymbol\beta^\top\mathbf X_{it}+\varepsilon_{it}\\
+AS_{it}&=S_{it}-\widehat S_{it}\end{aligned}\]</div>
+<p>Huang, Teoh and Zhang (2014) relate abnormal tone to the language of earnings announcements. For a distinct 10-K application, a larger panel could condition on profit changes, leverage, volatility, industry and filing section. Train on periods available at the time, fit company and time effects with care, and audit cross-validation for firm and time leakage. A residual is conditional on covariates, sample and model. No abnormal-tone regression is fitted here.</p>
+### entropy | Entropy and conditional mutual information
+<p>Entropy is higher when outcomes are evenly distributed. For three mutually exclusive categories with probabilities \(1/3\), entropy is \(\log_2 3\approx1.585\) bits. Placing all probability in one category yields zero bits. The simulation allows the reader to specify positive and negative shares and assigns the remainder to neutral.</p>
+<div class="equation">\[\begin{aligned}H(S)&=-\sum_k p_k\log_2p_k\\
+I(Y;S\mid X)&=H(Y\mid X)-H(Y\mid X,S)\end{aligned}\]</div>
+{{widget:entropy}}
+<p>Conditional mutual information measures potential predictive contribution under a joint distribution. The study does not infer it from the descriptive marginal counts. Estimation would require an outcome, an observation horizon, temporally honest samples, and an estimator robust to sparse cells or high dimension. Linguistic diversity, model uncertainty and real-world risk are different objects.</p>
+### novelty | Linguistic novelty across years
+<div class="equation">\[N_{it}=1-\frac{\mathbf v_{it}^{\top}\mathbf v_{i,t-1}}{\|\mathbf v_{it}\|\|\mathbf v_{i,t-1}\|}\]</div>
+<p>Cohen, Malloy and Nguyen (2020) analyze changes in filing language. An embedding-based extension would align like items and freeze the feature extractor before testing. Identical nonzero vectors give zero cosine distance. High novelty can appear in any sentiment direction, including a rewritten neutral operations description. Changes in pagination, merger boundaries or templates can create spurious novelty. The formula describes a design for follow-on research.</p>
+### inference | Limits of a five-case study
+<p>Measurement error arises from PDF text order, line breaks and scope decisions. Dependence arises from industry shocks, issuer-specific language, and overlapping periods. With many tested outcomes, predefine hypotheses and adjust for multiple comparisons. Temporal validation and explicit training cutoffs help control look-ahead and corpus contamination. Endogeneity remains if managers’ language responds to the unobserved shock that drives the outcome. These fifteen text samples support descriptive case comparisons. They furnish no representative sampling distribution or causal identification.</p>
+
+# Synthesis and research materials
+## synthesis | Five models of economic activity
+<p>A common form exposes the different mechanisms of return and risk. Apple combines product volume and services margins with supplier commitments and capital returns. ExxonMobil transforms long-lived productive assets and resources under cyclical commodity conditions. Walmart earns small amounts per sales dollar and relies on throughput and trade funding. Royal Caribbean commits ships and labour years ahead of the voyage while collecting some cash in advance. JPMorganChase transforms maturities and credit exposures within regulatory and liquidity constraints.</p>
+{{widget:synthesis}}
+<p>Analytical conclusions should retain a chain of evidence from transaction to statement row, note and management explanation. Financial value reflects future cash flows and the risks associated with them. Historical statements provide a starting measurement and a record of recognized claims. Contract terms, operating options, capacity, regulatory changes and information disclosed after the filing can all alter what those recorded quantities mean for a future period.</p>
+### notation | Mathematical notation
+<dl class="glossary"><dt>\(A,L,E\)</dt><dd>Assets, liabilities and equity under the stated reporting scope.</dd><dt>\(R,OI,NI\)</dt><dd>Revenue, operating income and net income. Subscript \(p\) denotes income or equity attributable to the parent.</dd><dt>\(\overline X\)</dt><dd>Average of opening and closing observations unless a reported measure uses another basis.</dd><dt>\(CFO,CFI,CFF,FX\)</dt><dd>Operating, investing and financing flows, and the currency effect on the reconciled cash measure.</dd><dt>\(g,r,T\)</dt><dd>Perpetual growth, applicable discount rate and explicit forecast horizon.</dd><dt>\(N_\pm,H,I\)</dt><dd>Dictionary category counts, entropy in bits and mutual information.</dd></dl>
+### glossary | Glossary
+<dl class="glossary"><dt>Accrual</dt><dd>Recognition of economic activity and associated obligations in the applicable accounting period, with cash potentially occurring elsewhere in time.</dd><dt>Capital intensity</dt><dd>The amount of productive capital required for an activity or per unit of output or revenue.</dd><dt>Contingency</dt><dd>A potential gain or loss dependent on future events, with recognition and disclosure determined by the applicable standards.</dd><dt>Economic depreciation</dt><dd>Decline in an asset's economic value as time, condition, technology or market expectations change.</dd><dt>Financial materiality</dt><dd>Significance to decision-making in context, encompassing magnitude and qualitative circumstances.</dd><dt>Intermediation</dt><dd>Connecting providers and users of funds and assuming or distributing financial exposures along the way.</dd><dt>Residual claim</dt><dd>Equity holders’ claim after satisfying more senior recognized obligations.</dd><dt>Procyclicality</dt><dd>The tendency of a financial variable or rule to reinforce expansions and contractions.</dd><dt>Liquidity transformation</dt><dd>Funding relatively illiquid or long-lived assets with liabilities providing greater access to cash.</dd><dt>Persistence</dt><dd>The extent to which a component of reported earnings is likely to recur.</dd></dl>
+### archive | Original filing archive
+{{archive}}
+### reproducibility | Data and reproducibility
+<p>Download the table-level observations, per-observation provenance, historical series, ratios, tonal counts and source inventory. The build reads cached local sources. The published page has no reader-side calls to EDGAR.</p>
+<p>The five original accessions were checked against their SEC filing indexes. Public searches surfaced no matching amendment. The automated submissions endpoint returned HTTP 403, so the available evidence does not establish a complete amendment history through the study cutoff.</p>
+{{downloads}}
+### references | Bibliography and primary sources
+{{references}}

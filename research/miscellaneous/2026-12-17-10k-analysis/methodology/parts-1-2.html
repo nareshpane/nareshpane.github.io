@@ -1,0 +1,113 @@
+# Foundations of disclosure
+## why-disclose | Why corporations disclose
+<p class="opening">A company can look prosperous from the outside while struggling to collect cash, replace equipment or refinance debt. Form 10-K puts enough of the underlying record in one place to ask which of those stories the evidence supports.</p>
+<p>Owners delegate decisions to managers, who see contracts, operational failures and changing customer behaviour before outsiders do. A recurring public filing reduces this informational asymmetry and gives creditors, shareholders and employees overlapping evidence. It also makes management accountable for the definitions and assumptions behind its reported results. Standardization lowers the cost of comparison while leaving many economically important choices in the notes.</p>
+{{diagram:disclosure}}
+<p>A phone sold at an Apple store, a barrel lifted by ExxonMobil, groceries passing through a Walmart checkout, a cruise booked in advance and a deposit made at JPMorganChase each create records. The records become economically comparable only after we identify the claim, cash timing, entity boundary and measurement basis.</p>
+
+## what-is-a-10-k | What Form 10-K is
+<p>Form 10-K is the annual report prescribed for applicable registrants under Sections 13 or 15(d) of the Securities Exchange Act of 1934. The cover identifies the legal registrant, period, securities and filing status. Inside, management supplies a business description, risk disclosures, analysis of performance, financial statements, controls disclosures, governance information and exhibits.</p>
+<p>Congress established the statutory framework. The SEC administers disclosure rules and reviews selected filings. FASB issues U.S. GAAP for nongovernmental entities, subject to the SEC’s authority. Management prepares the financial statements. An independent registered public accounting firm expresses an opinion within its audit scope under PCAOB standards. SEC acceptance is an electronic filing event. Financial statement assurance comes from the auditor’s opinion and has the reasonable-assurance threshold described in that report.</p>
+<div class="note regulation">Read the cover and signatures first. Then identify any proxy material incorporated by reference and whether an amendment changes the item you intend to cite. <a href="https://www.sec.gov/files/form10-k.pdf">Official SEC Form 10-K and instructions</a></div>
+
+## disclosure-forms | Other corporate disclosures
+<p>The same event may appear first in a release, next in an 8-K exhibit, then in a quarterly report and eventually in annual statements. Establish what the document is before extracting a number.</p>
+<div class="table-wrap"><table><caption>Common U.S. public disclosures</caption><thead><tr><th scope="col">Document</th><th scope="col">Cadence and use</th><th scope="col">Financial scope or assurance</th></tr></thead><tbody>
+<tr><th scope="row">10-K</th><td>Annual report of applicable registrant</td><td>Audited annual statements and extensive disclosures</td></tr>
+<tr><th scope="row">10-Q</th><td>First three fiscal quarters for domestic filers</td><td>Condensed interim statements, typically unaudited and subject to auditor review</td></tr>
+<tr><th scope="row">8-K</th><td>Specified current events and other disclosures</td><td>Event-specific. An earnings release may be furnished as an exhibit</td></tr>
+<tr><th scope="row">20-F</th><td>Annual reporting for many foreign private issuers</td><td>Audited financials under the applicable framework, with reporting rules that differ from Form 10-K</td></tr>
+<tr><th scope="row">40-F</th><td>Eligible Canadian issuers using the multijurisdictional system</td><td>Canadian annual disclosure package under applicable conditions</td></tr>
+<tr><th scope="row">DEF 14A</th><td>Definitive proxy statement for a vote</td><td>Governance, compensation and ownership. Can supply information incorporated into Part III</td></tr>
+<tr><th scope="row">Earnings release</th><td>Period results and management commentary</td><td>May emphasize adjusted results and guidance</td></tr>
+<tr><th scope="row">Shareholder annual report</th><td>Annual communication to security holders</td><td>Can combine a 10-K with letters, photographs and summaries</td></tr>
+<tr><th scope="row">Investor presentation</th><td>Results, strategy or transaction communication</td><td>Selected metrics and forward-looking material, with assurance dependent on context</td></tr>
+</tbody></table></div>
+<p class="source"><a href="https://www.sec.gov/forms">SEC forms and instructions</a></p>
+
+## anatomy | The anatomy of Form 10-K
+<p>Part I identifies the business and its operating exposures. Part II supplies the financial analysis, statements and controls disclosures. Part III provides governance and ownership information. Part IV indexes financial statement schedules, exhibits and an optional summary. The cover and signatures also carry independent evidentiary value.</p>
+{{widget:items}}
+<p>“Reserved” preserves regulatory numbering. Applicability depends on the registrant and the underlying rule. Incorporation by reference directs the reader to identified information in another public document and can make that information part of the filing. Item 7A can also refer the reader to market-risk material elsewhere in the same filing. Use the registrant’s own table of contents and cross-references.</p>
+
+## edgar | EDGAR and inline XBRL
+<p>EDGAR assigns a Central Index Key to a filer and associates an accession with each accepted submission. The leading digits of the accession may identify a filing agent. JPMorganChase’s selected accession begins with 0001628280, while its entity CIK is 0000019617. The filing date is when the report entered EDGAR. The fiscal end dates the balance sheet and closes the income and cash-flow periods.</p>
+<p>Inline XBRL embeds machine-readable concepts in displayed HTML. A fact’s tag names the concept, its context dates and scopes the fact, and its unit and scale determine the numeric value. A stock uses an instant and a flow uses a duration. Dimensions can distinguish product lines, geographies or entities within a single tag. Search results can surface the same observation in several accessions or the same tag in many contexts.</p>
+<div class="note"><strong>Research trace.</strong> Open the filing index → select the primary 10-K → identify the statement row and period → inspect the fact and context where available → preserve the source path and unit. When the same historical figure changes across accessions, investigate the notes for reclassification or restatement before selecting a vintage.</div>
+<p class="source"><a href="https://www.sec.gov/search-filings/edgar-application-programming-interfaces">SEC EDGAR APIs and tag scope</a> · <a href="https://www.sec.gov/search-filings/edgar-search-assistance/accessing-edgar-data">EDGAR fair access and archives</a></p>
+
+{{diagram:edgar}}
+
+## filing-map | Five filings, five reporting architectures
+<p>Apple closes on the last Saturday of September. Walmart closes on January 31. ExxonMobil, Royal Caribbean and JPMorganChase close on December 31. A year label such as “2026” can hide eight months of difference between Apple and Walmart. The selected December 2025 filings end before the two selected 2026 filings. Preserve the actual dates in any comparison.</p>
+{{widget:documentMatrix}}
+<p>The units of documentary comparison are the main filing and the nominal cover-to-signature region, with trailing financial statements included where the filing places them after signatures. PDF page indices depend on the publisher’s rendering, so the navigation map uses printed locations or document links. The number of pages also reflects typesetting, exhibits, duplicated material and the complexity of the entity.</p>
+<p>Apple places its consolidated statements after Item 8 and incorporates selected proxy information for Part III. ExxonMobil’s main contents sends readers to a separate financial contents. Walmart’s operating discussion follows its retail fiscal calendar. Royal Caribbean gives its financial statements an F-series of page numbers after the signatures. JPMorganChase’s extensive financial and risk material appears in supplemental portions of Items 7 and 8. Follow the table of contents and any incorporation statements before interpreting an apparent omission.</p>
+{{shots:covers}}
+<p>The cover establishes the identity of the reporting entity and fixes the period and regulatory context of its disclosures. The table of contents shows how each registrant organizes the substantive record, including where it places financial statements, notes and exhibits. A common item sequence facilitates comparison while allowing industry complexity, presentation conventions and incorporation by reference to determine the location and granularity of the underlying evidence.</p>
+{{shots:contents}}
+
+# Accounting and economic measurement
+## value-creation | How a business creates value
+<p>Every firm combines resources with a way to serve customers. What changes across firms is which resource binds, when the customer pays and what the business must finance before it can deliver. An order for a cruise creates a contractual obligation. A bank deposit creates a repayable funding liability. Both give the recipient cash today, but they generate different future claims.</p>
+{{widget:business}}
+<p>Trace the five flows to the statements. Apple records sales and research spending, with part of its productive capacity embedded in supplier contracts and expertise. ExxonMobil commits capital to extraction and conversion. Walmart earns modest amounts on a large volume of rapidly circulating merchandise. Royal Caribbean sells time on relatively fixed vessel capacity. JPMorganChase intermediates financial claims and services payment and capital markets. An increase in reported assets therefore offers little insight until we identify what the assets are there to do.</p>
+
+## balance-sheet | The balance sheet
+<p>A shop with $100 in cash, $60 in merchandise and a $90 loan has $160 in assets and $70 of owner equity. Assets represent recognized resources, liabilities recognized obligations and equity the residual book claim. The equation follows from double entry.</p>
+<div class="equation">\[A=L+E\]</div>
+<p>Inventories await sale. Receivables embody an enforceable claim to collect. Goodwill records part of an acquisition premium under the purchase-accounting framework. Borrowings, operating leases and deferred taxes involve different contractual or accounting sources of future settlement. Retained earnings accumulate profits and distributions within the statement of equity. Treasury stock generally reduces equity. Noncontrolling interests represent outside ownership in consolidated subsidiaries.</p>
+{{widget:balance}}
+<p>Classified industrial balance sheets distinguish current from noncurrent positions under the applicable rules. JPMorganChase presents financial instruments by economic character. Deposits and trading liabilities serve the banking model, while loans and securities carry credit, interest-rate and liquidity exposures. Walmart also presents redeemable noncontrolling interest outside permanent equity. In this study its permanent equity and liabilities reconcile to assets after adding that separately reported mezzanine claim.</p>
+{{shots:balances}}
+
+## income-statement | The income statement
+<p>Revenue measures recognized sales or services during a period. Cost of sales accounts for resources charged to those sales. Other operating expenses record activities such as research, selling and administration. Financing, income taxes and ownership attribution then explain the move to income available to shareholders.</p>
+<div class="equation"> \[\begin{aligned}GP&=R-\mathrm{COGS}\\ OI&=GP-\mathrm{operating\ expenses}\end{aligned}\] </div>
+<p>This layout fits Apple directly. Walmart recognizes membership and other income alongside sales. ExxonMobil instead presents total revenues and other income and several expense categories, including production, purchased inputs, depreciation and depletion. Royal Caribbean reports cruise operating costs, corporate overhead and depreciation as separate lines. JPMorganChase nets interest expense against interest income, adds noninterest revenue, deducts a credit loss provision and noninterest expense, and then accounts for tax and preferred distributions. Diluted EPS also reflects the weighted average share denominator and relevant dilutive instruments.</p>
+{{widget:income}}
+{{shots:income}}
+
+## cash-flow | The statement of cash flows
+<p>Delivering merchandise on credit may create profit today and cash next month. Buying a ship can use cash long before depreciation reaches the income statement. The cash-flow statement sorts receipts and payments into operating, investing and financing activities.</p>
+<div class="equation">\[\Delta C=CFO+CFI+CFF+FX\]</div>
+<p>Use the filing’s definition of cash for this identity. Apple, ExxonMobil and Walmart reconcile a measure that includes restricted cash where applicable. JPMorganChase’s statement reconciles cash and due from banks plus deposits with banks. The indirect method starts with consolidated income, reverses noncash items and recognizes movements in operating assets and liabilities. Identify gains and charges by their nature, because classification can move the associated transaction into investing or financing.</p>
+{{widget:cash}}
+<p>In Apple’s selected period, cash from operations was $145.1 billion versus $132.2 billion consolidated income. Depreciation and stock compensation moved the reconciliation upward, while inventory and vendor receivable changes absorbed cash. JPMorganChase earned $57.0 billion while reporting a large operating cash outflow. Trading assets and positions, including balances that fluctuate with market activity, require an intermediation-specific reading of operating cash.</p>
+{{shots:cash}}
+
+## equity | Equity and comprehensive income
+<p>Equity changes when the company earns profit, distributes it, buys back shares, issues new shares or records certain valuation changes in other comprehensive income (OCI). Parent and noncontrolling equity need separate ownership reconciliations.</p>
+<div class="equation">\[E_t=E_{t-1}+NI_t-D_t+OCI_t+O_t\]</div>
+<p>The residual term \(O_t\) includes direct owner transactions and other movements within the chosen equity scope. OCI can include currency translation, items related to hedges, or changes in certain debt security valuations. Some components are reclassified into earnings under specified conditions. A repurchase can increase EPS mechanically through the denominator even as it reduces book equity and available cash.</p>
+<p>Apple reported $85.8 billion of common stock repurchases in its capital-return narrative and $86.4 billion of related cash outflow in the cash-flow statement. Distinguish amounts recognized as transactions from cash settlement. Book equity advanced from $73.7 billion to $112.1 billion, alongside $132.2 billion of net income. The equity statement supplies the reconciliation with OCI, cash distributions and other equity movements. {{source:AAPL}}</p>
+{{shots:equity}}
+
+## statement-links | A three-statement transaction ledger
+<p>The same entry has consequences across statements. Borrowing raises cash and debt with no day-one earnings. Selling from inventory recognizes revenue and cost. Collecting a receivable moves value between assets and increases operating cash. Receiving an advance initially increases cash and a contract liability.</p>
+{{widget:ledger}}
+<p>The laboratory starts with opening capital and ignores taxes. Its income statement accumulates period transactions, its cash-flow statement classifies cash movements and its balance sheet rolls up the ending position. The cash sale uses an explicit $30 inventory cost, while a credit sale changes receivables immediately. The model maintains a separate net equipment balance and rejects payments or inventory issues beyond available resources.</p>
+
+## accruals | Accruals and advance receipts
+<p>Passenger deposits are useful funding while a voyage is being prepared. Royal Caribbean reported $5.739 billion of customer deposits at December 31, 2025. Until the voyage performance occurs, the deposit represents an obligation. Royal Caribbean recognizes cruise voyage revenues over the voyage, with timing determined by the services rendered.</p>
+<p>Apple recognizes product revenue when control transfers and generally recognizes subscription and service revenue as it delivers the contracted service. A bundle can allocate consideration to distinct performance obligations using relative standalone selling prices. Walmart typically recognizes merchandise sales at sale or delivery depending on the transaction. Membership cash is earned over the membership term. Examine returns, principal-versus-agent presentation and deferred balances when comparing top lines.</p>
+<div class="equation">\[CL_t=CL_{t-1}+\text{advances}-\text{revenue released}+\text{other movements}\]</div>
+<p>An analyst measuring persistence should ask whether growth in reported revenue comes from additional deliverables, price changes, estimate revisions or releasing a prior cash receipt. The liability roll-forward helps distinguish those channels and illustrates why contract liability growth can coexist with weak current earnings.</p>
+
+## depreciation | Depreciation and physical capital
+<p>A ship lasts for many voyages. Depreciation assigns part of its recorded cost to the periods it serves. Under straight-line allocation, with historical cost \(C\), residual value \(S\) and useful life \(n\), annual depreciation is \(D=(C-S)/n\). For a hypothetical $100 million asset with $10 million residual and a 30-year life, the charge is $3 million a year.</p>
+<div class="equation">\[BV_t=C-\min(t,n)\frac{C-S}{n}\]</div>
+{{widget:depreciation}}
+<p>ExxonMobil’s resource activities use units-of-production methods for specified upstream costs. Estimated recoverable quantities affect the rate per unit. Royal Caribbean’s ship depreciation depends on useful lives and residual values. Component replacements, drydocks and fleet construction have different cash schedules. An impairment answers a recoverability or measurement question under the applicable model. Replacement cost and the present value of a vessel's remaining earnings can evolve independently of straight-line book value.</p>
+
+## intangibles | Intangible investment and innovation
+<p>Research may benefit later customers even when its cost is expensed today. An acquired identifiable asset can be recognized through purchase accounting. An internally developed ecosystem may create valuable network access, know-how and processes without a directly comparable book asset. Apple’s research spending therefore matters to an economic capital estimate as well as to operating income.</p>
+<div class="equation">\[K_t^{I}=(1-\delta_I)K_{t-1}^{I}+I_t^I\]</div>
+<p>Perpetual inventory treats some expenditure as investment and assumes a depreciation rate \(\delta_I\). If the opening constructed stock is $60 billion, new investment is $20 billion and depreciation is 25%, the closing stock is $65 billion. In an analytical earnings recast, add back the designated investment expense and deduct the estimated amortization. Capital and profit change together. The result depends on initial stock, the share of spending capitalized, technological obsolescence and the tax treatment. It is a modelling construction rather than a reported GAAP measure.</p>
+
+## notes | Notes, policies and audit opinions
+<p>Notes identify the assumptions, commitments and contingencies behind statement totals. Compare debt maturities with balance-sheet carrying amounts. Review actuarial assumptions and funded status for pensions, current and deferred taxes for tax timing, and lease tables and purchase agreements for contractual claims. Read segment notes for elimination entries and fair-value notes for input hierarchy. Legal exposures may be described without a booked liability when recognition criteria are unmet or measurement remains difficult.</p>
+<p>Related-party disclosures can reveal risks within transactions reported at ordinary-looking amounts. Identify the reporting entity, counterparty and contractual terms before inferring a transfer of value. Distinguish Level 1 quoted prices, Level 2 observable inputs and Level 3 valuations relying on significant unobservable inputs. The levels describe inputs to measurement and need to be read with the related exposure and uncertainty disclosure.</p>
+<p>Auditors report whether financial statements present fairly, in all material respects, according to the applicable framework. Critical audit matters describe especially challenging, subjective or complex judgments linked to material accounts or disclosures. The accounts remain management’s responsibility, and a critical audit matter provides context within the overall opinion. Check whether the auditor also expresses an opinion on internal control over financial reporting.</p>
+{{shots:audits}}
+<p class="source"><a href="https://pcaobus.org/oversight/standards/auditing-standards/details/AS3101">PCAOB AS 3101 and critical audit matters</a></p>

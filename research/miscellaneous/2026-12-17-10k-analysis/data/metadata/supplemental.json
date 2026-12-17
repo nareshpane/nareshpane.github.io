@@ -1,0 +1,26 @@
+{
+  "documentBytes": {"AAPL":1650003,"XOM":5591068,"WMT":2323981,"RCL":2828920,"JPM":12927325},
+  "mix": {
+    "AAPL": {"basis":"Net sales by product and service category. Item 7, printed p. 26.", "pdfPage":29,"rows":[["iPhone",254098],["Mac",37929],["iPad",27929],["Wearables, Home and Accessories",35577],["Services",123301]]},
+    "XOM": {"basis":"Consolidated revenues and other income by statement line. Item 8, printed p. 71.", "pdfPage":73,"rows":[["Sales and other operating revenue",323905],["Income from equity affiliates",5064],["Other income",3269]]},
+    "WMT": {"basis":"Net sales by reportable segment. Item 7, printed pp. 39–41.", "pdfPage":39,"rows":[["Walmart U.S.",482975],["Walmart International",130423],["Sam’s Club U.S.",93015]]},
+    "RCL": {"basis":"Consolidated revenue lines, Item 8, printed p. F-4. Rounded components differ from the total by $1 million.", "pdfPage":78,"rows":[["Passenger ticket revenues",12515],["Onboard and other revenues",5419]]},
+    "JPM": {"basis":"Reported total net revenue by interest classification, Item 8, printed p. 165.", "pdfPage":167,"rows":[["Net interest income",95443],["Noninterest revenue",87004]]}
+  },
+  "debt": {
+    "AAPL": {"basis":"Future principal payments on term notes, Item 8, PDF p. 52.", "pdfPage":52,"rows":[["2027",9991],["2028",9300],["2029",5175],["2030",4956],["2031",3750],["Thereafter",45506]]},
+    "WMT": {"basis":"Annual maturities of long-term debt by Walmart fiscal year, Item 8, PDF p. 67.", "pdfPage":67,"rows":[["2027",3542],["2028",3237],["2029",3389],["2030",2143],["2031",2600],["Thereafter",23255]]},
+    "RCL": {"basis":"Scheduled maturities of long-term debt, Item 8, PDF p. 97 of the rendering.", "pdfPage":97,"rows":[["2026",3187],["2027",2627],["2028",3218],["2029",1139],["2030",1089],["Thereafter",10642]]},
+    "XOM": {"basis":"Partial maturity profile from Item 8, Note 12. Current portion of long-term debt shown for 2026. The issuer excludes finance leases from the four subsequent buckets and provides these values to the nearest $0.1 billion.","pdfPage":102,"rows":[["2026",6200],["2027",2500],["2028",1700],["2029",1700],["2030",5300]]},
+    "JPM": {"basis":"Carrying values by contractual maturity from Item 8, Note 20, printed p. 281. Annual amounts for 2026–2030 are the approximate values in footnote (h). Deposits are outside this schedule.","pdfPage":283,"rows":[["2026",42600],["2027",55800],["2028",105400],["2029",31400],["2030",39800],["After 2030",160299]]}
+  },
+  "headcount": {
+    "AAPL": [167000,"Approximate full-time equivalents, Item 1, PDF p. 8"],
+    "XOM": [57900,"Regular employees, Financial Information, Item 8"],
+    "RCL": [108000,"Approximate employees of three global brands, Item 1, PDF p. 18"],
+    "WMT": [2100000,"Approximate associates globally, Item 1, Human Capital"],
+    "JPM": [318512,"Full-time and part-time employees, Item 1, Global workforce"]
+  },
+  "cruise": {"basis":"Item 1, PDF p. 17. Series ordered from 2021 through 2025.","apcd":[11767441,41197650,46916259,50552731,53325212],"passengerDays":[5802582,35051935,49549127,54844780,58518751],"occupancy":[49.3,85.1,105.6,108.5,109.7]},
+  "bank": {"basis":"Item 7 capital risk management, issuer filing rendering PDF p. 96.","cet1":288469,"rwaStandard":1981692,"rwaAdvanced":2045249,"reportedRoe":17,"reportedRotce":20}
+}

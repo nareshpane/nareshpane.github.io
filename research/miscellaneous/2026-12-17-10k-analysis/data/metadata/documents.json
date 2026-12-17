@@ -1,0 +1,228 @@
+[
+  {
+    "ticker": "AAPL",
+    "slug": "apple",
+    "company": "Apple Inc.",
+    "cik": "0000320193",
+    "accession": "0000320193-26-000026",
+    "form": "10-K",
+    "fiscal_end": "2026-09-26",
+    "filed": "2026-11-03",
+    "sec_url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/aapl-20260926.htm",
+    "index": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/0000320193-26-000026-index.html",
+    "assets": [
+      {
+        "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0000320193/02604af3-8474-4e86-a4e3-ee40435b42e7.html",
+        "local": "documents/apple/aapl-issuer.htm",
+        "format": "html",
+        "classification": "issuer-hosted copy of filing HTML",
+        "acquired_utc": "2026-12-17",
+        "sha256": "8388f868eb3e3d1d610cc1309fb4b9314156e412402bae4d5b10e0c7e7049587",
+        "redistribution": "Local research copy. Official public link provided."
+      },
+      {
+        "url": "https://s2.q4cdn.com/470004039/files/doc_earnings/2026/q4/filing/10K-Q4-2026-as-filed.pdf",
+        "local": "documents/apple/aapl.pdf",
+        "format": "pdf",
+        "classification": "issuer 10-K PDF",
+        "acquired_utc": "2026-12-17",
+        "sha256": "f9a3e5b32cb7cbf2c44dc2faadc0edc9946ff0189499a2a543e6eaec2158bf5e",
+        "redistribution": "Local research copy. Official public link provided."
+      },
+      {
+        "url": "https://s2.q4cdn.com/470004039/files/doc_financials/2024/q4/c87043b9-5d89-4717-9f49-c4f9663d0061.pdf",
+        "local": "documents/apple/aapl-2024.pdf",
+        "format": "pdf",
+        "classification": "issuer 10-K PDF",
+        "acquired_utc": "2026-12-17",
+        "sha256": "ec74758cd767465362c641cf2fd5d8fedd477aed2bf7f62117e67610435dcb88",
+        "redistribution": "Local research copy. Official public link provided.",
+        "accession": "0000320193-24-000123",
+        "fiscal_end": "2024-09-28",
+        "filed": "2024-11-01",
+        "sec_url": "https://www.sec.gov/Archives/edgar/data/320193/000032019324000123/aapl-20240928.htm",
+        "historical": true
+      }
+    ],
+    "amendments": "No matching amendment surfaced in public search. Complete submissions-feed verification unavailable."
+  },
+  {
+    "ticker": "XOM",
+    "slug": "exxon-mobil",
+    "company": "Exxon Mobil Corporation",
+    "cik": "0000034088",
+    "accession": "0000034088-26-000045",
+    "form": "10-K",
+    "fiscal_end": "2025-12-31",
+    "filed": "2026-02-18",
+    "sec_url": "https://www.sec.gov/Archives/edgar/data/34088/000003408826000045/xom-20251231.htm",
+    "index": "https://www.sec.gov/Archives/edgar/data/34088/000003408826000045/0000034088-26-000045-index.htm",
+    "assets": [
+      {
+        "url": "https://investor.exxonmobil.com/sec-filings/all-sec-filings/content/0000034088-26-000045/xom-20251231.htm",
+        "local": "documents/exxon-mobil/xom-issuer.htm",
+        "format": "html",
+        "classification": "issuer-hosted copy of filing HTML",
+        "acquired_utc": "2026-12-17",
+        "sha256": "3591db2246ab14c52465d32f69b459b000919c141a5656c81cf59acf0a805be8",
+        "redistribution": "Local research copy. Official public link provided."
+      },
+      {
+        "url": "https://investor.exxonmobil.com/sec-filings/all-sec-filings/content/0000034088-26-000045/0000034088-26-000045.pdf",
+        "local": "documents/exxon-mobil/xom.pdf",
+        "format": "pdf",
+        "classification": "issuer-hosted complete submission PDF",
+        "acquired_utc": "2026-12-17",
+        "sha256": "2dde67635a39370b66c4a6e6f4d6ee0e940d4a9f161b2089f1812353083d078b",
+        "redistribution": "Local research copy. Official public link provided."
+      },
+      {
+        "url": "https://investor.exxonmobil.com/sec-filings/all-sec-filings/content/0000034088-24-000018/0000034088-24-000018.pdf",
+        "local": "documents/exxon-mobil/xom-2023.pdf",
+        "format": "pdf",
+        "classification": "issuer-hosted complete submission PDF",
+        "acquired_utc": "2026-12-17",
+        "sha256": "a85bb947599154a2dd99daeb707a15281c0ec90c3314b84aeadacd5456b1a8b5",
+        "redistribution": "Local research copy. Official public link provided.",
+        "accession": "0000034088-24-000018",
+        "fiscal_end": "2023-12-31",
+        "filed": "2024-02-28",
+        "sec_url": "https://www.sec.gov/Archives/edgar/data/34088/000003408824000018/xom-20231231.htm",
+        "historical": true
+      }
+    ],
+    "amendments": "No matching amendment surfaced in public search. Complete submissions-feed verification unavailable."
+  },
+  {
+    "ticker": "WMT",
+    "slug": "walmart",
+    "company": "Walmart Inc.",
+    "cik": "0000104169",
+    "accession": "0000104169-26-000055",
+    "form": "10-K",
+    "fiscal_end": "2026-01-31",
+    "filed": "2026-03-13",
+    "sec_url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000055/wmt-20260131.htm",
+    "index": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000055/0000104169-26-000055-index.htm",
+    "assets": [
+      {
+        "url": "https://stock.walmart.com/sec-filings/all-sec-filings/content/0000104169-26-000055/wmt-20260131.htm",
+        "local": "documents/walmart/wmt-issuer.htm",
+        "format": "html",
+        "classification": "issuer-hosted copy of filing HTML",
+        "acquired_utc": "2026-12-17",
+        "sha256": "7000852aebb907955847565e7215c0130963d5231165ea1a17dfb469c1ac6552",
+        "redistribution": "Local research copy. Official public link provided."
+      },
+      {
+        "url": "https://stock.walmart.com/sec-filings/all-sec-filings/content/0000104169-26-000055/0000104169-26-000055.pdf",
+        "local": "documents/walmart/wmt.pdf",
+        "format": "pdf",
+        "classification": "issuer-hosted complete submission PDF",
+        "acquired_utc": "2026-12-17",
+        "sha256": "594b35478872dc12423bcbbb88afbaebd4be2471ad0fc273bb213edec3e83f5f",
+        "redistribution": "Local research copy. Official public link provided."
+      },
+      {
+        "url": "https://stock.walmart.com/sec-filings/all-sec-filings/content/0000104169-24-000056/0000104169-24-000056.pdf",
+        "local": "documents/walmart/wmt-2024.pdf",
+        "format": "pdf",
+        "classification": "issuer-hosted complete submission PDF",
+        "acquired_utc": "2026-12-17",
+        "sha256": "1da7d04d2a7367713990810aa4b33dd6bf5e6093e28b6e1f564d145985a43bcd",
+        "redistribution": "Local research copy. Official public link provided.",
+        "accession": "0000104169-24-000056",
+        "fiscal_end": "2024-01-31",
+        "filed": "2024-03-15",
+        "sec_url": "https://www.sec.gov/Archives/edgar/data/104169/000010416924000056/wmt-20240131.htm",
+        "historical": true
+      }
+    ],
+    "amendments": "No matching amendment surfaced in public search. Complete submissions-feed verification unavailable."
+  },
+  {
+    "ticker": "RCL",
+    "slug": "royal-caribbean",
+    "company": "Royal Caribbean Cruises Ltd.",
+    "cik": "0000884887",
+    "accession": "0000884887-26-000007",
+    "form": "10-K",
+    "fiscal_end": "2025-12-31",
+    "filed": "2026-02-11",
+    "sec_url": "https://www.sec.gov/Archives/edgar/data/884887/000088488726000007/rcl-20251231.htm",
+    "index": "https://www.sec.gov/Archives/edgar/data/884887/000088488726000007/0000884887-26-000007-index.htm",
+    "assets": [
+      {
+        "url": "https://stocklight.com/stocks/us/nyse-rcl/royal-caribbean-cruises/annual-reports/nyse-rcl-2026-10K-26622084.pdf",
+        "local": "documents/royal-caribbean/rcl.pdf",
+        "format": "pdf",
+        "classification": "third-party rendering of EDGAR filing",
+        "acquired_utc": "2026-12-17",
+        "sha256": "74cb4070c0bf07f65d4201a496d88d4dbfb22b9c20f168a7c428c0760a81d57d",
+        "redistribution": "Local research copy. Official public link provided."
+      },
+      {
+        "url": "https://stocklight.com/stocks/us/nyse-rcl/royal-caribbean-group/annual-reports/nyse-rcl-2024-10K-24660972.pdf",
+        "local": "documents/royal-caribbean/rcl-2023.pdf",
+        "format": "pdf",
+        "classification": "third-party rendering of EDGAR filing",
+        "acquired_utc": "2026-12-17",
+        "sha256": "b209cd13100162ef6caf3fe26e95acf8cad437c1fad629fab118bb76d61a19b3",
+        "redistribution": "Local research copy. Official public link provided.",
+        "accession": "0000884887-24-000075",
+        "fiscal_end": "2023-12-31",
+        "filed": "2024-02-21",
+        "sec_url": "https://www.sec.gov/Archives/edgar/data/884887/000088488724000075/rcl-20231231.htm",
+        "historical": true
+      }
+    ],
+    "amendments": "No matching amendment surfaced in public search. Complete submissions-feed verification unavailable."
+  },
+  {
+    "ticker": "JPM",
+    "slug": "jpmorgan-chase",
+    "company": "JPMorgan Chase & Co.",
+    "cik": "0000019617",
+    "accession": "0001628280-26-008131",
+    "form": "10-K",
+    "fiscal_end": "2025-12-31",
+    "filed": "2026-02-13",
+    "sec_url": "https://www.sec.gov/Archives/edgar/data/19617/000162828026008131/jpm-20251231.htm",
+    "index": "https://www.sec.gov/Archives/edgar/data/19617/000162828026008131/0001628280-26-008131-index.htm",
+    "assets": [
+      {
+        "url": "https://www.jpmorganchase.com/content/dam/jpmc/jpmorgan-chase-and-co/investor-relations/documents/annualreport-2025.pdf",
+        "local": "documents/jpmorgan-chase/jpm.pdf",
+        "format": "pdf",
+        "classification": "issuer shareholder annual report containing the filing",
+        "acquired_utc": "2026-12-17",
+        "sha256": "2a3ee9733eafd01e7667c5540fbd797c4cc688d14f00638a877f5623d1316d9d",
+        "redistribution": "Local research copy. Official public link provided."
+      },
+      {
+        "url": "https://www.jpmorganchase.com/content/dam/jpmc/jpmorgan-chase-and-co/investor-relations/documents/annualreport-2023.pdf",
+        "local": "documents/jpmorgan-chase/jpm-2023.pdf",
+        "format": "pdf",
+        "classification": "issuer shareholder annual report containing the filing",
+        "acquired_utc": "2026-12-17",
+        "sha256": "bebb7c4abb278396187cadcac8006951ffcee7dde7c7b458ef364befacbd8908",
+        "redistribution": "Local research copy. Official public link provided.",
+        "accession": "0000019617-24-000225",
+        "fiscal_end": "2023-12-31",
+        "filed": "2024-02-16",
+        "sec_url": "https://www.sec.gov/Archives/edgar/data/19617/000001961724000225/jpm-20231231.htm",
+        "historical": true
+      },
+      {
+        "url": "https://ise-prodnr-eu-west-1-data-integration.s3-eu-west-1.amazonaws.com/202602/b5fa3369-b571-4e17-8a4e-bf85c1361033.pdf",
+        "local": "documents/jpmorgan-chase/jpm-10k.pdf",
+        "format": "pdf",
+        "classification": "third-party hosted PDF of issuer Form 10-K",
+        "acquired_utc": "2026-12-17",
+        "sha256": "48d5151919a2710920337596c003391f110b080c270a38606080b202042f659b",
+        "redistribution": "Local research copy. Official public link provided."
+      }
+    ],
+    "amendments": "No matching amendment surfaced in public search. Complete submissions-feed verification unavailable."
+  }
+]
